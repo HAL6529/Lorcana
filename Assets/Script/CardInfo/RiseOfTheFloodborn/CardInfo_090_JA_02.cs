@@ -22,5 +22,6 @@ public class CardInfo_090_JA_02 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【女王のお怒り】このキャラクターをプレイしたとき、ダメージを受けている対戦相手のキャラクター１体を選び、１ダメージを与える。";
     }
 }

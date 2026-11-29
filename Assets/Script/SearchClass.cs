@@ -212,6 +212,11 @@ public class SearchClass : MonoBehaviour
     public RectTransform space1;
     public RectTransform r_ScrollView;
     public RectTransform r_ScrollView_content;
+    public RectTransform WordExplanation_Header;
+    public RectTransform WordExplanation_Header_text1;
+    public RectTransform WordExplanation_Header_text2;
+    public RectTransform Word;
+    public RectTransform Word_inputField;
     public RectTransform InkwellExplanation_Header;
     public RectTransform InkwellExplanation_Header_text;
     public RectTransform Inkwell_Header;
@@ -520,6 +525,7 @@ public class SearchClass : MonoBehaviour
     public Dropdown m_TitleDropdown;
 
     public Text t_TitleDropdown;
+    public InputField m_InputField;
 
     public ExtendUtil m_ExtendUtil = new ExtendUtil();
 
@@ -591,6 +597,9 @@ public class SearchClass : MonoBehaviour
                                                m_ExtendUtil.ConvertToStringFromTitle(EnumController.Title.WinnieThePooh),
                                                m_ExtendUtil.ConvertToStringFromTitle(EnumController.Title.WreckItRalph),
                                                m_ExtendUtil.ConvertToStringFromTitle(EnumController.Title.Zootopia)};
+
+        m_InputField.text = "";
+
         isInkAvailable = true;
         isInkDisavailable = true;
 
@@ -2005,6 +2014,8 @@ public class SearchClass : MonoBehaviour
     public void onSearchBtn()
     {
         SearchFilterClass m_SearchFilterClass = new SearchFilterClass();
+        m_SearchFilterClass.wordSearchText = m_InputField.text;
+
         m_SearchFilterClass.isInkAvailable = isInkAvailable;
         m_SearchFilterClass.isInkDisavailable = isInkDisavailable;
 
@@ -2257,6 +2268,8 @@ public class SearchClass : MonoBehaviour
 
     public void onResetBtn()
     {
+        m_InputField.text = "";
+
         isInkAvailable = true;
         InkAvailableBtn.color = new(1, 1, 1, 1);
         isInkDisavailable = true;
@@ -2469,6 +2482,13 @@ public class SearchClass : MonoBehaviour
         space1.sizeDelta = new Vector2(space1.sizeDelta.x * magnification_x, space1.sizeDelta.y * magnification_y);
         r_ScrollView.sizeDelta = new Vector2(r_ScrollView.sizeDelta.x * magnification_x, r_ScrollView.sizeDelta.y * magnification_y);
         r_ScrollView_content.sizeDelta = new Vector2(r_ScrollView_content.sizeDelta.x * magnification_x, r_ScrollView_content.sizeDelta.y * magnification_y);
+
+        WordExplanation_Header.sizeDelta = new Vector2(WordExplanation_Header.sizeDelta.x * magnification_x, WordExplanation_Header.sizeDelta.y * magnification_y);
+        WordExplanation_Header_text1.sizeDelta = new Vector2(WordExplanation_Header_text1.sizeDelta.x * magnification_x, WordExplanation_Header_text1.sizeDelta.y * magnification_y);
+        WordExplanation_Header_text2.sizeDelta = new Vector2(WordExplanation_Header_text2.sizeDelta.x * magnification_x, WordExplanation_Header_text2.sizeDelta.y * magnification_y);
+        Word.sizeDelta = new Vector2(Word.sizeDelta.x * magnification_x, Word.sizeDelta.y * magnification_y);
+        Word_inputField.sizeDelta = new Vector2(Word_inputField.sizeDelta.x * magnification_x, Word_inputField.sizeDelta.y * magnification_y);
+
         InkwellExplanation_Header.sizeDelta = new Vector2(InkwellExplanation_Header.sizeDelta.x * magnification_x, InkwellExplanation_Header.sizeDelta.y * magnification_y);
         InkwellExplanation_Header_text.sizeDelta = new Vector2(InkwellExplanation_Header_text.sizeDelta.x * magnification_x, InkwellExplanation_Header_text.sizeDelta.y * magnification_y);
         Inkwell_Header.sizeDelta = new Vector2(Inkwell_Header.sizeDelta.x * magnification_x, Inkwell_Header.sizeDelta.y * magnification_y);

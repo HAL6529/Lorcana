@@ -22,5 +22,6 @@ public class CardInfo_162_JA_01 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "あなたの捨て札からアイテム・カード１枚を手札に戻す。";
     }
 }

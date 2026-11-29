@@ -22,5 +22,6 @@ public class CardInfo_118_JA_02 : CardInfo
         this.title = EnumController.Title.RayaAndTheLastDragon;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【すぐ片付ける】(エグザード)，このキャラクターを退場させる ： キャラクター１体を選び、退場させる。";
     }
 }

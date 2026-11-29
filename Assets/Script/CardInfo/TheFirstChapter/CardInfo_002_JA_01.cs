@@ -22,5 +22,6 @@ public class CardInfo_002_JA_01 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "歌声５（このキャラクターは歌を歌う際にコスト５として扱う。）\r\n【末っ子の初登場！】このキャラクターをプレイしたとき、あなたのデッキの上からカードを４枚見る。歌・カードを１枚公開し手札に加えてもよい。残りを好きな順番でデッキの一番下に置く";
     }
 }

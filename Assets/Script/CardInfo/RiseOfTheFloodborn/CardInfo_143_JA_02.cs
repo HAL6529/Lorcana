@@ -22,5 +22,6 @@ public class CardInfo_143_JA_02 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【待て待て、待ってくれ】暴勇を持つあなたのキャラクターは「(エグザード)： ロアを１つ得る。」を得る。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_146_JA_02 : CardInfo
         this.title = EnumController.Title.Zootopia;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "魔除（対戦相手はチャレンジ以外でこのキャラクターを選べない。）";
     }
 }

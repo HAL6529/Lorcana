@@ -22,5 +22,6 @@ public class CardInfo_159_JA_01 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【こいつはなんだ？ このキャラクターをプレイしたとき、またはこれがクエストするたび、あなたの捨て札からアイテム・カード１枚を手札に戻してもよい。\r\n 【ゴージャス】このキャラクターはあなたの場のアイテムと同じ数だけ+１される。";
     }
 }

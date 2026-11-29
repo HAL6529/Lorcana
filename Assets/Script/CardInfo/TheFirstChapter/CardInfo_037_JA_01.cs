@@ -22,5 +22,6 @@ public class CardInfo_037_JA_01 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身５（５(インク)を支払うことでこのカードをあなたの《ファシリエ》の上にプレイしてもよい。）\r\n【影の中へ】あなたの他のキャラクター１体がチャレンジ中に退場するたび、そのカードをあなたの手札に戻してもよい。";
     }
 }

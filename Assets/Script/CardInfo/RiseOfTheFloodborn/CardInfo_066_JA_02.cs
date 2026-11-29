@@ -22,5 +22,6 @@ public class CardInfo_066_JA_02 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【走れハリネズミ】このアイテムを退場させる ： キャラクター１体を選び、そのキャラクターはこのターン、突進を得る。（突進を持つキャラクターはプレイされたターンにチャレンジできる。）";
     }
 }

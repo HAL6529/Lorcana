@@ -22,5 +22,6 @@ public class CardInfo_141_JA_01 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【もの作り】このキャラクターがクエストするたび、このターン、あなたが次にアイテムをプレイするコストの支払いは１(インク)減る。";
     }
 }

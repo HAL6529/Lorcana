@@ -22,5 +22,6 @@ public class CardInfo_017_JA_02 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【子守り】あなたがフラッドボーン・キャラクターをプレイするたび、キャラクター１体を選び、すべてのダメージを取り除いてもよい。";
     }
 }

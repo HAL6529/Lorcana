@@ -22,5 +22,6 @@ public class CardInfo_127_JA_02 : CardInfo
         this.title = EnumController.Title.WinnieThePooh;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【元気いっぱい】あなたがアクションをプレイするたび、このキャラクターはこのターン、+２(攻撃力)される。";
     }
 }

@@ -10,7 +10,7 @@ public class CardInfo_129_JA_02 : CardInfo
         this.inkCost = 2;
         this.availableInk = true;
         this.cardName1 = "GO THE DISTANCE";
-        this.cardName2 = "";
+        this.cardName2 = "ゴー・ザ・ディスタンス";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_129_JA_02 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "（コスト２以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n ダメージを受けているあなたのキャラクター１体を選び、レディする。そのキャラクターはこのターン、クエストできない。カードを１枚引く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_208_JA_01 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【ほうきよ動け】あなたがほうき・キャラクターをプレイするコストの支払いは１(インク)減る。\r\n 【休み知らずの働き手】あなたのほうき・キャラクター１体がチャレンジ中に退場するたび、そのカードをあなたの手札に戻してもよい。";
     }
 }

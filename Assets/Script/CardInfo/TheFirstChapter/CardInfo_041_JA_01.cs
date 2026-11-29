@@ -22,5 +22,6 @@ public class CardInfo_041_JA_01 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【凍りなさい】(エグザード)：対戦相手のキャラクター１体を選び、エグザートする。";
     }
 }

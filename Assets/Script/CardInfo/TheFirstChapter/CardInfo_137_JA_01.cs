@@ -22,5 +22,6 @@ public class CardInfo_137_JA_01 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【よく見て、ステキね！】あなたがアイテムをプレイするたび、このキャラクターをレディしてもよい。";
     }
 }

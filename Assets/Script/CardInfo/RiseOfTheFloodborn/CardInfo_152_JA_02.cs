@@ -22,5 +22,6 @@ public class CardInfo_152_JA_02 : CardInfo
         this.title = EnumController.Title.Zootopia;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【カワイイはやめて】このキャラクターをプレイしたとき、アイテム１つを選び、退場させてもよい。そのアイテムのプレイヤーはカードを１枚引く。";
     }
 }

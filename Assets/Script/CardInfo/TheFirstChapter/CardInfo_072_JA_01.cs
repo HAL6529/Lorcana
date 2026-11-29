@@ -22,5 +22,6 @@ public class CardInfo_072_JA_01 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【後悔するわよ！】このキャラクターがチャレンジされて退場したとき、キャラクター１体を選び、そのキャラクターのプレイヤーの手札に戻してもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_018_JA_01 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【花はきらめく】このキャラクターをプレイしたとき、あなたのキャラクター１体から３ダメージまで取り除く。この方法で取り除いたダメージと同じ数のカードを引く。";
     }
 }

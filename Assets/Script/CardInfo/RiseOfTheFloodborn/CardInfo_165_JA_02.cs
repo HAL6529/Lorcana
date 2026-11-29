@@ -22,5 +22,6 @@ public class CardInfo_165_JA_02 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "各対戦相手は手札を公開する。カードを１枚引く。";
     }
 }

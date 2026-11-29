@@ -22,5 +22,6 @@ public class CardInfo_136_JA_01 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【悪を滅ぼし善に勝利を】このアイテムを退場させる：ヴィランズ・キャラクター１体を選び、退場させる。";
     }
 }

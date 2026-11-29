@@ -22,6 +22,7 @@ public class CardInfo_180_JA_02 : CardInfo
         this.expansion = EnumController.Expansion.RiseOfTheFloodBorn;
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
+        this.cardText = "";
         this.rare = EnumController.Rare.Rare;
     }
 }

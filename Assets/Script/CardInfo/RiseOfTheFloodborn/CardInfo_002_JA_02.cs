@@ -22,5 +22,6 @@ public class CardInfo_002_JA_02 : CardInfo
         this.title = EnumController.Title.WinnieThePooh;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【いつもそばにいるよ】あなたがこのキャラクターをレディするたび、あなたの場に他のキャラクターが２体以上いるなら、ロアを２つ得る。";
     }
 }

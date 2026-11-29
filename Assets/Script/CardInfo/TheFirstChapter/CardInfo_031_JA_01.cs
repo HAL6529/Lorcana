@@ -22,5 +22,6 @@ public class CardInfo_031_JA_01 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "各対戦相手はカードを２枚選んで捨てる。";
     }
 }

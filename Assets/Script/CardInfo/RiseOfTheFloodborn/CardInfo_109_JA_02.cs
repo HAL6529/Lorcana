@@ -22,5 +22,6 @@ public class CardInfo_109_JA_02 : CardInfo
         this.title = EnumController.Title.Pinocchio;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【一生がご安泰】あなたがフラッドボーン・キャラクターをプレイするたび、各対戦相手はロアを１つ失う。";
     }
 }

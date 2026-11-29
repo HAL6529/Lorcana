@@ -22,5 +22,6 @@ public class CardInfo_052_JA_02 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【ホッピティ・ヒップ！】このキャラクターをプレイしたとき、またはこれが場を離れたとき、カードを１枚引いてもよい。";
     }
 }

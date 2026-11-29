@@ -22,5 +22,6 @@ public class CardInfo_201_JA_01 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【見せろ！】(エグザード)，３(インク)：あなたの手札が０枚なら、カードを１枚引く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_062_JA_01 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "コスト２以下の、キャラクター１体またはアイテム１つを選び、それのプレイヤーの手札に戻す。";
     }
 }

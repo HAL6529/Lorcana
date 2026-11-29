@@ -22,5 +22,6 @@ public class CardInfo_142_JA_02 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身３（３(インク)を支払うことでこのカードをあなたの《コグスワース》の上にプレイしてもよい。）\r\n 魔除（対戦相手はチャレンジ以外でこのキャラクターを選べない。）\r\n 【巻き戻し】あなたの他のキャラクターは耐久+１を得る。（耐久 +１を持つキャラクターに与えられるダメージは１減る。）";
     }
 }

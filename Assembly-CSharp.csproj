@@ -104,6 +104,7 @@
     <Compile Include="Assets\Script\CardInfo\HyperiaCity\CardInfo_071_JA_14.cs" />
     <Compile Include="Assets\Script\CardInfo\RiseOfTheFloodborn\CardInfo_178_JA_02.cs" />
     <Compile Include="Assets\Script\CardInfo\AzuriteSea\CardInfo_053_JA_06.cs" />
+    <Compile Include="Assets\Script\ViewModeItemManager.cs" />
     <Compile Include="Assets\Script\CardInfo\ArchaziasIsland\CardInfo_030_JA_07.cs" />
     <Compile Include="Assets\Script\CardInfo\ArchaziasIsland\CardInfo_171_JA_07.cs" />
     <Compile Include="Assets\Script\CardInfo\FABLED_vol1\CardInfo_076_JA_09.cs" />
@@ -1361,7 +1362,6 @@
     <Compile Include="Assets\Script\CardInfo\ReignOfJafer\CardInfo_029_JA_08.cs" />
     <Compile Include="Assets\Script\CardInfo\UrsulasReturn\CardInfo_052_JA_04.cs" />
     <Compile Include="Assets\Script\CardInfo\ReignOfJafer\CardInfo_146_JA_08.cs" />
-    <Compile Include="Assets\ViewModeItemControllerLimited.cs" />
     <Compile Include="Assets\Script\CardInfo\AzuriteSea\CardInfo_199_JA_06.cs" />
     <Compile Include="Assets\Script\CardInfo\ShimmeringSkies\CardInfo_017_JA_05.cs" />
     <Compile Include="Assets\Script\CardInfo\ReignOfJafer\CardInfo_054_JA_08.cs" />
@@ -2149,6 +2149,7 @@
     <Compile Include="Assets\Script\CardInfo\HyperiaCity\CardInfo_047_JA_14.cs" />
     <Compile Include="Assets\Script\CardInfo\FABLED_vol1\CardInfo_001_JA_09.cs" />
     <Compile Include="Assets\Script\CardInfo\RiseOfTheFloodborn\CardInfo_135_JA_02.cs" />
+    <Compile Include="Assets\Script\ViewModeItemControllerLimited.cs" />
     <Compile Include="Assets\Script\CardInfo\UrsulasReturn\CardInfo_067_JA_04.cs" />
     <Compile Include="Assets\Script\CardInfo\UrsulasReturn\CardInfo_034_JA_04.cs" />
     <Compile Include="Assets\Script\CardInfo\HyperiaCity\CardInfo_013_JA_14.cs" />
@@ -2865,7 +2866,6 @@
     <Compile Include="Assets\Script\CardInfo\ReignOfJafer\CardInfo_187_JA_08.cs" />
     <Compile Include="Assets\Script\CardInfo\WildsUnknown\CardInfo_032_JA_12.cs" />
     <Compile Include="Assets\Script\CardInfo\RiseOfTheFloodborn\CardInfo_185_JA_02.cs" />
-    <Compile Include="Assets\ViewModeItemManager.cs" />
     <Compile Include="Assets\Script\CardInfo\AzuriteSea\CardInfo_139_JA_06.cs" />
   </ItemGroup>
   <ItemGroup>

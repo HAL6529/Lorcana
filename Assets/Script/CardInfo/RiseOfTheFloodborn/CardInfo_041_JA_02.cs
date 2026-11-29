@@ -22,5 +22,6 @@ public class CardInfo_041_JA_02 : CardInfo
         this.title = EnumController.Title.Cinderella;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "変身２（２(インク)を支払うことでこのカードをあなたの《フェアリーゴッドマザー》の上にプレイしてもよい。）\r\n 【馬車はいいわ、剣にしましょ】このキャラクターがクエストするたび、あなたのキャラクター全員はこのターン、果敢 +３と「このキャラクターがチャレンジ中に退場したとき、このカードをあなたの手札に戻す。」を得る。（果敢 +３を持つキャラクターはチャレンジしている間、+３(攻撃力)される。）";
     }
 }

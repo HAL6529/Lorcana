@@ -22,5 +22,6 @@ public class CardInfo_064_JA_02 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "（コスト２以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n キャラクター１体を選び、そのキャラクターはこのターン、果敢 +３を得る。（果敢 +３を持つキャラクターはチャレンジしている間、+３(攻撃力)される。）";
     }
 }

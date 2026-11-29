@@ -22,5 +22,6 @@ public class CardInfo_056_JA_01 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【出ておいで】(エグザード)：カードを１枚引く。";
     }
 }

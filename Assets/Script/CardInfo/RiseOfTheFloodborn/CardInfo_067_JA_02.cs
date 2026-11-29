@@ -22,5 +22,6 @@ public class CardInfo_067_JA_02 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【ふしぎの国へ】 このアイテムを退場させる ： あなたのキャラクター１体を選び、手札に戻す。";
     }
 }

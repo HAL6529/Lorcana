@@ -22,5 +22,6 @@ public class CardInfo_113_JA_02 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）";
     }
 }

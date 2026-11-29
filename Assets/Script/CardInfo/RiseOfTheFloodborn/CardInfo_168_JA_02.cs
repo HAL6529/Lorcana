@@ -22,5 +22,6 @@ public class CardInfo_168_JA_02 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【これを探しとるのか？】あなたが他のアイテムをプレイするたび、１(インク)を支払うことでカードを１枚引いてもよい。";
     }
 }

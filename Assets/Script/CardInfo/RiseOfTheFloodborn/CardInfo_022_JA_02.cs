@@ -22,5 +22,6 @@ public class CardInfo_022_JA_02 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【ハックション！】あなたがこのキャラクターか他の７人のこびと・キャラクターをプレイするたび、キャラクター１体を選び、このターン、-１(攻撃力)してもよい。";
     }
 }

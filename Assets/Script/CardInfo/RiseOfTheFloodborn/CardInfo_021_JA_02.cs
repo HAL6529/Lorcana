@@ -22,5 +22,6 @@ public class CardInfo_021_JA_02 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【あくび】このキャラクターはエグザートで場に出る。";
     }
 }

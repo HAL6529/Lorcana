@@ -22,5 +22,6 @@ public class CardInfo_169_JA_02 : CardInfo
         this.title = EnumController.Title.Zootopia;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【ジャンボ・ポップ】このアイテムをプレイしたとき、カードを１枚引いてもよい。\r\n 【赤スギなんだ】このアイテムを退場させる ： キャラクター１体を選び、２ダメージまで取り除く。";
     }
 }

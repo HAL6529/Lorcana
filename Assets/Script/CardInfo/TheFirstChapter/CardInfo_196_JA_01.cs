@@ -22,5 +22,6 @@ public class CardInfo_196_JA_01 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "アイテム１つを選び、退場させる。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_172_JA_02 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【我が身を盾に】あなたの他のキャラクター１体にダメージが与えられるなら、代わりにこのキャラクターにそのダメージと同じ数のダメージ・カウンターを置く。";
     }
 }

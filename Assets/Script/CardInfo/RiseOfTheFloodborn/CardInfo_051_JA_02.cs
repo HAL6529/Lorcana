@@ -22,5 +22,6 @@ public class CardInfo_051_JA_02 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【行くぞ！】このキャラクターをプレイしたとき、またはこれが場を離れたとき、ロアを１つ得る。";
     }
 }

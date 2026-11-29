@@ -22,5 +22,6 @@ public class CardInfo_178_JA_01 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【逮捕する！】コスト２以下のキャラクターはあなたのキャラクターにチャレンジできない。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_035_JA_02 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【学びの徒】このキャラクターがクエストするたび、あなたの他のキャラクター１体を選び、手札に戻すことでロアを２つ得てもよい。";
     }
 }

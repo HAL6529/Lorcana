@@ -22,5 +22,6 @@ public class CardInfo_084_JA_01 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "魔除（対戦相手はチャレンジ以外でこのキャラクターを選べない。）\r\n【触るなよ！】このキャラクターがチャレンジされて退場したとき、チャレンジしたキャラクターを退場させてもよい。";
     }
 }

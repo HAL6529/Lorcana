@@ -22,5 +22,6 @@ public class CardInfo_020_JA_02 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【魔法の髪】 (エグザード)： キャラクター１体を選び、２ダメージまで取り除く。";
     }
 }

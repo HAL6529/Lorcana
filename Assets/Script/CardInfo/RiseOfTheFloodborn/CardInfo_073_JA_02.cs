@@ -22,5 +22,6 @@ public class CardInfo_073_JA_02 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【スクイーク】あなたがフラッドボーン・キャラクターをプレイするたび、それに変身を使ったなら、各対戦相手はカードを１枚選んで捨てる。";
     }
 }

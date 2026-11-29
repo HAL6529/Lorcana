@@ -22,5 +22,6 @@ public class CardInfo_132_JA_02 : CardInfo
         this.title = EnumController.Title.TheGreatMouseDetective;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "ダメージを受けているキャラクター１体を選び、このターン、+３(攻撃力)する。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_205_JA_02 : CardInfo
         this.title = EnumController.Title.WinnieThePooh;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "歌声３（このキャラクターは歌を歌う際にコスト３として扱う。）";
     }
 }

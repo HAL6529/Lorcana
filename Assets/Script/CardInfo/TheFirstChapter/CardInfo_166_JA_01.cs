@@ -22,5 +22,6 @@ public class CardInfo_166_JA_01 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【ここにななつのココナッツ】あなたがキャラクターをプレイするたび、キャラクター１体を選び、２ダメージまで取り除いてもよい。";
     }
 }

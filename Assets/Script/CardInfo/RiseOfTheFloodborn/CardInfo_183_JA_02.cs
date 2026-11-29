@@ -22,5 +22,6 @@ public class CardInfo_183_JA_02 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身２（２(インク)を支払うことでこのカードをあなたの《ジャファー》の上にプレイしてもよい。）\r\n 【それでは続きといこう】あなたのターンの間、このキャラクターがチャレンジ中に他のキャラクター１体を退場させるたび、カードを１枚引いてもよい。";
     }
 }

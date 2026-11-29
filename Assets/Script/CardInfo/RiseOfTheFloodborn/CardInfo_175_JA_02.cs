@@ -22,5 +22,6 @@ public class CardInfo_175_JA_02 : CardInfo
         this.title = EnumController.Title.Zootopia;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【命令違反だ！】あなたがフラッドボーン・キャラクターをプレイするたび、対戦相手の各キャラクターに１ダメージを与える。";
     }
 }

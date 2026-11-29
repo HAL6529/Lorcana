@@ -22,5 +22,6 @@ public class CardInfo_033_JA_01 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【誕生日の光】(エグザード)：このターン、あなたが次にキャラクターをプレイするコストの支払いは１(インク)減る。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_105_JA_01 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【行き当たりばったり】 このキャラクターをプレイしたとき、各対戦相手はロアを１つ失う。";
     }
 }

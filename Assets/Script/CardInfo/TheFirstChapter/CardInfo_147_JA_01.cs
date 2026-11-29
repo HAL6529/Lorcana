@@ -22,5 +22,6 @@ public class CardInfo_147_JA_01 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【悪い話じゃないな】このキャラクターをプレイしたとき、対戦相手のキャラクター１体を選び、そのキャラクターのプレイヤーのインクウェルに裏向きで置いてもよい。";
     }
 }

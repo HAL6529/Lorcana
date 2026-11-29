@@ -22,5 +22,6 @@ public class CardInfo_042_JA_02 : CardInfo
         this.title = EnumController.Title.Cinderella;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【大丈夫、任せて】あなたが《シンデレラ》という名前のキャラクターをプレイするたび、キャラクター１体を選び、エグザートしてもよい。";
     }
 }

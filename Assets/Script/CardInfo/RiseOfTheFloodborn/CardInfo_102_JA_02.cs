@@ -22,5 +22,6 @@ public class CardInfo_102_JA_02 : CardInfo
         this.title = EnumController.Title.TheGreatMouseDetective;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【バタン！ズドン！ビューン！】このアイテムを退場させる ： 各対戦相手はロアを２つ失う。";
     }
 }

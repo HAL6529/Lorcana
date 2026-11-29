@@ -22,5 +22,6 @@ public class CardInfo_088_JA_01 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身５（５(インク)を支払うことでこのカードをあなたの《ミッキーマウス》の上にプレイしてもよい。）\r\n【ミスディレクション】あなたがアクションをプレイするたび、対戦相手のキャラクター１体を選び、そのキャラクターはそれのプレイヤーの次のターンの間、クエストできない。";
     }
 }

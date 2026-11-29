@@ -22,5 +22,6 @@ public class CardInfo_072_JA_02 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "変身３（３(インク)を支払うことでこのカードをあなたの《ベル》の上にプレイしてもよい。）\r\n 【トゲ付きの矢】このキャラクターがチャレンジされるたび、チャレンジしたキャラクターのプレイヤーは手札をすべて捨てる。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_213_JA_01 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "変身３（３(インク)を支払うことでこのカードをあなたの《オーロラ》の上にプレイしてもよい。）\r\n 【守りの抱擁】あなたの他のキャラクターは魔除を得る。（対戦相手はチャレンジ以外で魔除を持つあなたのキャラクターを選べない。）";
     }
 }

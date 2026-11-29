@@ -22,5 +22,6 @@ public class CardInfo_199_JA_01 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "カードを２枚引き、その後カードを２枚選んで捨てる。";
     }
 }

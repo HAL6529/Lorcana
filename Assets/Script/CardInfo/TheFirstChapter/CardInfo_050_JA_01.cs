@@ -22,5 +22,6 @@ public class CardInfo_050_JA_01 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【丈夫で長持ち】このキャラクターがチャレンジ中に退場したとき、このカードをあなたの手札に戻してもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_173_JA_02 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "変身３（３(インク)を支払うことでこのカードをあなたの《野獣》の上にプレイしてもよい。）\r\n 【これでいいんだ】あなたのターン開始時、このキャラクターが１ダメージも受けていないなら、カードを１枚引く。そうでないなら、これはこのターン、+４(攻撃力)される。";
     }
 }

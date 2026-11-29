@@ -22,5 +22,6 @@ public class CardInfo_029_JA_01 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "コスト５以下のキャラクター１枚をコストを支払わずにプレイしてもよい。";
     }
 }

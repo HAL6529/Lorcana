@@ -22,5 +22,6 @@ public class CardInfo_085_JA_02 : CardInfo
         this.title = EnumController.Title.Cinderella;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【ネズミ狩り】このキャラクターをプレイしたとき、各対戦相手はアクション・カードを１枚選んで捨てないかぎり、カードを２枚選んで捨てる。";
     }
 }

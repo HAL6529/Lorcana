@@ -22,5 +22,6 @@ public class CardInfo_089_JA_02 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "魔除（対戦相手はチャレンジ以外でこのキャラクターを選べない。）\r\n 【死刑に処す】対戦相手がカードを１枚以上捨てるたび、捨てられたカードと同じ数のカードを引いてもよい。";
     }
 }

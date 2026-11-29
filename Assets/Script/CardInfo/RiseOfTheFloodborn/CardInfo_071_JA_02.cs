@@ -22,5 +22,6 @@ public class CardInfo_071_JA_02 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【文字だけでも面白いわ】いずれかの対戦相手の手札が０枚である間、このキャラクターは+２(ロア値)される。";
     }
 }

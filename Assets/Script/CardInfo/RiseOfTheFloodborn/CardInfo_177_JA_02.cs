@@ -22,5 +22,6 @@ public class CardInfo_177_JA_02 : CardInfo
         this.title = EnumController.Title.Cinderella;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身５（５(インク)を支払うことでこのカードをあなたの《シンデレラ》の上にプレイしてもよい。）\r\n 耐久 +２（このキャラクターに与えられるダメージは２減る。）\r\n 【歌う剣】あなたが歌をプレイするたび、このキャラクターはこのターン、レディしているキャラクターにチャレンジできる。";
     }
 }

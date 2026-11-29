@@ -22,5 +22,6 @@ public class CardInfo_186_JA_02 : CardInfo
         this.title = EnumController.Title.ThePrincessAndTheFrog;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【お返し】このキャラクターは１ダメージも受けていない間、+４(攻撃力)される。";
     }
 }

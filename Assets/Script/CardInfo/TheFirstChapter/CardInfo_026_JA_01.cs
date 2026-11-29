@@ -22,5 +22,6 @@ public class CardInfo_026_JA_01 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "キャラクター１体を選び、このターン、-２(攻撃力)する。";
     }
 }

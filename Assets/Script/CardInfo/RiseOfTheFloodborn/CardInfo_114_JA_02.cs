@@ -22,5 +22,6 @@ public class CardInfo_114_JA_02 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身２（２(インク)を支払うことでこのカードをあなたの《ミニーマウス》の上にプレイしてもよい。）\r\n 回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【海底探検】各ターン、あなたが２枚目のアクションをプレイするたび、このキャラクターはこのターン、+２(ロア値)される。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_216_JA_01 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "変身４（４(インク)を支払うことでこのカードをあなたの《ティンカー・ベル》の上にプレイしてもよい。）\r\n 【ぐらぐら言わせてあげる！】このキャラクターをプレイしたとき、対戦相手の各キャラクターに１ダメージを与える。\r\n 【ちっさい海賊ね！】あなたのターンの間、このキャラクターがチャレンジ中に他のキャラクター１体を退場させるたび、対戦相手のキャラクター１体を選び、２ダメージを与えてもよい。";
     }
 }

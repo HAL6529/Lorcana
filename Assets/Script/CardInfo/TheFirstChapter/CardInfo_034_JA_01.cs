@@ -22,5 +22,6 @@ public class CardInfo_034_JA_01 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【さあ、歌って！】あなたが歌をプレイするたび、１(インク)を支払うことでカードを１枚引いてもよい。";
     }
 }

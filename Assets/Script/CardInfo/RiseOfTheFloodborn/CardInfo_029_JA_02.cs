@@ -22,5 +22,6 @@ public class CardInfo_029_JA_02 : CardInfo
         this.title = EnumController.Title.RayaAndTheLastDragon;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "このターンにチャレンジされたキャラクター１体を選び、退場させる。";
     }
 }

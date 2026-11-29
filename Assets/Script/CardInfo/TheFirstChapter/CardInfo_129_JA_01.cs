@@ -22,5 +22,6 @@ public class CardInfo_129_JA_01 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "キャラクター１体を選び、そのキャラクターはこのターン、\r\n突進を得る。（突進を持つキャラクターはプレイされたターンにチャレンジできる。）";
     }
 }

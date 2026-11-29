@@ -22,5 +22,6 @@ public class CardInfo_134_JA_02 : CardInfo
         this.title = EnumController.Title.TheGreatMouseDetective;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【どうなるかはわかっているな】(エグザード)，２(インク)： あなたのキャラクター１体を選び、そのキャラクターが受けているダメージと同じ数のカードを引き、その後それを退場させる。";
     }
 }

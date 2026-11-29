@@ -22,5 +22,6 @@ public class CardInfo_001_JA_02 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【照れちゃう！】このキャラクターはあなたの場に他の７人のこびと・キャラクターがいないかぎり、クエストできない。";
     }
 }

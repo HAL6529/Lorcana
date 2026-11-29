@@ -22,5 +22,6 @@ public class CardInfo_090_JA_01 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【夢みるのはやめて】このキャラクターがエグザートである間、対戦相手のキャラクターはクエストできない。";
     }
 }

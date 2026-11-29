@@ -22,5 +22,6 @@ public class CardInfo_161_JA_02 : CardInfo
         this.title = EnumController.Title.WinnieThePooh;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【はちみつのつぼ】このキャラクターがクエストするたび、あなたの手札１枚をインクウェルに裏向きで置いてもよい。（インクウェル・シンボルは必要とされない。）";
     }
 }

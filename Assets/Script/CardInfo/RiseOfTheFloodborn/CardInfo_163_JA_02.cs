@@ -22,5 +22,6 @@ public class CardInfo_163_JA_02 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "（コスト４以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n あなたのキャラクター全員はあなたの次のターンの始めまで、耐久 +２を得る。（耐久 +２を持つキャラクターに与えられるダメージは２減る。）";
     }
 }

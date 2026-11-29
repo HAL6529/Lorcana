@@ -22,5 +22,6 @@ public class CardInfo_033_JA_02 : CardInfo
         this.title = EnumController.Title.RayaAndTheLastDragon;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【蘇る命】(エグザード)，３(インク) ： あなたの捨て札から支援を持つキャラクター・カード１枚を手札に戻す。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_050_JA_02 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【容赦はせんからな！】このキャラクターをプレイしたとき、またはこれが場を離れたとき、キャラクター１体を選び、そのキャラクターはこのターン、果敢+３を得る。（果敢+３を持つキャラクターはチャレンジしている間、+３(攻撃力)される。）";
     }
 }

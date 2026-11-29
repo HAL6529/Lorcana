@@ -22,5 +22,6 @@ public class CardInfo_152_JA_01 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【試してみよう】このキャラクターがクエストするたび、このターン、あなたが次にアイテムをプレイするコストの支払いは２(インク)減る。\r\n　【成功だ！】あなたがアイテムをプレイするたび、カードを１枚引いてもよい。";
     }
 }

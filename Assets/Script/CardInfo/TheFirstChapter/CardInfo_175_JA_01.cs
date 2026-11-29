@@ -22,5 +22,6 @@ public class CardInfo_175_JA_01 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身３（３を支払うことでこのカードをあなたの《フック船長》の上にプレイしてもよい。）\r\n 果敢 +３（このキャラクターはチャレンジしている間、+３(攻撃力)される。）\r\n 【分捕ったピクシー・ダスト】コスト３以下のキャラクターはこのキャラクターにチャレンジできない。";
     }
 }

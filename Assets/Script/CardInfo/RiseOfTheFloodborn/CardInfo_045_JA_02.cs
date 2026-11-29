@@ -22,5 +22,6 @@ public class CardInfo_045_JA_02 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【さて、ここはどこだ？】このキャラクターが退場したとき、カードを１枚引いてもよい。";
     }
 }

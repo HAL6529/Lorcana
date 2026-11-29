@@ -22,5 +22,6 @@ public class CardInfo_198_JA_02 : CardInfo
         this.title = EnumController.Title.RayaAndTheLastDragon;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "キャラクター１体を選び、そのキャラクターはこのターン、果敢+２と耐久+２を得る。（果敢+２を持つキャラクターはチャレンジしている間、+２(攻撃力)される。耐久+２を持つキャラクターに与えられるダメージは２減る。）";
     }
 }

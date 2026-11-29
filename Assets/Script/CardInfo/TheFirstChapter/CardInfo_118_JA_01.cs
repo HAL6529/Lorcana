@@ -22,5 +22,6 @@ public class CardInfo_118_JA_01 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【常在戦場】あなたのターンの間、このキャラクターがチャレンジ中に他のキャラクター１体を退場させるたび、あなたの他のキャラクター全員はこのターン、+１(ロア値)される。";
     }
 }

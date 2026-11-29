@@ -22,5 +22,6 @@ public class CardInfo_006_JA_02 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【変わり者】このキャラクターが退場したとき、あなたの他の７人のこびと・キャラクター全員はあなたの次のターンの始めまで、+２(攻撃力)される。";
     }
 }

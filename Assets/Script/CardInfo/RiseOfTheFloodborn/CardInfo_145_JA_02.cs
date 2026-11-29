@@ -22,5 +22,6 @@ public class CardInfo_145_JA_02 : CardInfo
         this.title = EnumController.Title.OneHundredAndOneDalmatians;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身３（３(インク)を支払うことでこのカードをあなたの《クルエラ》の上にプレイしてもよい。）\r\n 【な～にをバカ言ってんだよ】このキャラクターがクエストするたび、対戦相手のキャラクター１体を選び、このターン、-２(攻撃力)する。";
     }
 }

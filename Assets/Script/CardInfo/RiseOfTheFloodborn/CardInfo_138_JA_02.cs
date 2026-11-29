@@ -22,5 +22,6 @@ public class CardInfo_138_JA_02 : CardInfo
         this.title = EnumController.Title.TheGreatMouseDetective;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身５（５(インク)を支払うことでこのカードをあなたの《バジル》の上にプレイしてもよい。）\r\n 【チャンスは常にある】このキャラクターをプレイしたとき、それに変身を使ったなら、カードを２枚引いてもよい。";
     }
 }

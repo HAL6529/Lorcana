@@ -22,5 +22,6 @@ public class CardInfo_087_JA_01 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【ワンダーボーイ】このキャラクターをプレイしたとき、キャラクター１体を選び、このターン、+２(攻撃力)する。";
     }
 }

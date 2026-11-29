@@ -22,5 +22,6 @@ public class CardInfo_164_JA_02 : CardInfo
         this.title = EnumController.Title.DuckTales;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "あなたのアイテム１つを選び、退場させることでキャラクター１体を選び、５ダメージを与える。";
     }
 }

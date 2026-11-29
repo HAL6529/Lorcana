@@ -22,5 +22,6 @@ public class CardInfo_093_JA_02 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【これなら誰にもわかるまい】(エグザード)，キャラクター・カードを１枚選んで捨てる ： その捨てたキャラクターの(ロア値)と同じ数のロアを得る。";
     }
 }

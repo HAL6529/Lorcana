@@ -22,5 +22,6 @@ public class CardInfo_070_JA_02 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【力が湧いてくる】対戦相手のキャラクター１体がダメージを受けるたび、このキャラクターをレディしてもよい。";
     }
 }

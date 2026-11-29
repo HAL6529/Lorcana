@@ -22,5 +22,6 @@ public class CardInfo_162_JA_02 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "各プレイヤーは自分のキャラクター１体を選び、そのキャラクターをインクウェルにエグザートかつ裏向きで置く。";
     }
 }

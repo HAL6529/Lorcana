@@ -22,5 +22,6 @@ public class CardInfo_058_JA_01 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n【忠実で献身的】あなたの《ピーター・パン》という名前のキャラクターは果敢+１を得る。（果敢+１を持つキャラクターはチャレンジしている間、+１(攻撃力)される。）";
     }
 }

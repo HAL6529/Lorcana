@@ -10,7 +10,7 @@ public class CardInfo_095_JA_01 : CardInfo
         this.inkCost = 3;
         this.availableInk = false;
         this.cardName1 = "MOTHER KNOWS BEST";
-        this.cardName2 = "";
+        this.cardName2 = "お母様はあなたの味方";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_095_JA_01 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "（コスト３以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n　キャラクター１体を選び、そのキャラクターのプレイヤーの手札に戻す。";
     }
 }

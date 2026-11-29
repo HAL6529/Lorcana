@@ -22,5 +22,6 @@ public class CardInfo_054_JA_02 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【とびつく前によく見なきゃ】このキャラクターをプレイしたとき、またはこれが場を離れたとき、あなたのデッキの一番上のカードを見る。それをあなたのデッキの一番上か一番下に置く。";
     }
 }

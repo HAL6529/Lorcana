@@ -22,5 +22,6 @@ public class CardInfo_034_JA_02 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【ヘンな歌】(エグザード)： あなたがこのターンに歌をプレイしていたなら、ロアを１つ得る。";
     }
 }

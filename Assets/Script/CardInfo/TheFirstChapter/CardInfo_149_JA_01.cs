@@ -22,5 +22,6 @@ public class CardInfo_149_JA_01 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身３（３(インク)を支払うことでこのカードをあなたの《ジャスミン》の上にプレイしてもよい。）\r\n　【女王の庇護】このキャラクターをプレイしたとき、またはこれがクエストするたび、あなたの各キャラクターからそれぞれ２ダメージまで取り除いてもよい。";
     }
 }

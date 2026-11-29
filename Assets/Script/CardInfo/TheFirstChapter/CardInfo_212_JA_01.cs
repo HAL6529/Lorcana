@@ -22,5 +22,6 @@ public class CardInfo_212_JA_01 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "突進（このキャラクターはプレイされたターンにチャレンジできる。）\r\n 暴勇（このキャラクターはクエストできず、可能ならチャレンジする。）";
     }
 }

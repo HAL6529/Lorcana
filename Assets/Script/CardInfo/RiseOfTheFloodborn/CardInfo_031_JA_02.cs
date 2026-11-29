@@ -10,7 +10,7 @@ public class CardInfo_031_JA_02 : CardInfo
         this.inkCost = 3;
         this.availableInk = true;
         this.cardName1 = "WORLD'S GREATEST CRIMINAL MIND";
-        this.cardName2 = "";
+        this.cardName2 = "世界一の大悪党";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_031_JA_02 : CardInfo
         this.title = EnumController.Title.TheGreatMouseDetective;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "（コスト３以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n ５(攻撃力)以上のキャラクター１体を選び、退場させる。 ";
     }
 }

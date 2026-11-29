@@ -22,5 +22,6 @@ public class CardInfo_110_JA_01 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "暴勇（このキャラクターはクエストできず、可能ならチャレンジする。）";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_158_JA_01 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【腹黒い計画】このキャラクターをプレイしたとき、対戦相手のキャラクター１体を選び、このターン、-５(攻撃力)する。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_086_JA_01 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【お茶会】このキャラクターがチャレンジされるたび、カードを１枚引いてもよい。";
     }
 }

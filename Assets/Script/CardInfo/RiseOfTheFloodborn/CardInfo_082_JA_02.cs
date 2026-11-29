@@ -22,5 +22,6 @@ public class CardInfo_082_JA_02 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身２（２(インク)を支払うことでこのカードをあなたの《フリン・ライダー》の上にプレイしてもよい。）\r\n 回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【極めつけのビッグなお宝】このキャラクターは対戦相手全員の手札にあるカードと同じ数だけ-１(ロア値)される。";
     }
 }

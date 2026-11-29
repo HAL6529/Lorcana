@@ -22,5 +22,6 @@ public class CardInfo_169_JA_01 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【癒しの花粉】このアイテムを退場させる：キャラクター１体を選び、３ダメージまで取り除く。";
     }
 }

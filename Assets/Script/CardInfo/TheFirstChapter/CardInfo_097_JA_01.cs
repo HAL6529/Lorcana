@@ -22,5 +22,6 @@ public class CardInfo_097_JA_01 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "このターン、あなたのキャラクター１体がクエストするたび、各対戦相手はロアを１つ失う。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_106_JA_02 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【怒ったぞ！】このキャラクターはこれが受けているダメージと同じ数だけ +１(ロア値)される。";
     }
 }

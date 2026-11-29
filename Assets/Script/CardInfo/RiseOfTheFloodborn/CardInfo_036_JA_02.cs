@@ -22,5 +22,6 @@ public class CardInfo_036_JA_02 : CardInfo
         this.title = EnumController.Title.Pinocchio;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【霊妙の輝き】あなたがフラッドボーン・キャラクターをプレイするたび、カードを１枚引いてもよい。";
     }
 }

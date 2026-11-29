@@ -22,5 +22,6 @@ public class CardInfo_203_JA_02 : CardInfo
         this.title = EnumController.Title.TheTaleOfAMouse;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【防具】 (エグザード)： キャラクター１体を選び、そのキャラクターはあなたの次のターンの始めまで、耐久+１を得る。（耐久+１を持つキャラクターに与えられるダメージは１減る。）";
     }
 }

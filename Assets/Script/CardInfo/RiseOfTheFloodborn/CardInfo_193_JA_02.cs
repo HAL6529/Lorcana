@@ -22,5 +22,6 @@ public class CardInfo_193_JA_02 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【散兵】 (エグザード)： キャラクター１体を選び、１ダメージを与える。";
     }
 }

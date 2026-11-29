@@ -22,5 +22,6 @@ public class CardInfo_211_JA_01 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "変身５（５(インク)を支払うことでこのカードをあなたの《アラジン》の上にプレイしてもよい。）\r\n 【大胆なる奪取】あなたのターンの間、このキャラクターがチャレンジ中に他のキャラクター１体を退場させるたび、ロアを２つ得て、各対戦相手はロアを２つ失う。";
     }
 }

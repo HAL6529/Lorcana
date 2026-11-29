@@ -22,5 +22,6 @@ public class CardInfo_135_JA_01 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【耐火性能】(エグザード)，３(インク)：キャラクター１体を選び、レディする。\r\nそのキャラクターはこのターン、クエストできない。";
     }
 }

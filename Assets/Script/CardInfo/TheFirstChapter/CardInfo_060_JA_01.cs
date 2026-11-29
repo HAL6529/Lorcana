@@ -22,5 +22,6 @@ public class CardInfo_060_JA_01 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【仕方ないわね】このキャラクターがクエストするたび、あなたのデッキの一番上のカードを見る。それをあなたのデッキの一番上か一番下に置く。";
     }
 }

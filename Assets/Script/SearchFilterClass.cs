@@ -4,6 +4,8 @@ using UnityEngine;
 
 public class SearchFilterClass
 {
+    public string wordSearchText;
+
     public bool isInkAvailable;
     public bool isInkDisavailable;
 
@@ -116,6 +118,8 @@ public class SearchFilterClass
 
     public SearchFilterClass()
     {
+        wordSearchText = "";
+
         isInkAvailable = true;
         isInkDisavailable = true;
 
@@ -229,6 +233,25 @@ public class SearchFilterClass
 
     public bool isSearchHit(CardInfo m_CardInfo)
     {
+        bool wordSerachJudge = false;
+        if(wordSearchText == "")
+        {
+            wordSerachJudge = true;
+        }
+        string cardName1 = m_CardInfo.GetCardName1();
+        string cardName2 = m_CardInfo.GetCardName2();
+        string cardText = m_CardInfo.GetCardText();
+
+        if (cardName1.Contains(wordSearchText) || cardName2.Contains(wordSearchText) || cardText.Contains(wordSearchText))
+        {
+            wordSerachJudge = true;
+        }
+
+        if (!wordSerachJudge)
+        {
+            return false;
+        }
+
         bool inkwell =m_CardInfo.GetAvailableInk();
         bool inkwellJudge = false;
 

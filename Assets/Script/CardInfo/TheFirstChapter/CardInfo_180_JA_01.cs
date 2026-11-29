@@ -22,5 +22,6 @@ public class CardInfo_180_JA_01 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【仕組まれた事故】このキャラクターがクエストするたび、キャラクター１体を選び、１ダメージを与えてもよい。";
     }
 }

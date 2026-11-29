@@ -22,5 +22,6 @@ public class CardInfo_113_JA_01 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【ドラゴンの炎】このキャラクターをプレイしたとき、キャラクター１体を選び、退場させてもよい。";
     }
 }

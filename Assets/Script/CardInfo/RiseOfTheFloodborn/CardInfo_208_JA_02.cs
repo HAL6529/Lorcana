@@ -22,5 +22,6 @@ public class CardInfo_208_JA_02 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【あたしの勝ち、勝ちよぉ～！】このキャラクターをプレイしたとき、あなたの他のキャラクター２体を選び、手札に戻さないかぎり、これを退場させる。";
     }
 }

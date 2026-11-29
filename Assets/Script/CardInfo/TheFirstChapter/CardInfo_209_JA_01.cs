@@ -22,5 +22,6 @@ public class CardInfo_209_JA_01 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【パッ！】このキャラクターをプレイしたとき、キャラクター１体を選び、そのキャラクターのプレイヤーの手札に戻してもよい。";
     }
 }

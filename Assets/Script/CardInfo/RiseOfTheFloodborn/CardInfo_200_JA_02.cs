@@ -22,5 +22,6 @@ public class CardInfo_200_JA_02 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "キャラクター１体を選び、そのキャラクターはこのターン、レディしているキャラクターにチャレンジできる。";
     }
 }

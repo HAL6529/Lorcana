@@ -22,5 +22,6 @@ public class CardInfo_137_JA_02 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【いいつけ】あなたの他のキャラクターは支援を得る。（支援を持つキャラクターがクエストするたび、他のキャラクター１体を選び、このターン、それの(攻撃力)を選んだキャラクターの(攻撃力)に加えてもよい。）\r\n 【私、何をしたの？】このキャラクターは１０以上である間、+４(ロア値)される。";
     }
 }
