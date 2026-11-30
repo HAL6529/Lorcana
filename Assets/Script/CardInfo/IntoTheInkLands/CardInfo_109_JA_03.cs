@@ -22,5 +22,6 @@ public class CardInfo_109_JA_03 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【この地図が導いてくれる！】このキャラクターをプレイしたとき、コスト４以下のロケーション１枚をコストを支払わずにプレイしてもよい。\r\n 【僕が舵を握る】あなたがロケーションをプレイするたび、このキャラクターをコストを支払わずにそのロケーションに移動してもよい。";
     }
 }

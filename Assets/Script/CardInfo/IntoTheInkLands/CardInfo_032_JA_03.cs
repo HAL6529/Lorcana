@@ -22,5 +22,6 @@ public class CardInfo_032_JA_03 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "";
     }
 }

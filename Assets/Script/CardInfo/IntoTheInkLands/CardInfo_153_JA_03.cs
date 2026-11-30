@@ -22,5 +22,6 @@ public class CardInfo_153_JA_03 : CardInfo
         this.title = EnumController.Title.TheRescuers;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【もうネズミは追えん】このキャラクターが退場したとき、このカードをあなたのインクウェルにエグザートかつ裏向きで置いてもよい。";
     }
 }

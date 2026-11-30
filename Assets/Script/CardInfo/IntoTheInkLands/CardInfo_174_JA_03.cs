@@ -22,5 +22,6 @@ public class CardInfo_174_JA_03 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【巨人族の呼び声】(エグザード)： あなたのタイタン・キャラクター全員をレディする。";
     }
 }

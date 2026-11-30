@@ -22,5 +22,6 @@ public class CardInfo_124_JA_03 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【キツネの悪知恵】あなたの場に《ピーター・パン》という名前のキャラクターがいるなら、このキャラクターをプレイするコストの支払いは１(インク)減る。\r\n 回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）";
     }
 }

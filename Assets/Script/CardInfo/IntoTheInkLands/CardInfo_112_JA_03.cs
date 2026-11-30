@@ -22,5 +22,6 @@ public class CardInfo_112_JA_03 : CardInfo
         this.title = EnumController.Title.TheRescuers;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【どうかしてる女】このキャラクターをプレイしたとき、対戦相手の３(攻撃力)以下のキャラクター１体を選び、退場させる。";
     }
 }

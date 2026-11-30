@@ -22,5 +22,6 @@ public class CardInfo_055_JA_03 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【竜巻】(エグザード)： あなたの場のタイタン・キャラクターと同じ数のロアを得る。";
     }
 }

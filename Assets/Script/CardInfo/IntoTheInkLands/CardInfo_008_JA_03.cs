@@ -22,5 +22,6 @@ public class CardInfo_008_JA_03 : CardInfo
         this.title = EnumController.Title.OneHundredAndOneDalmatians;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【ピンピンしてる！】(エグザード)： あなたのデッキの上からカードを３枚公開する。コスト２以下の各キャラクター・カードを手札に加えてもよい。残りを好きな順番でデッキの一番下に置く。\r\n 【わんちゃんたちの大チャンス】このキャラクターがクエストするたび、あなたの場に他のキャラクターが４体以上いるなら、あなたの他のキャラクター全員はこのターン、+１(ロア値)される。";
     }
 }

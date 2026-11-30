@@ -22,5 +22,6 @@ public class CardInfo_029_JA_03 : CardInfo
         this.title = EnumController.Title.RayaAndTheLastDragon;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【古代の力】このアイテムを退場させる ： あなたの各キャラクターからそれぞれ２ダメージまで取り除く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_119_JA_03 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "突進（このキャラクターはプレイされたターンにチャレンジできる。）\r\n 【ティンクこっちだ！】あなたの場に《ティンカー・ベル》という名前のキャラクターがいる間、このキャラクターは +２(攻撃力)される。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_060_JA_03 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "キャラクター１体を選び、そのキャラクターからダメージ・カウンター１つを、選んだ対戦相手のキャラクター１体に移動する。";
     }
 }

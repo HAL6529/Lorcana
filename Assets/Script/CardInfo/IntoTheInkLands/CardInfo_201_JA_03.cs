@@ -22,5 +22,6 @@ public class CardInfo_201_JA_03 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【ゲートの鍵】(エグザード)： このターン、あなたが次にロケーションをプレイするコストの支払いは１(インク)減る。\r\n 【道を示す】あなたがあなたのキャラクターをロケーションに移動させるコストの支払いは１(インク)減る。";
     }
 }

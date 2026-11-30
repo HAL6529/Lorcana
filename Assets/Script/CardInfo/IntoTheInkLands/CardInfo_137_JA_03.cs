@@ -22,5 +22,6 @@ public class CardInfo_137_JA_03 : CardInfo
         this.title = EnumController.Title.AtlantisTheLostEmpire;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "魔除（対戦相手はチャレンジ以外でこのキャラクターを選べない。）\r\n 【スペアパーツ】このキャラクターがクエストするたび、あなたのアイテム１つをレディする。";
     }
 }

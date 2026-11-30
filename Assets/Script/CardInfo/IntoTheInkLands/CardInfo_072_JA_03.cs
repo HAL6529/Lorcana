@@ -22,5 +22,6 @@ public class CardInfo_072_JA_03 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【不気味な2匹】あなたの《ジェットサム》という名前のキャラクターは+３(攻撃力)される。";
     }
 }

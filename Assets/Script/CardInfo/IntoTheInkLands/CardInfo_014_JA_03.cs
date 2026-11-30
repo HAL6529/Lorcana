@@ -22,5 +22,6 @@ public class CardInfo_014_JA_03 : CardInfo
         this.title = EnumController.Title.OneHundredAndOneDalmatians;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【ワンワン！】(エグザード)： キャラクター１体を選び、あなたの次のターンの始めまで、-２(攻撃力)する。";
     }
 }

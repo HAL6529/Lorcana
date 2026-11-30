@@ -22,5 +22,6 @@ public class CardInfo_128_JA_03 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "暴勇を持つあなたのキャラクター１体を退場させることでそのキャラクターより(攻撃力)の小さいキャラクター１体を選び、退場させる。";
     }
 }

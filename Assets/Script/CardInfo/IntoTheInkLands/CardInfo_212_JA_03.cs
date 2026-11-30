@@ -22,5 +22,6 @@ public class CardInfo_212_JA_03 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【素敵な取り引き】このキャラクターが歌を歌うたび、その歌をあなたの捨て札からコストを支払わずにもう一度プレイしてもよい。そうしたなら、そのカードを捨て札に置く代わりにデッキの一番下に置く。";
     }
 }

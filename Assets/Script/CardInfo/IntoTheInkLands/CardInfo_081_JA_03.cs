@@ -22,5 +22,6 @@ public class CardInfo_081_JA_03 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【擬態能力】あなたは変身を持つキャラクターを、このキャラクターがどの名前でもあるかのようにこれの上にプレイしてもよい。";
     }
 }

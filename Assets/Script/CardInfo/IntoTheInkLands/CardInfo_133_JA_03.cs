@@ -22,5 +22,6 @@ public class CardInfo_133_JA_03 : CardInfo
         this.title = EnumController.Title.DuckTales;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【魔力の源】あなたのターンの間、あなたのキャラクター１体がチャレンジ中に退場するたび、カードを１枚引いてもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_205_JA_03 : CardInfo
         this.title = EnumController.Title.Fantasia;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【邪悪なる力】このキャラクターをプレイするコストの支払いはあなたの捨て札にあるキャラクター・カードと同じ数だけ１(インク)減る。\r\n 【集え亡霊どもよ】このキャラクターをプレイしたとき、あなたの捨て札にあるすべてのキャラクター・カードをデッキに加えてシャッフルする。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_114_JA_03 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【やっぱり呪われてる】このキャラクターはあなたのターンの始めにレディしない。\r\n 【俺がついてるからな】２(インク)： このキャラクターをレディする。これはこのターン、クエストできない。";
     }
 }

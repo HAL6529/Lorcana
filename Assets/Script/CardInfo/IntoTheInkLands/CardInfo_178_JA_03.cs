@@ -22,5 +22,6 @@ public class CardInfo_178_JA_03 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身４（４(インク)を支払うことであなたの《リトル・ジョン》の上にこのカードをプレイしてもよい。）\r\n 【いいか？大旦那】このキャラクターがエグザートしている間、護衛を持つあなたのキャラクターは耐久 +１を得て、+１(ロア値)される。（耐久 +１を持つキャラクターに与えられるダメージは１減る。）";
     }
 }

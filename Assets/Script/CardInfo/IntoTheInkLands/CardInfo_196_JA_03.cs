@@ -22,5 +22,6 @@ public class CardInfo_196_JA_03 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "キャラクター１体かロケーション１つを選び、２ダメージを与える。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_192_JA_03 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【明け渡すか、戦うかだ】このキャラクターをプレイしたとき、またはあなたのターンの間、これがチャレンジ中に他のキャラクター１体を退場させるたび、以下から１つを選んでもよい。\r\n ・カードを２枚引き、その後カードを２枚選んで捨てる。\r\n ・キャラクター１体を選び、２ダメージを与える。";
     }
 }

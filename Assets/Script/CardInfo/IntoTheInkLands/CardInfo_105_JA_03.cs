@@ -22,5 +22,6 @@ public class CardInfo_105_JA_03 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【仇敵】あなたのターンの間、このキャラクターがチャレンジ中に他のキャラクター１体を退場させるたび、これをレディする。これはこのターン、クエストできない。\r\n 【臆病スズメめ！】《ピーター・パン》という名前のキャラクターは回避を失い、回避を得られない。";
     }
 }

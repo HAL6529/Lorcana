@@ -22,5 +22,6 @@ public class CardInfo_116_JA_03 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《モアナ》の上にこのカードをプレイしてもよい。）\r\n 【私の船へようこそ】このキャラクターがロケーションにいる間、これがクエストするたび、そのロケーションにいる他のキャラクター全員をレディする。それらのキャラクターはこのターン、クエストできない。";
     }
 }

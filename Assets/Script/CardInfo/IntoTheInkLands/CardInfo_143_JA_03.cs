@@ -22,5 +22,6 @@ public class CardInfo_143_JA_03 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "変身５（５(インク)を支払うことであなたの《タラおばあちゃん》の上にこのカードをプレイしてもよい。）\r\n 【お前はだれか？】あなたのインクウェルにカード１枚が置かれるたび、ロアを１つ得る。";
     }
 }

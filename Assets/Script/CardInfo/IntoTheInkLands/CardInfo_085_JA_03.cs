@@ -22,5 +22,6 @@ public class CardInfo_085_JA_03 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【あたしに任せな】このキャラクターはロケーションにいる間、+３(攻撃力)される。\r\n 【待ちなよ】このキャラクターがロケーションにいる間、これが他のキャラクター１体にチャレンジするたび、カードを１枚引いてもよい。";
     }
 }

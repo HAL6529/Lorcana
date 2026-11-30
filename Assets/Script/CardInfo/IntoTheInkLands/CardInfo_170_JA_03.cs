@@ -22,5 +22,6 @@ public class CardInfo_170_JA_03 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【生まれかわり】ここにいるキャラクター１体が退場するたび、そのカードをあなたのインクウェルにエグザートかつ裏向きで置いてもよい。";
     }
 }

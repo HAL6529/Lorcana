@@ -22,5 +22,6 @@ public class CardInfo_131_JA_03 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "あなたのキャラクターを２体までコストを支払わずに同じロケーションに移動する。";
     }
 }

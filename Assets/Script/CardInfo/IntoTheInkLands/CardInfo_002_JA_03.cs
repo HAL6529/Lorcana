@@ -22,5 +22,6 @@ public class CardInfo_002_JA_03 : CardInfo
         this.title = EnumController.Title.TheRescuers;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【恐くなんかないぞ】あなたのターン終了時、このキャラクターがエグザートしているなら、あなたの他のキャラクター１体を選び、レディしてもよい。";
     }
 }

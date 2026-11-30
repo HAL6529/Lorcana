@@ -22,5 +22,6 @@ public class CardInfo_130_JA_03 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "あなたのキャラクター全員をレディし、それらの各キャラクターに１ダメージを与える。それらはこのターン、クエストできない。";
     }
 }

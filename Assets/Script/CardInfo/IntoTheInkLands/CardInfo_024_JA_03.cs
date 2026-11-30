@@ -22,5 +22,6 @@ public class CardInfo_024_JA_03 : CardInfo
         this.title = EnumController.Title.OneHundredAndOneDalmatians;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "このターン、あなたのキャラクター１体がクエストするたび、ロアを１つ得る。";
     }
 }

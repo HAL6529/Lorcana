@@ -22,5 +22,6 @@ public class CardInfo_030_JA_03 : CardInfo
         this.title = EnumController.Title.AtlantisTheLostEmpire;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【命の源】(エグザード)： このターン、あなたが次にキャラクターをプレイするコストの支払いは２(インク)減る。";
     }
 }

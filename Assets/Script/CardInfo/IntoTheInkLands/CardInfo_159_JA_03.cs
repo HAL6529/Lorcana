@@ -22,5 +22,6 @@ public class CardInfo_159_JA_03 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "キャラクター１体を選び、このターン、-２(攻撃力)する。カードを１枚引く。";
     }
 }

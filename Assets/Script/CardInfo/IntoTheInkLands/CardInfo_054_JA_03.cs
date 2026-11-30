@@ -22,5 +22,6 @@ public class CardInfo_054_JA_03 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "果敢+３（このキャラクターはチャレンジしている間、+３(攻撃力)される。）\r\n 【古代の闘技】このキャラクターがハイエナ・キャラクター１体にチャレンジするたび、これはそのチャレンジによってダメージを受けない。";
     }
 }

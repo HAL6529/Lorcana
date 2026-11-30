@@ -22,5 +22,6 @@ public class CardInfo_039_JA_03 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【吹雪】(エグザード)： キャラクター１体を選び、エグザートする。";
     }
 }

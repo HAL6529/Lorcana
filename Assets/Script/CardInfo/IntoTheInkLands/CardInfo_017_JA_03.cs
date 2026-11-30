@@ -22,5 +22,6 @@ public class CardInfo_017_JA_03 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身５（５(インク)を支払うことであなたの《プルート》の上にこのカードをプレイしてもよい。）\r\n 護衛（このキャラクターをエグザートで場に出してもよい。あなたのキャラクターにチャレンジする対戦相手のキャラクターは、可能なら護衛を持つキャラクターを選ぶ。）\r\n 【用心犬】あなたのターン開始時、このキャラクターから３ダメージまで取り除く。";
     }
 }

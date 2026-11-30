@@ -22,5 +22,6 @@ public class CardInfo_027_JA_03 : CardInfo
         this.title = EnumController.Title.TheJungleBook;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "ロケーション１つを選び、３ダメージまで取り除く。";
     }
 }

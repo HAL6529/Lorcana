@@ -22,5 +22,6 @@ public class CardInfo_164_JA_03 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【命を創り出す】(エグザード)，２(インク)： あなたのデッキの一番上のカードをインクウェルにエグザートかつ裏向きで置く。";
     }
 }

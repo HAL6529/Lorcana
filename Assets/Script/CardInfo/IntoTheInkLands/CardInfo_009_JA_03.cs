@@ -22,5 +22,6 @@ public class CardInfo_009_JA_03 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "歌声３（このキャラクターは歌を歌う際にコスト３として扱う。）\r\n 【ツアースタッフ】あなたが護衛を持つキャラクターをプレイするたび、キャラクター１体を選び、２ダメージまで取り除いてもよい。";
     }
 }

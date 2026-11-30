@@ -22,5 +22,6 @@ public class CardInfo_069_JA_03 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【クマぢから】このキャラクターがロケーションに移動するたび、これはこのターン、+３(攻撃力)される。";
     }
 }

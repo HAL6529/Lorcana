@@ -22,5 +22,6 @@ public class CardInfo_097_JA_03 : CardInfo
         this.title = EnumController.Title.TaleSpin;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【もう行かなきゃ】(エグザード)： あなたがこのターンにアクションを２枚以上プレイしていたなら、カードを１枚引く。";
     }
 }

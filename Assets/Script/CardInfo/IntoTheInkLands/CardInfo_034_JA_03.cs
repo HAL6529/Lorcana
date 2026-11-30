@@ -22,5 +22,6 @@ public class CardInfo_034_JA_03 : CardInfo
         this.title = EnumController.Title.ThePrincessAndTheFrog;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【夢の街】ここにいるキャラクターはチャレンジされない。";
     }
 }

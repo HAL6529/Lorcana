@@ -22,5 +22,6 @@ public class CardInfo_092_JA_03 : CardInfo
         this.title = EnumController.Title.TaleSpin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【分解】(エグザード)： アイテム１つを選び、退場させる。";
     }
 }

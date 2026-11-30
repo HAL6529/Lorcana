@@ -22,5 +22,6 @@ public class CardInfo_096_JA_03 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "（コスト２以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n カードを２枚引き、その後カードを１枚選んで捨てる。";
     }
 }

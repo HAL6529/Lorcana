@@ -22,5 +22,6 @@ public class CardInfo_108_JA_03 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【牙だ、牙に気をつけろ】このキャラクターがダメージを受けるたび、対戦相手のキャラクター１体を選び、同じ数のダメージを与える。";
     }
 }

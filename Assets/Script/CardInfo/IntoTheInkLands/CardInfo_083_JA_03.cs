@@ -22,5 +22,6 @@ public class CardInfo_083_JA_03 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【税金徴収】このキャラクターがクエストするたび、あなたより多くのロアを持つ各対戦相手はロアを２つ失う。";
     }
 }

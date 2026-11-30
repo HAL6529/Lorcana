@@ -22,5 +22,6 @@ public class CardInfo_082_JA_03 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【物語を聞いてたんだ】各ターンに一度、このキャラクターがロケーションに移動したとき、そのロケーションの(ロア値)と同じ数のロアを得る。";
     }
 }

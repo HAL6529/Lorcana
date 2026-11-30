@@ -22,5 +22,6 @@ public class CardInfo_049_JA_03 : CardInfo
         this.title = EnumController.Title.DuckTales;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身５（５(インク)を支払うことであなたの《マジカ・デ・スペル》の上にこのカードをプレイしてもよい。）\r\n 【全部私のよ！】このキャラクターがクエストするたび、あなたの場のアイテム１つのコストと同じ数のロアを得る。";
     }
 }

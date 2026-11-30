@@ -22,5 +22,6 @@ public class CardInfo_218_JA_03 : CardInfo
         this.title = EnumController.Title.DuckTales;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【今日はもう帰る！】あなたのターンの間、このキャラクターは回避を得る。（このキャラクターは回避を持つキャラクターにチャレンジできる。）\r\n 【頭使わなきゃリッチにはなれん】あなたのターンの間、このキャラクターがチャレンジ中に他のキャラクター１体を退場させるたび、アイテム１枚をコストを支払わずにプレイしてもよい。";
     }
 }

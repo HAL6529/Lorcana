@@ -22,5 +22,6 @@ public class CardInfo_019_JA_03 : CardInfo
         this.title = EnumController.Title.OneHundredAndOneDalmatians;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【たそがれの遠吠え】各ターンに一度、２(インク) ： あなたのデッキの一番上のカードを公開する。それがキャラクター・カードなら、手札に加える。そうでないなら、デッキの一番下に置く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_135_JA_03 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【抜かるんじゃねえぞ野郎ども！】ここにいるキャラクターは突進を得る。（突進を持つキャラクターはプレイされたターンにチャレンジできる。）\r\n 【皆の者デッキへ！】あなたの海賊・キャラクターはコストを支払わずにここに移動できる。";
     }
 }

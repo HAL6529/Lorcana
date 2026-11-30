@@ -22,5 +22,6 @@ public class CardInfo_163_JA_03 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【知識探知】あなたのキャラクター１体がクエストするたび、あなたのデッキの一番上のカードを見てもよい。それをデッキの一番上か一番下に置く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_198_JA_03 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "ロケーション１つかアイテム１つを選び、退場させる。";
     }
 }

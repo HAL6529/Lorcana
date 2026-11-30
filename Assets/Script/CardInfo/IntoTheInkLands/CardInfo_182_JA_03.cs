@@ -22,5 +22,6 @@ public class CardInfo_182_JA_03 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【よびだし】(エグザード)，２(インク)： キャラクター１枚をコストを支払わずにプレイする。";
     }
 }

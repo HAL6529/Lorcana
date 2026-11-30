@@ -22,5 +22,6 @@ public class CardInfo_184_JA_03 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【いけませんて船長】あなたのターン終了時、このキャラクターがエグザートしていてあなたの場にキャプテン・キャラクターがいないなら、このキャラクターに１ダメージを与える。";
     }
 }

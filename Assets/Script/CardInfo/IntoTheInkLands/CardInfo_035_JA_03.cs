@@ -22,5 +22,6 @@ public class CardInfo_035_JA_03 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【ますますふしぎだわ】(エグザード)： 対戦相手のキャラクター１体を選び、そのキャラクターと、それと同じ名前の対戦相手の他のキャラクター全員をエグザートする。";
     }
 }

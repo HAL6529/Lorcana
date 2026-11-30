@@ -22,5 +22,6 @@ public class CardInfo_142_JA_03 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【始まりは海しかなかった】このキャラクターをプレイしたとき、あなたのデッキの上からカードを２枚見る。そのうち１枚を手札に加えてもよい。残りを好きな順番でデッキの一番下に置く。";
     }
 }

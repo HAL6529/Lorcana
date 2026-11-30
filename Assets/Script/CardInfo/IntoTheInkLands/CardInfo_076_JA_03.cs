@@ -22,5 +22,6 @@ public class CardInfo_076_JA_03 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "魔除（対戦相手はチャレンジ以外で魔除を持つあなたのキャラクターを選べない。）\r\n 【不気味な2匹】あなたの《フロットサム》という名前のキャラクターは魔除を得る。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_121_JA_03 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【驚きの操船術】このキャラクターが退場したとき、キャラクター１体を選び、退場させてもよい。";
     }
 }

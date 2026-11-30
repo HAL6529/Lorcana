@@ -22,5 +22,6 @@ public class CardInfo_095_JA_03 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "（コスト１以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n あなたのキャラクター１体を選び、このターン、+２(攻撃力)する。そのキャラクターをコストを支払わずにロケーション１つに移動させてもよい。";
     }
 }

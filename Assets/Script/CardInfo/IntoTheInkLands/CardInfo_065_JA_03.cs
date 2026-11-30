@@ -22,5 +22,6 @@ public class CardInfo_065_JA_03 : CardInfo
         this.title = EnumController.Title.Fantasia;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【驚異の魔力】(エグザード)，１(インク)： カードの名前１つを指定し、その後あなたのデッキの一番上のカードを公開する。それが指定した名前のカードなら、手札に加える。そうでないなら、デッキの一番上に置く。";
     }
 }

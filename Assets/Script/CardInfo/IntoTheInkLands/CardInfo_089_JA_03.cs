@@ -22,5 +22,6 @@ public class CardInfo_089_JA_03 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【忍び込み】このキャラクターはロケーションにいる間、魔除を得る。（対戦相手はチャレンジ以外でこのキャラクターを選べない。）";
     }
 }

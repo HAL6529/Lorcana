@@ -22,5 +22,6 @@ public class CardInfo_010_JA_03 : CardInfo
         this.title = EnumController.Title.TheRescuers;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "歌声４（このキャラクターは歌を歌う際にコスト４として扱う。）";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_102_JA_03 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【市壁】ここにいるキャラクター１体がチャレンジされて退場するたび、チャレンジしたキャラクターを退場させる。";
     }
 }

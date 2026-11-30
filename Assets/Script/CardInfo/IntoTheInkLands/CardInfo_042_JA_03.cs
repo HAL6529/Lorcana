@@ -22,5 +22,6 @@ public class CardInfo_042_JA_03 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "変身５（５(インク)を支払うことであなたの《ジャファー》の上にこのカードをプレイしてもよい。）\r\n 回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【計り知れないパワーだ！】あなたのターンかつこのキャラクターがエグザートしている間、あなたがカードを１枚引くたび、ロアを１つ得る。";
     }
 }

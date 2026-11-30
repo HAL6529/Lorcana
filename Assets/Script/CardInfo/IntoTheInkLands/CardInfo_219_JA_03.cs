@@ -22,5 +22,6 @@ public class CardInfo_219_JA_03 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【研究室】ここにあなたのキャラクターがいるなら、あなたがアイテムをプレイするコストの支払いは１(インク)減る。";
     }
 }

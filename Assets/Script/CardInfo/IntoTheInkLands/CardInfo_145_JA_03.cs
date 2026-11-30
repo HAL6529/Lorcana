@@ -22,5 +22,6 @@ public class CardInfo_145_JA_03 : CardInfo
         this.title = EnumController.Title.DuckTales;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "支援（このキャラクターがクエストするたび、他のキャラクター１体を選び、このターン、これの(攻撃力)をそれの(攻撃力)に加えてもよい。）\r\n　【三つ子の甥っ子】このキャラクターがクエストするたび、あなたの場に《デューイ》という名前のキャラクターと《ルーイ》という名前のキャラクターがいるなら、カードを３枚引いてもよい。";
     }
 }

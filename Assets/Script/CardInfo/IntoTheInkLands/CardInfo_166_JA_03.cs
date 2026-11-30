@@ -22,5 +22,6 @@ public class CardInfo_166_JA_03 : CardInfo
         this.title = EnumController.Title.DuckTales;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【商売上手】(エグザード)： このターン、あなたが次にアイテムをプレイするコストの支払いは１(インク)減る。";
     }
 }

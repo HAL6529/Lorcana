@@ -22,5 +22,6 @@ public class CardInfo_190_JA_03 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《ロビン・フッド》の上にこのカードをプレイしてもよい。）\r\n 【凄腕の闘士】あなたのターンの間、このキャラクターがチャレンジ中に他のキャラクター１体を退場させるたび、ロアを２つ得る。\r\n 【世のため皆のため】このキャラクターがチャレンジ中に退場したとき、カードを１枚引いてもよい。";
     }
 }

@@ -10,7 +10,7 @@ public class CardInfo_160_JA_03 : CardInfo
         this.inkCost = 5;
         this.availableInk = true;
         this.cardName1 = "Friend Like Me";
-        this.cardName2 = "";
+        this.cardName2 = "フレンド・ライク・ミー";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_160_JA_03 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "（コスト５以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n 各プレイヤーは自分のデッキの上からカードを３枚インクウェルにエグザートかつ裏向きで置く。";
     }
 }
