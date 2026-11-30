@@ -61,6 +61,7 @@ public class ViewMode : MonoBehaviour
     public RectTransform hand_line3;
     public List<RectTransform> hand_line3_list = new List<RectTransform>();
     public RectTransform scrollView;
+    public RectTransform content;
 
     public SaveDataStatic m_SaveDataStatic = new SaveDataStatic();
     private ExtendUtil m_ExtendUtil = new ExtendUtil();
@@ -337,6 +338,7 @@ public class ViewMode : MonoBehaviour
         header_header_line3_mark5.sizeDelta = new Vector2(header_header_line3_mark5.sizeDelta.x * magnification, header_header_line3_mark5.sizeDelta.y * magnification);
         header_header_line3_mark6.sizeDelta = new Vector2(header_header_line3_mark6.sizeDelta.x * magnification, header_header_line3_mark6.sizeDelta.y * magnification);
         scrollView.sizeDelta = new Vector2(scrollView.sizeDelta.x * magnification, scrollView.sizeDelta.y * magnification);
+        content.sizeDelta = new Vector2(content.sizeDelta.x * magnification, content.sizeDelta.y * magnification);
 
         Vector2 left_position = new Vector2(0, 1);
         Vector2 right_position = new Vector2(1, 1);
