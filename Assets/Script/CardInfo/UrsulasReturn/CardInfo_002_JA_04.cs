@@ -22,5 +22,6 @@ public class CardInfo_002_JA_04 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【席について】このキャラクターをプレイしたとき、「あなたのデッキからマドリガル家・キャラクター・カード１枚を探してプレイヤー全員に公開する。」をしてもよい。あなたのデッキをシャッフルしてそのカードを一番上に置く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_146_JA_04 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【王族の策謀】このキャラクターをプレイしたとき、場にプリンセス/女王・キャラクターがいるなら、ロアを１つ得る。";
     }
 }

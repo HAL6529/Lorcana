@@ -22,5 +22,6 @@ public class CardInfo_082_JA_04 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【参りましたです！】このキャラクターがエグザートしている間、あなたの場に《ペイン》という名前のキャラクターがいるなら、あなたのヴィランズ・キャラクターはチャレンジされない。";
     }
 }

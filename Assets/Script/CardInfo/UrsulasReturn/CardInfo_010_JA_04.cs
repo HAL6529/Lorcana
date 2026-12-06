@@ -22,5 +22,6 @@ public class CardInfo_010_JA_04 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【奸雄の勧誘】(エグザード)： このターン、あなたが次にキャラクターをプレイするコストの支払いは２(インク)減る。";
     }
 }

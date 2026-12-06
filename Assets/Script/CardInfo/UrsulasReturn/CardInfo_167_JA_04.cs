@@ -22,5 +22,6 @@ public class CardInfo_167_JA_04 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【ねむり】このアイテムはエグザートで場に出る。\r\n 【めざめ】(エグザード)：あなたの捨て札からキャラクター・カード１枚をインクウェルにエグザートかつ裏向きで置く。";
     }
 }

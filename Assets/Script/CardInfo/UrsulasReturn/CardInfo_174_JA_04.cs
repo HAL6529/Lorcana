@@ -22,5 +22,6 @@ public class CardInfo_174_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【足りない、何か】あなたが歌をプレイするたび、「カードを１枚引き、その後カードを１枚選んで捨てる。」をしてもよい。";
     }
 }

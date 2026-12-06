@@ -22,5 +22,6 @@ public class CardInfo_109_JA_04 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "突進（このキャラクターはプレイされたターンにチャレンジできる。）\r\n 暴勇（このキャラクターはクエストできず、可能ならチャレンジする。）";
     }
 }

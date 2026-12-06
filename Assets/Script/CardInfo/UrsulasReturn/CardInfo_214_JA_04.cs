@@ -22,5 +22,6 @@ public class CardInfo_214_JA_04 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "突進（このキャラクターはプレイされたターンにチャレンジできる。）\r\n 【スーパーピーナッツパワー】このキャラクターが他のキャラクター１体にチャレンジするたび、ロアを２つ得る。";
     }
 }

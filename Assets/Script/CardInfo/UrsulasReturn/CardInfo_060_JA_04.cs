@@ -22,5 +22,6 @@ public class CardInfo_060_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "（コスト２以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n コスト２以下の、キャラクター１体、アイテム１つまたはロケーション１つを選び、それのプレイヤーの手札に戻す。";
     }
 }

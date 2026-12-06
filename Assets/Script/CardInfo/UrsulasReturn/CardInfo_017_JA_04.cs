@@ -22,5 +22,6 @@ public class CardInfo_017_JA_04 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "護衛（このキャラクターをエグザートで場に出してもよい。あなたのキャラクターにチャレンジする対戦相手のキャラクターは、可能なら護衛を持つキャラクターを選ぶ。）\r\n 【ドラマチックな登場】このキャラクターをプレイしたとき、対戦相手の５(攻撃力)以上のキャラクター１体を選び、退場させる。";
     }
 }

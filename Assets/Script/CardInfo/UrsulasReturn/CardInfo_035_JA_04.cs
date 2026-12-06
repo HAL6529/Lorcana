@@ -22,5 +22,6 @@ public class CardInfo_035_JA_04 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "";
     }
 }

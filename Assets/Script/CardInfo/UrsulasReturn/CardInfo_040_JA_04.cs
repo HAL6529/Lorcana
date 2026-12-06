@@ -22,5 +22,6 @@ public class CardInfo_040_JA_04 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【百面相】あなたのターン開始時、以下から１つを選んでもよい。\r\n ・このキャラクターはこのターン、+１(ロア値)される。\r\n ・このキャラクターはこのターン、果敢 +２を得る。（このキャラクターはチャレンジしている間、+２(攻撃力)される。）";
     }
 }

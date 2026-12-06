@@ -22,5 +22,6 @@ public class CardInfo_154_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【よし、見せてくれ】このキャラクターをプレイしたとき、あなたのデッキの上からカードを４枚見る。アイテム・カードを１枚公開し手札に加えてもよい。残りを好きな順番でデッキの一番下に置く。";
     }
 }

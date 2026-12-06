@@ -22,5 +22,6 @@ public class CardInfo_187_JA_04 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《ミッキーマウス》の上にこのカードをプレイしてもよい。）\r\n 耐久 +１（このキャラクターに与えられるダメージは１減る。）\r\n 【ササッと一掃】このキャラクターをプレイしたとき、キャラクター１体を選び、あなたの場のほうき・キャラクターと同じ数のダメージを与える。";
     }
 }

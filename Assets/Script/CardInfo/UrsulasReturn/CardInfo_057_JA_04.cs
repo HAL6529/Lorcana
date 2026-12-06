@@ -22,5 +22,6 @@ public class CardInfo_057_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "果敢+２（このキャラクターはチャレンジしている間、+２(攻撃力)される。）";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_027_JA_04 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "あなたの各キャラクターからそれぞれ１ダメージまで取り除く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_098_JA_04 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【真新しいインク】このアイテムをプレイしたとき、カードを１枚引く。\r\n 【想像以上の宝物】あなたの手札にあるカードは(カラー)を持つものとして扱う。";
     }
 }

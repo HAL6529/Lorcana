@@ -22,5 +22,6 @@ public class CardInfo_186_JA_04 : CardInfo
         this.title = EnumController.Title.Fantasia;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "耐久+１（このキャラクターに与えられるダメージは１減る。）\r\n 【ほうきたちの蜂起】このキャラクターはあなたの場の他の《魔法のほうき》という名前のキャラクターと同じ数だけ +２(攻撃力)される。";
     }
 }

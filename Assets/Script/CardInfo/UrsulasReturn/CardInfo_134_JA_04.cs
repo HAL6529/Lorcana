@@ -22,5 +22,6 @@ public class CardInfo_134_JA_04 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【ルビーの顔料】１(インク)，このアイテムを退場させる ： キャラクター１体を選び、そのキャラクターはこのターン、突進を得て、+２(攻撃力)される。（突進を持つキャラクターはプレイされたターンにチャレンジできる。）";
     }
 }

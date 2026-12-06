@@ -22,5 +22,6 @@ public class CardInfo_158_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "変身６（６(インク)を支払うことであなたの《トリトン王》の上にこのカードをプレイしてもよい。）\r\n 【圧倒的覇気】対戦相手のキャラクターはあなたの場のロケーションと同じ数だけ-１(攻撃力)される。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_012_JA_04 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【構ッヒョ！】あなたが護衛を持つキャラクターをプレイするたび、このキャラクターをレディする。これはこのターン、クエストできない。";
     }
 }

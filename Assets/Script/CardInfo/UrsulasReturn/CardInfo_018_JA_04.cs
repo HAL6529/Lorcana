@@ -22,5 +22,6 @@ public class CardInfo_018_JA_04 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "支援（このキャラクターがクエストするたび、他のキャラクター１体を選び、このターン、これの(攻撃力)をそれの(攻撃力)に加えてもよい。）\r\n 【奇跡を救わなきゃ】このキャラクターがクエストするたび、あなたの他のマドリガル家・キャラクター全員はこのターン、+１(ロア値)される。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_181_JA_04 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【最高の男から教わったんだ】あなたのターンの間、このターンに対戦相手のキャラクターがチャレンジ中に退場していたなら、このキャラクターをコストを支払わずにプレイしてもよい。";
     }
 }

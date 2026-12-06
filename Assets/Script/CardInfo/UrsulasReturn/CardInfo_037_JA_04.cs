@@ -22,5 +22,6 @@ public class CardInfo_037_JA_04 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【さあ、いい？動かないで】このキャラクターをプレイしたとき、キャラクター１体を選び、そのキャラクターからダメージ・カウンターを１つまで、選んだ対戦相手のキャラクター１体に移動する。";
     }
 }

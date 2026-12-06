@@ -22,5 +22,6 @@ public class CardInfo_117_JA_04 : CardInfo
         this.title = EnumController.Title.RayaAndTheLastDragon;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【二刀流】あなたのターンの間、このキャラクターがチャレンジ中に他のキャラクター１体にダメージを与えるたび、その２体以外のキャラクター１体を選び、そのキャラクターに同じ数のダメージを与えてもよい。";
     }
 }

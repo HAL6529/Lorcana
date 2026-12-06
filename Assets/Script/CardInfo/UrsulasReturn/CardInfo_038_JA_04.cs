@@ -22,5 +22,6 @@ public class CardInfo_038_JA_04 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【君のビジョンだ】このキャラクターをプレイしたとき、キャラクター１体を選び、そのキャラクターはこのターン、「このキャラクターがチャレンジ中に退場したとき、このカードをあなたの手札に戻してもよい。」を得る。";
     }
 }

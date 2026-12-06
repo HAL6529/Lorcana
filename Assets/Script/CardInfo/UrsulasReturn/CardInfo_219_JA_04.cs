@@ -22,5 +22,6 @@ public class CardInfo_219_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【掘り出し物の宝物】あなたの場にアイテムが３つ以上ある間、このロケーションは+２(ロア値)される。";
     }
 }

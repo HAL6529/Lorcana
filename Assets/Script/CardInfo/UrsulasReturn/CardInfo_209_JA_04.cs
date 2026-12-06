@@ -22,5 +22,6 @@ public class CardInfo_209_JA_04 : CardInfo
         this.title = EnumController.Title.Fantasia;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【土壇場の介入】このキャラクターをプレイしたとき、あなたの場に《魔法のほうき》という名前のキャラクターがいるなら、カードを１枚引いてもよい。\r\n 【魔術の研究】あなたの場にほうき・キャラクターが２体以上いる間、このキャラクターは +２(ロア値)される。";
     }
 }

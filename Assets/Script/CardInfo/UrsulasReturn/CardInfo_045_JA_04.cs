@@ -22,5 +22,6 @@ public class CardInfo_045_JA_04 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【レディーファースト】あなたのターンの間、このターンに他のキャラクターがクエストしていないなら、このキャラクターは +３(ロア値)される。\r\n 【私に任せて】このキャラクターがクエストするたび、あなたの他のキャラクター全員はこのターン、クエストできない。";
     }
 }

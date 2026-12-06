@@ -22,5 +22,6 @@ public class CardInfo_032_JA_04 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【これ見て！】あなたが歌をプレイするたび、キャラクター１体を選び、あなたの次のターンの始めまで、-２(攻撃力)する。\r\n 【ヒットパレード】あなたの《スティッチ》という名前のキャラクターは、歌を歌う際にコストが +１されているものとして扱う。";
     }
 }

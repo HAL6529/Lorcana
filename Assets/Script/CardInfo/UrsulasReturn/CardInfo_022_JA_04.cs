@@ -22,5 +22,6 @@ public class CardInfo_022_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身４（４(インク)を支払うことであなたの《エリック王子》の上にこのカードをプレイしてもよい。）\r\n 【ヴァネッサの呪縛】あなたの場に《アースラ》という名前のキャラクターがいる間、このキャラクターは護衛を得て、+２(意志力)される。（あなたのキャラクターにチャレンジする対戦相手のキャラクターは、可能なら護衛を持つキャラクターを選ぶ。）";
     }
 }

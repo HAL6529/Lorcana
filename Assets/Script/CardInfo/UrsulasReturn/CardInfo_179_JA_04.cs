@@ -22,5 +22,6 @@ public class CardInfo_179_JA_04 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【乗り込み隊】あなたのターンの間、このキャラクターがチャレンジ中に他のキャラクター１体を退場させるたび、あなたの他のキャラクター全員はこのターン、+１(ロア値)される。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_052_JA_04 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【最後にはすべてがうまく行くわ】このキャラクターをプレイしたとき、あなたの場に《ルミエール》か《コグスワース》という名前のキャラクターがいるなら、カードを１枚引いてもよい。";
     }
 }

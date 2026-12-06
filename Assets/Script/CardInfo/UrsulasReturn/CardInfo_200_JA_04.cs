@@ -22,5 +22,6 @@ public class CardInfo_200_JA_04 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【源力】このアイテムをプレイしたとき、カードを１枚引いてもよい。【スティールの顔料】１(インク)，このアイテムを退場させる ： あなたのキャラクター１体を選び、そのキャラクターはあなたの次のターンの始めまで、護衛を得る。（あなたのキャラクターにチャレンジする対戦相手のキャラクターは、可能なら護衛を持つキャラクターを選ぶ。）";
     }
 }

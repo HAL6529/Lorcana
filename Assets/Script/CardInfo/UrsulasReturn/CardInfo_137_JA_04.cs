@@ -22,5 +22,6 @@ public class CardInfo_137_JA_04 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【いつでも大丈夫】あなたの場に他のヒーロー・キャラクターがいる間、このキャラクターは+１(ロア値)される。";
     }
 }

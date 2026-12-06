@@ -22,5 +22,6 @@ public class CardInfo_116_JA_04 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【戦傷】このキャラクターは２ダメージを負って場に出る。";
     }
 }

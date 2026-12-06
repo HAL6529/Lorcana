@@ -22,5 +22,6 @@ public class CardInfo_124_JA_04 : CardInfo
         this.title = EnumController.Title.RayaAndTheLastDragon;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【力の急上昇】このキャラクターは対戦相手全員の手札にあるカードと同じ数だけ+１(攻撃力)される。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_031_JA_04 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【おばあちゃんのギフト】このアイテムを退場させる ： あなたの場にキャラクターが３体以上いるなら、ロアを２つ得て、ロケーション１つを選び、２ダメージまで取り除く。";
     }
 }

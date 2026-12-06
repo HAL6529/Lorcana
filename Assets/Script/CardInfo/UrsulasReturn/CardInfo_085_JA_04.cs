@@ -22,5 +22,6 @@ public class CardInfo_085_JA_04 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【お前をブッ飛ばす！】このキャラクターが５(攻撃力)以上である間、これがクエストするたび、２(攻撃力)以下のキャラクター１体を選び、そのキャラクターのプレイヤーの手札に戻す。";
     }
 }

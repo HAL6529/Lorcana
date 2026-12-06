@@ -22,5 +22,6 @@ public class CardInfo_129_JA_04 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "（コスト４以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n 各対戦相手は自分のキャラクター１体を選び、退場させる。";
     }
 }

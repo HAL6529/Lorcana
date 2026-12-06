@@ -22,5 +22,6 @@ public class CardInfo_151_JA_04 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【カラフル戦術】このキャラクターをプレイしたとき、あなたのデッキの上からカードを３枚見て、それらを好きな順番でデッキの一番上に置く。";
     }
 }

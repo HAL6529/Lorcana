@@ -22,5 +22,6 @@ public class CardInfo_183_JA_04 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【意気軒昂】あなたのヒーロー・キャラクターは+１(攻撃力)される。";
     }
 }

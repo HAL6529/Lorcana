@@ -22,5 +22,6 @@ public class CardInfo_041_JA_04 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【魔法の密告】このキャラクターをプレイしたとき、いずれかの対戦相手の場にエグザートしているキャラクターがいるなら、カードを１枚引いてもよい。";
     }
 }

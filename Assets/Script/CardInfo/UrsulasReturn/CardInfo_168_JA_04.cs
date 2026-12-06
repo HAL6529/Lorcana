@@ -22,5 +22,6 @@ public class CardInfo_168_JA_04 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【さむい労働】(エグザード)：キャラクター１体を選び、このターン、-１(攻撃力)する。";
     }
 }

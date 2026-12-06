@@ -22,5 +22,6 @@ public class CardInfo_101_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "yŠˆ—Í‚Ì…ˆæz‚±‚±‚É‚¢‚éƒLƒƒƒ‰ƒNƒ^[‚Í+‚P(UŒ‚—Í)‚Æ+‚P(ˆÓu—Í)‚³‚ê‚éB";
     }
 }

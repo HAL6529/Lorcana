@@ -22,5 +22,6 @@ public class CardInfo_122_JA_04 : CardInfo
         this.title = EnumController.Title.RayaAndTheLastDragon;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【みんな心をひとつに】このキャラクターをプレイしたとき、ロケーションにいるあなたのキャラクター１体を選び、レディする。そのキャラクターはこのターン、クエストできない。";
     }
 }

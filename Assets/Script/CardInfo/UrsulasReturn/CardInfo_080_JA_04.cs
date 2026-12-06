@@ -22,5 +22,6 @@ public class CardInfo_080_JA_04 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "魔除（対戦相手はチャレンジ以外でこのキャラクターを選べない。）\r\n 【人は恋をすると我を忘れるの】あなたが《ヘラクレス》という名前のキャラクターをプレイするたび、このキャラクターをレディしてもよい。";
     }
 }

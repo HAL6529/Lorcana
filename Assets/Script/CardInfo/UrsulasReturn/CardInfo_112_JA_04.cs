@@ -22,5 +22,6 @@ public class CardInfo_112_JA_04 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身 ： キャラクター・カードを１枚捨てる（キャラクター・カードを１枚捨てることであなたの《リー・シャン》の上にこのカードをプレイしてもよい。）\r\n 【皆、俺に続け！】あなたの４(攻撃力)以上のキャラクターは +１(ロア値)される。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_005_JA_04 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【やり直し！】このキャラクターがクエストするたび、キャラクター１体を選び、あなたの次のターンの始めまで、-２(攻撃力)してもよい。";
     }
 }

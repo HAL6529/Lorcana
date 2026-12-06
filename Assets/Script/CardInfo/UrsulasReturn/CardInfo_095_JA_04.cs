@@ -22,5 +22,6 @@ public class CardInfo_095_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "合唱８（あなたやあなたのチームメイトのキャラクターをコストの合計が８以上になるように好きな数(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n 対戦相手の２(攻撃力)以下のキャラクター全員を、好きな順番でそれらのプレイヤーのデッキの一番下に置く。";
     }
 }

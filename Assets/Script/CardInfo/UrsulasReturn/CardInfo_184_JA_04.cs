@@ -22,5 +22,6 @@ public class CardInfo_184_JA_04 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【私は強い、不安なんかない】あなたの場に他のキャラクターがいる間、このキャラクターは+２(攻撃力)される。";
     }
 }

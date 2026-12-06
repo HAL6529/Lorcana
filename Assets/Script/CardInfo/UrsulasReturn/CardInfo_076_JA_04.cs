@@ -22,5 +22,6 @@ public class CardInfo_076_JA_04 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "魔除（対戦相手はチャレンジ以外でこのキャラクターを選べない。）\r\n 【守りの女神】あなたの《ゼウス》という名前のキャラクターは魔除を得る。\r\n 【あなたは真のヒーローよ】あなたの《ヘラクレス》という名前のキャラクターは回避を得る。（回避を持つキャラクターには回避を持つキャラクターだけがチャレンジできる。）";
     }
 }

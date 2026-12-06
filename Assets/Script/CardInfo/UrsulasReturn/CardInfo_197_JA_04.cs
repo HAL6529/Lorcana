@@ -22,5 +22,6 @@ public class CardInfo_197_JA_04 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "（コスト３以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n キャラクター１体を選び、そのキャラクターはあなたの次のターンの始めまで、耐久 +２を得る。ヒーロー・キャラクターが選ばれたなら、そのキャラクターはこのターン、レディしているキャラクターにチャレンジできる。（耐久 +２を持つキャラクターに与えられるダメージは２減る。）";
     }
 }

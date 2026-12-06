@@ -22,5 +22,6 @@ public class CardInfo_190_JA_04 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【もっと集中してだな…】あなたのヒーロー・キャラクターは果敢+１を得る。（果敢+１を持つキャラクターはチャレンジしている間、+１(攻撃力)される。）\r\n 【売名行為】あなたがヒーロー・キャラクターをプレイするたび、ロアを１つ得る。";
     }
 }

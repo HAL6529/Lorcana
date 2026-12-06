@@ -22,5 +22,6 @@ public class CardInfo_029_JA_04 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "（コスト４以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n 対戦相手のキャラクター全員はあなたの次のターンの始めまで、-２(攻撃力)される。";
     }
 }

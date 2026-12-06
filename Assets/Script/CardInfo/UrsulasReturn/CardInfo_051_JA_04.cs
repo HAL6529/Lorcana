@@ -22,5 +22,6 @@ public class CardInfo_051_JA_04 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【大雪山】このキャラクターはあなたの手札にあるカードと同じ数だけ+１(攻撃力)される。";
     }
 }

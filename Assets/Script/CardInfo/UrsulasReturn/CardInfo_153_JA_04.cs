@@ -22,5 +22,6 @@ public class CardInfo_153_JA_04 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【いてくれて助かる！】あなたの場に《パスカル》という名前のキャラクターがいる間、このキャラクターは魔除を得る。（対戦相手はチャレンジ以外でこのキャラクターを選べない。）";
     }
 }

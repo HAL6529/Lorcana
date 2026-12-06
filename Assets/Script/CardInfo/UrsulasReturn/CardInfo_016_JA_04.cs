@@ -22,5 +22,6 @@ public class CardInfo_016_JA_04 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "変身５（５(インク)を支払うことであなたの《ミッキーマウス》の上にこのカードをプレイしてもよい。）\r\n 護衛、支援 \r\n 【銃士たちの団結】このキャラクターをプレイしたとき、それに変身を使ったなら、あなたの場の護衛を持つキャラクターと同じ数のカードを引いてもよい。";
     }
 }

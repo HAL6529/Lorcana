@@ -22,5 +22,6 @@ public class CardInfo_043_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【スタコラサッサ】このキャラクターがチャレンジ中に退場したとき、このカードをあなたの手札に戻す。\r\n 【不吉なコンビ】あなたの《ジェットサム》という名前のキャラクターは「このキャラクターがチャレンジ中に退場したとき、このカードをあなたの手札に戻す。」を得る。";
     }
 }

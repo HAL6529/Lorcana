@@ -22,5 +22,6 @@ public class CardInfo_201_JA_04 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【射程範囲内】(エグザード)，１(インク)： ヒーロー・キャラクター１体を選び、そのキャラクターはこのターン、果敢+２と回避を得る。（果敢+２を持つキャラクターはチャレンジしている間、+２(攻撃力)される。回避を持つキャラクターは回避を持つキャラクターにチャレンジできる。）";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_157_JA_04 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【せっかくのご馳走】このキャラクターをプレイしたとき、キャラクター１体を選び、２ダメージまで取り除く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_133_JA_04 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【歩け！】２(インク)，このアイテムを退場させる ： 以下から１つを選ぶ。\r\n ・ヒーロー・キャラクター１体を選び、退場させる。\r\n ・ヴィランズ・キャラクター１体を選び、レディする。そのキャラクターはこのターン、クエストできない。";
     }
 }

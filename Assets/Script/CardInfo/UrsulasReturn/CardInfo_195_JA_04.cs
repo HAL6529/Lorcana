@@ -22,5 +22,6 @@ public class CardInfo_195_JA_04 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "対戦相手の各キャラクターに１ダメージを与える。ロケーション１つを選び、退場させてもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_191_JA_04 : CardInfo
         this.title = EnumController.Title.WinnieThePooh;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "耐久+１（このキャラクターに与えられるダメージは１減る。）\r\n 【ビッグレットって呼んでよ】あなたの手札が０枚である間、このキャラクターはレディしているキャラクターにチャレンジできる。";
     }
 }

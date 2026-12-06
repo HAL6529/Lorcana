@@ -22,5 +22,6 @@ public class CardInfo_220_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "変身４（４(インク)を支払うことであなたの《アリエル》の上にこのカードをプレイしてもよい。）\r\n 【アンプ・ヴォイス】あなたが歌をプレイするたび、２(インク)を支払うことでキャラクター１体を選び、３ダメージを与えてもよい。";
     }
 }

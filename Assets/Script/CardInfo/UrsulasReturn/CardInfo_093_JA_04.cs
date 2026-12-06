@@ -22,5 +22,6 @@ public class CardInfo_093_JA_04 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "キャラクター１体を選び、そのキャラクターはあなたの次のターンの始めまで、魔除と回避を得る。（対戦相手はチャレンジ以外で魔除を持つあなたのキャラクターを選べない。回避を持つキャラクターには回避を持つキャラクターだけがチャレンジできる。）";
     }
 }

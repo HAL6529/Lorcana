@@ -22,5 +22,6 @@ public class CardInfo_192_JA_04 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【虎視爛々】あなたの手札が０枚である間、コスト４以下のキャラクターはこのキャラクターにチャレンジできない。";
     }
 }

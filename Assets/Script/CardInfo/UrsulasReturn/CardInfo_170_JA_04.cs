@@ -22,5 +22,6 @@ public class CardInfo_170_JA_04 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【負傷者の救命】ここにいるキャラクター１体がクエストするたび、そのキャラクターから２ダメージまで取り除く。それがヒーロー・キャラクターなら、代わりに４ダメージまで取り除く。";
     }
 }

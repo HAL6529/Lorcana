@@ -22,5 +22,6 @@ public class CardInfo_020_JA_04 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【レスキュー犬出動！】このキャラクターをプレイしたとき、あなたのキャラクター１体から３ダメージまで取り除いてもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_039_JA_04 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【その目で見るといい】(エグザード)： カードの名前１つを指定し、その後あなたのデッキの一番上のカードを公開する。それが指定した名前のカードなら、手札に加え、ロアを３つ得る。そうでないなら、デッキの一番上に置く。";
     }
 }

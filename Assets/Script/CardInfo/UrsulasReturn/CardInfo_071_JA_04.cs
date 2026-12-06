@@ -22,5 +22,6 @@ public class CardInfo_071_JA_04 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【見張りガラス】このキャラクターをプレイしたとき、各対戦相手の手札を見てもよい。";
     }
 }

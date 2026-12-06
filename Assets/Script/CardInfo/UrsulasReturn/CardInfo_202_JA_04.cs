@@ -22,5 +22,6 @@ public class CardInfo_202_JA_04 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【ドッカーン！】(エグザード)，２(インク)，カードを１枚選んで捨てる ： キャラクター１体かロケーション１つを選び、２ダメージを与える。";
     }
 }

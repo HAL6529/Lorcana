@@ -22,5 +22,6 @@ public class CardInfo_079_JA_04 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【妖しい取引】このキャラクターをプレイしたとき、カードを１枚選んで捨てないかぎり、これを退場させる。";
     }
 }

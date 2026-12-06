@@ -22,5 +22,6 @@ public class CardInfo_128_JA_04 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "合唱６（あなたやあなたのチームメイトのキャラクターをコストの合計が６以上になるように好きな数(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n 各対戦相手はロアを２つ失う。ロアを２つ得る。";
     }
 }

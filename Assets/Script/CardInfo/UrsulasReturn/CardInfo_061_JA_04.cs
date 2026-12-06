@@ -22,5 +22,6 @@ public class CardInfo_061_JA_04 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "合唱１０（あなたやあなたのチームメイトのキャラクターをコストの合計が１０以上になるように好きな数(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n プレイヤー１人を選び、そのプレイヤーはカードを５枚引く。";
     }
 }

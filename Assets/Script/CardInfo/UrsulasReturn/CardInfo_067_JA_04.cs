@@ -22,5 +22,6 @@ public class CardInfo_067_JA_04 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【私たちの家】あなたのターン開始時、ここにあなたのキャラクターがいるなら、ロアを１つ得る。";
     }
 }

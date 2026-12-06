@@ -22,5 +22,6 @@ public class CardInfo_198_JA_04 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "合唱１０（あなたやあなたのチームメイトのキャラクターをコストの合計が１０以上になるように好きな数(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n キャラクターとロケーションを合計３つまで選び、それぞれに３ダメージを与える。";
     }
 }

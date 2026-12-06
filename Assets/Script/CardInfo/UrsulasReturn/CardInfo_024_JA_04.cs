@@ -22,5 +22,6 @@ public class CardInfo_024_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身 ： 歌・カードを１枚捨てる（歌・カードを１枚捨てることであなたの《アースラ》の上にこのカードをプレイしてもよい。）\r\n 【ヴァネッサの計略】このキャラクターがクエストするたび、対戦相手１人を選び、そのプレイヤーは手札を公開し、キャラクターではないあなたが選んだカード１枚を捨てる。";
     }
 }
