@@ -22,5 +22,6 @@ public class CardInfo_104_JA_05 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【ドーンとブレイク】あなたがこのキャラクターをレディするたび、これが受けているダメージと同じ数のロアを得る。";
     }
 }

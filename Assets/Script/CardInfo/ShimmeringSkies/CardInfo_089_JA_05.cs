@@ -22,5 +22,6 @@ public class CardInfo_089_JA_05 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【お母様はあなたの味方】このキャラクターをプレイしたとき、３(インク)を支払うことでキャラクター１体を選び、そのキャラクターのプレイヤーの手札に戻してもよい。";
     }
 }

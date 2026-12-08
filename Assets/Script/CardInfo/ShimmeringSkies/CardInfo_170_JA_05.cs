@@ -22,5 +22,6 @@ public class CardInfo_170_JA_05 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【知は力なり】各プレイヤーは自分のデッキの一番上のカードを表向きにし続ける。";
     }
 }

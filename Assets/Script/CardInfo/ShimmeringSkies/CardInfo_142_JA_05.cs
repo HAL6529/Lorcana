@@ -22,5 +22,6 @@ public class CardInfo_142_JA_05 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【王に栄光あれ！】あなたの《アーサー》という名前のキャラクターは耐久+１を得る。（耐久+１を持つキャラクターに与えられるダメージは１減る。）";
     }
 }

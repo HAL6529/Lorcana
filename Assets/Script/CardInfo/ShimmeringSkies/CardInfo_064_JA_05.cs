@@ -22,5 +22,6 @@ public class CardInfo_064_JA_05 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【アメジストの顔料】２(インク)，このアイテムを退場させる ： コスト３以下の、キャラクター１体、アイテム１つまたはロケーション１つを選び、それのプレイヤーの手札に戻す。";
     }
 }

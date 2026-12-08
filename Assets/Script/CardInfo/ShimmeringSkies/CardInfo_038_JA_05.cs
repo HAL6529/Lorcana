@@ -22,5 +22,6 @@ public class CardInfo_038_JA_05 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【今考えとるんじゃ】このキャラクターをプレイしたとき、またはこれが場を離れたとき、あなたのデッキの上からカードを２枚見る。そのうち１枚をデッキの一番上に、もう１枚を一番下に置く。";
     }
 }

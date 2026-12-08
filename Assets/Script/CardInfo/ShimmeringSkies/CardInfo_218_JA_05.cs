@@ -22,5 +22,6 @@ public class CardInfo_218_JA_05 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《キャンディ大王》の上にこのカードをプレイしてもよい。）\r\n 【コード書き換え】このキャラクターをプレイしたとき、「カードを２枚引き、その後手札１枚をデッキの一番下に置く。」をしてもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_088_JA_05 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《ロビン・フッド》の上にこのカードをプレイしてもよい。）\r\n 【抜け目ない計画】このキャラクターは対戦相手全員の場のダメージを受けているキャラクターと同じ数だけ+１(ロア値)される。";
     }
 }

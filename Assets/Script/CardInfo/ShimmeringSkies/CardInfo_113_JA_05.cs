@@ -22,5 +22,6 @@ public class CardInfo_113_JA_05 : CardInfo
         this.title = EnumController.Title.TheGreatMouseDetective;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【私の計画の邪魔はできん】このキャラクターはダメージを受けている間、+２(攻撃力)される。";
     }
 }

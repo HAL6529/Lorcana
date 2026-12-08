@@ -22,5 +22,6 @@ public class CardInfo_031_JA_05 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【高貴の象徴】 あなたのターン開始時、あなたの場にプリンセス/女王・キャラクターがいるなら、ロアを１つ得る。\r\n 【王族の捜索】(エグザード)，２(インク)： あなたのデッキの一番上のカードを公開する。それがプリンセス / 女王・キャラクター・カードなら、手札に加えてもよい。公開したカードが手札に加えられていないなら、デッキの一番上に置く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_005_JA_05 : CardInfo
         this.title = EnumController.Title.BrotherBear;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【いつまでも兄弟】このキャラクターがエグザートしている間、あなたの《コーダ》という名前のキャラクターはチャレンジされない。";
     }
 }

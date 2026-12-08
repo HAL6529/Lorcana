@@ -22,5 +22,6 @@ public class CardInfo_097_JA_05 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "対戦相手１人を選び、そのプレイヤーの手札があなたより多いなら、あなたの手札が同じ数になるまでカードを引く。";
     }
 }

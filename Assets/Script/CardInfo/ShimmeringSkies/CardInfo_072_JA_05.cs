@@ -22,5 +22,6 @@ public class CardInfo_072_JA_05 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）";
     }
 }

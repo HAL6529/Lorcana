@@ -22,5 +22,6 @@ public class CardInfo_092_JA_05 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身４（４(インク)を支払うことであなたの《マザー・ゴーテル》の上にこのカードをプレイしてもよい。）\r\n 【外は闇に包まれてるの】このキャラクターをプレイしたとき、各対戦相手は自分のキャラクター１体を選び、手札に戻す。";
     }
 }

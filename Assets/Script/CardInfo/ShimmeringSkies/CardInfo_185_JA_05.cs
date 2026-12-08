@@ -22,5 +22,6 @@ public class CardInfo_185_JA_05 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身５（５(インク)を支払うことであなたの《クロンク》の上にこのカードをプレイしてもよい。）\r\n 【あんた招待客？】あなたのターンの間、このキャラクターがチャレンジ中に他のキャラクター１体を退場させるたび、コスト５以下のキャラクター１枚をコストを支払わずにプレイしてもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_039_JA_05 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）";
     }
 }

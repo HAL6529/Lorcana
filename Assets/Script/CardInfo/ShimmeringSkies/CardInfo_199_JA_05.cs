@@ -22,5 +22,6 @@ public class CardInfo_199_JA_05 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "あなたのキャラクター全員はこのターン、「(エグザード)，１(インク)：キャラクター１体を選び、１ダメージを与える。」を得る。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_058_JA_05 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【モノマネ】このキャラクターがクエストするたび、あなたの他のキャラクター１体を選び、そのキャラクターの(ロア値)と同じ数のロアを得てもよい。そのキャラクターをあなたの手札に戻す。";
     }
 }

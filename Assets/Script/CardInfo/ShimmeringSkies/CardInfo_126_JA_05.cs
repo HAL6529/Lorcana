@@ -22,5 +22,6 @@ public class CardInfo_126_JA_05 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【ダンスで勝負よ！】このキャラクターかあなたの《ミッキーマウス》という名前のキャラクター１体が他のキャラクター１体にチャレンジするたび、ロアを１つ得る。";
     }
 }

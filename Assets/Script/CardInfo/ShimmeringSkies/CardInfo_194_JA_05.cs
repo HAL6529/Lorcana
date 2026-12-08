@@ -22,5 +22,6 @@ public class CardInfo_194_JA_05 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "変身５（５(インク)を支払うことであなたの《アーサー》の上にこのカードをプレイしてもよい。）\r\n 【王の騎士叙任】このキャラクターをプレイしたとき、キャラクター１体を選び、そのキャラクターはこのターン、果敢 +２と耐久 +２を得て、レディしているキャラクターにチャレンジできる。（果敢 +２を持つキャラクターはチャレンジしている間、+２(攻撃力)される。耐久 +２を持つキャラクターに与えられるダメージは２減る。）";
     }
 }

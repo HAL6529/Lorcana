@@ -22,5 +22,6 @@ public class CardInfo_181_JA_05 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【力を合わせればより強し】このキャラクターをプレイしたとき、あなたの場に他の騎士・キャラクターがいるなら、キャラクター１体かロケーション１つを選び、１ダメージを与えてもよい。";
     }
 }

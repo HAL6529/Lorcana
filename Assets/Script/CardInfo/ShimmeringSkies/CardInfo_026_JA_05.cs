@@ -22,5 +22,6 @@ public class CardInfo_026_JA_05 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "キャラクター１体を選び、４ダメージまで取り除く。カードを１枚引く。";
     }
 }

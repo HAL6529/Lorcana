@@ -22,5 +22,6 @@ public class CardInfo_034_JA_05 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【俺たちのマイホーム】ここにあなたのキャラクターが３体以上いる間、このロケーションを退場させる ： あなたの捨て札からキャラクター１枚をコストを支払わずにプレイする。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_158_JA_05 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "魔除（対戦相手はチャレンジ以外で魔除を持つあなたのキャラクターを選べない。）\r\n 【パーティーへの招待】このキャラクターをプレイしたとき、あなたの他のキャラクター全員はあなたの次のターンの始めまで、魔除を得る。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_202_JA_05 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【スティールの光】(エグザード)：キャラクター１体を選び、１ダメージを与える。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_022_JA_05 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【姫のためなら】このキャラクターをプレイしたとき、対戦相手のキャラクター１体を選び、あなたの次のターンの始めまで、-５(攻撃力)する。";
     }
 }

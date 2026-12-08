@@ -22,5 +22,6 @@ public class CardInfo_119_JA_05 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【男の中の男！】このキャラクターをプレイするコストの支払いはあなたの場のダメージを受けているキャラクター１体につき２(インク)減る。\r\n 突進（このキャラクターはプレイされたターンにチャレンジできる。）";
     }
 }

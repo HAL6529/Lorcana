@@ -22,5 +22,6 @@ public class CardInfo_183_JA_05 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【白騎士姫】このキャラクターはあなたの場の他の騎士・キャラクターと同じ数の耐久+１を得る。（このキャラクターに与えられるダメージは他の騎士と同じ数だけ減る。）";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_152_JA_05 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【投ケーキ機】このキャラクターをプレイしたとき、キャラクター１体を選び、このターン、-２(攻撃力)する。";
     }
 }

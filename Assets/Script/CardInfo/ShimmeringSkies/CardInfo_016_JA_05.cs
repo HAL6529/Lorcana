@@ -22,5 +22,6 @@ public class CardInfo_016_JA_05 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【大当たりよ！】このキャラクターがクエストするたび、各対戦相手は自分のデッキの一番上のカードを公開する。それがキャラクター・カードなら、そのプレイヤーは手札に加えてもよい。公開したカードが手札に加えられていないなら、そのプレイヤーはデッキの一番下に置く。";
     }
 }

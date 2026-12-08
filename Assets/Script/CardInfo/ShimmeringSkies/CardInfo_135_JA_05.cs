@@ -22,5 +22,6 @@ public class CardInfo_135_JA_05 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【オンユアマーク！】各ターンに一度、ここにいるキャラクター１体を選び、そのキャラクターを(エグザード)しそれに１ダメージを与える ： それをコストを支払わずに他のロケーション１つに移動させる。";
     }
 }

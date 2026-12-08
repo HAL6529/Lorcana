@@ -22,5 +22,6 @@ public class CardInfo_085_JA_05 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【女王の決議】このキャラクターをプレイしたとき、２(インク)を支払うことで以下から１つを選んでもよい。\r\n ・各対戦相手はカードを１枚選んで捨てる。\r\n ・キャラクター１体を選び、このターン、+２(攻撃力)する。\r\n ・ダメージを受けているキャラクター１体を選び、退場させる。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_172_JA_05 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "果敢+７（このキャラクターはチャレンジしている間、+７(攻撃力)される。）\r\n 【威嚇の眼光】対戦相手のコスト４以下のキャラクターはチャレンジできない。";
     }
 }

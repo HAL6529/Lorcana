@@ -722,10 +722,10 @@
     <Compile Include="Assets\Script\CardInfo\AzuriteSea\CardInfo_126_JA_06.cs" />
     <Compile Include="Assets\Script\CardInfo\AzuriteSea\CardInfo_154_JA_06.cs" />
     <Compile Include="Assets\Script\CardInfo\ArchaziasIsland\CardInfo_187_JA_07.cs" />
+    <Compile Include="Assets\Script\CardInfo\UrsulasReturn\CardInfo_193_JA_04.cs" />
     <Compile Include="Assets\Script\CardInfo\UrsulasReturn\CardInfo_100_JA_04.cs" />
     <Compile Include="Assets\Script\CardInfo\WinterSpell\CardInfo_124_JA_11.cs" />
     <Compile Include="Assets\Script\CardInfo\ArchaziasIsland\CardInfo_148_JA_07.cs" />
-    <Compile Include="Assets\Script\CardInfo\UrsulasReturn\CardInfo_193_JA_04.cs" />
     <Compile Include="Assets\Script\CardInfo\ShimmeringSkies\CardInfo_049_JA_05.cs" />
     <Compile Include="Assets\Script\CardInfo\ReignOfJafer\CardInfo_218_JA_08.cs" />
     <Compile Include="Assets\Script\CardInfo\ReignOfJafer\CardInfo_213_JA_08.cs" />
@@ -2253,10 +2253,10 @@
     <Compile Include="Assets\Script\CardInfo\AzuriteSea\CardInfo_110_JA_06.cs" />
     <Compile Include="Assets\Script\CardInfo\ReignOfJafer\CardInfo_105_JA_08.cs" />
     <Compile Include="Assets\Script\CardInfo\RiseOfTheFloodborn\CardInfo_137_JA_02.cs" />
-    <Compile Include="Assets\Script\CardInfo\ShimmeringSkies\CardInfo_168_JA_05.cs" />
+    <Compile Include="Assets\Script\CardInfo\ShimmeringSkies\CardInfo_043_JA_05.cs" />
     <Compile Include="Assets\Script\CardInfo\WildsUnknown\CardInfo_232_JA_12.cs" />
     <Compile Include="Assets\Script\CardInfo\TheFirstChapter\CardInfo_130_JA_01.cs" />
-    <Compile Include="Assets\Script\CardInfo\ShimmeringSkies\CardInfo_043_JA_05.cs" />
+    <Compile Include="Assets\Script\CardInfo\ShimmeringSkies\CardInfo_168_JA_05.cs" />
     <Compile Include="Assets\Script\CardInfo\AttackOfTheVine\CardInfo_150_JA_13.cs" />
     <Compile Include="Assets\Script\CardInfo\TheFirstChapter\CardInfo_150_JA_01.cs" />
     <Compile Include="Assets\Script\CardInfo\IntoTheInkLands\CardInfo_215_JA_03.cs" />

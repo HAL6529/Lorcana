@@ -22,5 +22,6 @@ public class CardInfo_076_JA_05 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【希望の光】このキャラクターをプレイしたとき、１(インク)を支払うことでキャラクター１体を選び、このターン、+２(攻撃力)してもよい。";
     }
 }

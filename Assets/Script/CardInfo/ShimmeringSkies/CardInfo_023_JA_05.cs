@@ -22,5 +22,6 @@ public class CardInfo_023_JA_05 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【なんトもナいカイ？】このキャラクターをプレイしたとき、キャラクター１体を選び、レディしてもよい。そのキャラクターはこのターン、クエストとチャレンジができない。";
     }
 }

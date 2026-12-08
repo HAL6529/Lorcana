@@ -22,5 +22,6 @@ public class CardInfo_139_JA_05 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "魔除（対戦相手はチャレンジ以外でこのキャラクターを選べない。）";
     }
 }

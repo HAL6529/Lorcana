@@ -22,5 +22,6 @@ public class CardInfo_027_JA_05 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "あなたの捨て札からコスト５以下のキャラクター１枚をコストを支払わずにプレイする。";
     }
 }

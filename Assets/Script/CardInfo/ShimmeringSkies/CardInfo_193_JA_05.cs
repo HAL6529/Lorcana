@@ -22,5 +22,6 @@ public class CardInfo_193_JA_05 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【大胆なる戦法】このキャラクターをプレイしたとき、手札をすべて捨てることでカードを２枚引いてもよい。（手札が０枚でも手札をすべて捨てることができ、カードを引ける。）";
     }
 }

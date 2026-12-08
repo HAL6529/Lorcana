@@ -22,5 +22,6 @@ public class CardInfo_141_JA_05 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【税金は裏切らない】あなたがアイテムをプレイするたび、このキャラクターはこのターン、+２(攻撃力)される。";
     }
 }

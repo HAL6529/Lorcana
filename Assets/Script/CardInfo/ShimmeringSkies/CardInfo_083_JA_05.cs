@@ -22,5 +22,6 @@ public class CardInfo_083_JA_05 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【ドラゴンを討つ者】このキャラクターをプレイしたとき、対戦相手のドラゴン・キャラクター１体を選び、退場させる。\r\n 【優位の拡大】このキャラクターがダメージを受けているキャラクターにチャレンジするたび、そのチャレンジの後にこのキャラクターをレディする。";
     }
 }

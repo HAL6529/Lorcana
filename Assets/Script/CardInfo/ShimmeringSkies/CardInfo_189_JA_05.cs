@@ -22,5 +22,6 @@ public class CardInfo_189_JA_05 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【姫君に捧げる勇姿】あなたの場に《白雪姫》という名前のキャラクターがいる間、このキャラクターは護衛を得る。（あなたのキャラクターにチャレンジする対戦相手のキャラクターは、可能なら護衛を持つキャラクターを選ぶ。）";
     }
 }

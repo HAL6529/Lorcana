@@ -22,5 +22,6 @@ public class CardInfo_032_JA_05 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【アンバーの光】(エグザード)：あなたの各キャラクターからそれぞれ１ダメージまで取り除く。";
     }
 }

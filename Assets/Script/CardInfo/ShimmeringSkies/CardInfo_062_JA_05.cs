@@ -22,5 +22,6 @@ public class CardInfo_062_JA_05 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "ƒƒA‚ğ‚Q‚Â“¾‚éB";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_063_JA_05 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "キャラクター１体を選び、そのキャラクターはこのターン、果敢+３と「このキャラクターがチャレンジ中に退場したとき、このカードをあなたの手札に戻す。」を得る。（果敢+３を持つキャラクターはチャレンジしている間、+３(攻撃力)される。）";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_192_JA_05 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身４（４(インク)を支払うことであなたの《シンバ》の上にこのカードをプレイしてもよい。）\r\n 【恐るべき咆哮】このキャラクターをプレイしたとき、アイテム１つかロケーション１つを選び、退場させてもよい。";
     }
 }

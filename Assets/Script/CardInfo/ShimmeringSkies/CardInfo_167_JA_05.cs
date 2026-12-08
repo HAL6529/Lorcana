@@ -22,5 +22,6 @@ public class CardInfo_167_JA_05 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【ホケてポケて】(エグザード)，１(インク)：あなたの捨て札からアイテム・カード１枚を手札に戻す。";
     }
 }

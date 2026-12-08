@@ -22,5 +22,6 @@ public class CardInfo_011_JA_05 : CardInfo
         this.title = EnumController.Title.Zootopia;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "歌声５（このキャラクターは歌を歌う際にコスト５として扱う。）";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_148_JA_05 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "魔除（対戦相手はチャレンジ以外でこのキャラクターを選べない。）\r\n 【性悪の会】このキャラクターをプレイしたとき、あなたのデッキの上からカードを３枚見る。《女王》という名前のキャラクター・カードを好きな枚数公開し手札に加えてもよい。残りを好きな順番でデッキの一番下に置く。";
     }
 }

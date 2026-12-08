@@ -22,5 +22,6 @@ public class CardInfo_146_JA_05 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "支援（このキャラクターがクエストするたび、他のキャラクター１体を選び、このターン、これの(攻撃力)をそれの(攻撃力)に加えてもよい。）\r\n 【新しい命が】あなたのターンの間、あなたが自分のインクウェルにカード１枚を置いたとき、それがこのターンに自分のインクウェルに置いた２枚目のカードなら、カードを１枚引いてもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_127_JA_05 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "あなたのキャラクター１体を選び、１ダメージを与える。そのキャラクターはこのターン、突進を得て、+１(攻撃力)される。（突進を持つキャラクターはプレイされたターンにチャレンジできる。）";
     }
 }

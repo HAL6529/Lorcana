@@ -22,5 +22,6 @@ public class CardInfo_077_JA_05 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【曲射ち】このキャラクターをプレイしたとき、いずれかの対戦相手の場にダメージを受けているキャラクターがいるなら、ロアを１つ得る。";
     }
 }

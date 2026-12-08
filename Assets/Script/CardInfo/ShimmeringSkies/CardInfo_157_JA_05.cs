@@ -22,5 +22,6 @@ public class CardInfo_157_JA_05 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【もう1回測って】このキャラクターをプレイしたとき、あなたの手札１枚をインクウェルにエグザートかつ裏向きで置いてもよい。（インクウェル・シンボルは必要とされない。）";
     }
 }

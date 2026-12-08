@@ -22,5 +22,6 @@ public class CardInfo_013_JA_05 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【群れの歌】このキャラクターをプレイするコストの支払いはあなたの捨て札にある歌・カードと同じ数だけ１(インク)減る。\r\n 護衛（このキャラクターをエグザートで場に出してもよい。あなたのキャラクターにチャレンジする対戦相手のキャラクターは、可能なら護衛を持つキャラクターを選ぶ。）";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_203_JA_05 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【今のままの自分でいいんだ】ここにいるヴィランズ・キャラクターは「(エグザード)，３(インク)：このキャラクターと同じ名前のキャラクター１枚をコストを支払わずにプレイする。」を得る。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_164_JA_05 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "あなたのキャラクター１体を選び、インクウェルにエグザートかつ裏向きで置く。";
     }
 }

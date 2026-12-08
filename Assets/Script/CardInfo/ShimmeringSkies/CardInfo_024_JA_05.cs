@@ -22,5 +22,6 @@ public class CardInfo_024_JA_05 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【手当してあげなきゃ！】このキャラクターがクエストするたび、キャラクター１体を選び、２ダメージまで取り除いてもよい。";
     }
 }

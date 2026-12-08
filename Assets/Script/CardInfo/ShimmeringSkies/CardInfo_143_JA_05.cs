@@ -22,5 +22,6 @@ public class CardInfo_143_JA_05 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【役立つ物資】あなたのターン開始時、あなたの場にアイテムがあるなら、ロアを１つ得る。\r\n 【カンペキな案内】あなたのターン開始時、あなたの場にロケーションがあるなら、ロアを１つ得る。";
     }
 }

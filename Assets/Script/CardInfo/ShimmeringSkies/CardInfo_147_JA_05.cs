@@ -22,5 +22,6 @@ public class CardInfo_147_JA_05 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【税金！なんという美しい言葉！】(エグザード)：あなたの手札か捨て札からコスト５以下のアイテム１枚をコストを支払わずにプレイする。それはエグザートで場に出る。";
     }
 }

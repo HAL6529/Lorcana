@@ -22,5 +22,6 @@ public class CardInfo_182_JA_05 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【こうするしかないの！】このキャラクターをプレイするコストの支払いはこのターンにチャレンジ中に退場した対戦相手のキャラクター１体につき２(インク)減る。\r\n 耐久 +３（このキャラクターに与えられるダメージは３減る。）";
     }
 }

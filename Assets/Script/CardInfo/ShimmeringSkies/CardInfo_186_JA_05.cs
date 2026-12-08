@@ -22,5 +22,6 @@ public class CardInfo_186_JA_05 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【活力の恩寵】あなたの騎士・キャラクターはロケーションにいる間、耐久+２を得る。（耐久+２を持つキャラクターに与えられるダメージは２減る。）\r\n 【爆速の歩法】あなたのターンの間、このキャラクターは回避を得る。（このキャラクターは回避を持つキャラクターにチャレンジできる。）";
     }
 }

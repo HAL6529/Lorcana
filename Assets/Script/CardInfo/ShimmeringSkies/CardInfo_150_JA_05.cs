@@ -22,5 +22,6 @@ public class CardInfo_150_JA_05 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【命あるものの釣り合い】このキャラクターをプレイしたとき、あなたのインクウェルにあるすべてのカードをエグザートし、その後あなたのインクウェルからランダムなカード２枚を手札に戻す。\r\n 【太陽の届くところすべて】このキャラクターがクエストするたび、あなたのインクウェルにあるすべてのカードをレディする。";
     }
 }

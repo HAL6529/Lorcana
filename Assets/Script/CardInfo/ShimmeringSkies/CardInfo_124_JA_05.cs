@@ -22,5 +22,6 @@ public class CardInfo_124_JA_05 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "突進（このキャラクターはプレイされたターンにチャレンジできる。）\r\n 【ドット化け】このキャラクターをプレイしたとき、これはあなたの次のターンの始めまで、回避を得る。（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）";
     }
 }

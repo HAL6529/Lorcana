@@ -22,5 +22,6 @@ public class CardInfo_065_JA_05 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【予期せぬ発見】(エグザード)，２(インク)： カードを１枚引く。\r\n 【破滅的パワー】(エグザード)，２(インク)，カードを１枚選んで捨てる ： キャラクター１体を選び、エグザートする。";
     }
 }

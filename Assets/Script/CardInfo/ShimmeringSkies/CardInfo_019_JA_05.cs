@@ -22,5 +22,6 @@ public class CardInfo_019_JA_05 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身２（２(インク)を支払うことであなたの《ヴァネロペ・フォン・シュウィーツ》の上にこのカードをプレイしてもよい。）\r\n 【ここに宣言します】あなたが他のプリンセス・キャラクターをプレイするたび、対戦相手のキャラクター全員はあなたの次のターンの始めまで、-１(攻撃力)される。";
     }
 }

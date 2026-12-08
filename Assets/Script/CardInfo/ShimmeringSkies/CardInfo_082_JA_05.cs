@@ -22,5 +22,6 @@ public class CardInfo_082_JA_05 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【アローによろしくな】このキャラクターをプレイしたとき、３(インク)を支払うことでダメージを受けているキャラクター１体を選び、退場させてもよい。";
     }
 }

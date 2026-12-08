@@ -22,5 +22,6 @@ public class CardInfo_100_JA_05 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【エメラルドの光】対戦相手のターンの間、あなたのキャラクター１体が退場するたび、キャラクター１体を選び、そのキャラクターのプレイヤーの手札に戻してもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_073_JA_05 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【無言のパフォーマンス】このキャラクターは歌を歌うために(エグザード)できない。";
     }
 }

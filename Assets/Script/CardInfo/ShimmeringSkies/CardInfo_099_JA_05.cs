@@ -22,5 +22,6 @@ public class CardInfo_099_JA_05 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【エメラルドの顔料】２(インク)，このアイテムを退場させる ： あなたのキャラクター全員はあなたの次のターンの始めまで、魔除を得る。（対戦相手はチャレンジ以外で魔除を持つあなたのキャラクターを選べない。）";
     }
 }

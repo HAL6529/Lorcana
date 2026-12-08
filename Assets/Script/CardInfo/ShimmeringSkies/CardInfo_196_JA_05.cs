@@ -22,5 +22,6 @@ public class CardInfo_196_JA_05 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "以下から１つを選ぶ。\r\n ・回避を持たない対戦相手の各キャラクターに１ダメージを与える。\r\n ・回避を持つ対戦相手の各キャラクターに３ダメージを与える。";
     }
 }

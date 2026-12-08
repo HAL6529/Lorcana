@@ -22,5 +22,6 @@ public class CardInfo_079_JA_05 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【紛れ込んだまがいもん】このキャラクターがクエストするたび、このターン、あなたが次にアクションをプレイするコストの支払いは２(インク)減る。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_094_JA_05 : CardInfo
         this.title = EnumController.Title.TheGreatMouseDetective;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "カードを３枚引き、その後手札２枚を好きな順番でデッキの一番上に置く。";
     }
 }

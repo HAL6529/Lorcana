@@ -22,5 +22,6 @@ public class CardInfo_198_JA_05 : CardInfo
         this.title = EnumController.Title.DuckTales;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "キャラクター１体を選び、そのキャラクターはこのターン、耐久+１と回避を得る。（耐久+１を持つキャラクターに与えられるダメージは１減る。回避を持つキャラクターは回避を持つキャラクターにチャレンジできる。）";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_075_JA_05 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【あんなことしても無駄なのに】このキャラクターはチャレンジされている間、+２(攻撃力)される。";
     }
 }

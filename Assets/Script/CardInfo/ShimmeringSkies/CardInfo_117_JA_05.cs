@@ -22,5 +22,6 @@ public class CardInfo_117_JA_05 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身２（２(インク)を支払うことであなたの《タフィタ・マトンファッジ》の上にこのカードをプレイしてもよい。）\r\n 【新たな出場者】各ターンに一度、このキャラクターがロケーションに移動したとき、ロアを２つ得る。";
     }
 }
