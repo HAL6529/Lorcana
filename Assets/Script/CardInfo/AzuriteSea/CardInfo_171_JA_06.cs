@@ -22,5 +22,6 @@ public class CardInfo_171_JA_06 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【小さな猛毒】このキャラクターをプレイしたとき、あなたの場に他の海賊・キャラクターがいるなら、キャラクター１体かロケーション１つを選び、１ダメージを与えてもよい。";
     }
 }

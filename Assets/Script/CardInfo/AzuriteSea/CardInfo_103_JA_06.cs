@@ -22,5 +22,6 @@ public class CardInfo_103_JA_06 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《ミッキーマウス》の上にこのカードをプレイしてもよい。）\r\n 【海好きマッスル】このキャラクターがクエストするたび、海賊・キャラクター１体を選び、そのキャラクターはこのターン、+２(攻撃力)され、「このキャラクターはチャレンジによってダメージを受けない。」を得る。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_082_JA_06 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "";
     }
 }

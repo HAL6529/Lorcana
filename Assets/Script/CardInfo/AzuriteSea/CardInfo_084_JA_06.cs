@@ -22,5 +22,6 @@ public class CardInfo_084_JA_06 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "変身５（５(インク)を支払うことであなたの《ジャスミン》の上にこのカードをプレイしてもよい。）\r\n 【海を統べる王女】このキャラクターをプレイしたとき、それに変身を使ったなら、エグザートしている他のキャラクター全員をそれらのプレイヤーの手札に戻す。";
     }
 }

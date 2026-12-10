@@ -22,5 +22,6 @@ public class CardInfo_057_JA_06 : CardInfo
         this.title = EnumController.Title.ThePrincessAndTheFrog;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【いやんなるよ】あなたが歌をプレイするたび、キャラクター１体を選び、そのキャラクターからダメージ・カウンターを２つまで、選んだ対戦相手のキャラクター１体に移動してもよい。";
     }
 }

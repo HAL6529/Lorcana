@@ -22,5 +22,6 @@ public class CardInfo_172_JA_06 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【ココナッツのお頭】このキャラクターがクエストするたび、「カードを１枚引き、その後カードを１枚選んで捨てることでキャラクター１体かロケーション１つを選び、１ダメージを与える。」をしてもよい。海賊・キャラクター・カードを捨てたなら、代わりに３ダメージを与える。";
     }
 }

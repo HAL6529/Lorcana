@@ -22,5 +22,6 @@ public class CardInfo_098_JA_06 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【ハッピーフェイス】このアイテムはエグザートで場に出る。\r\n 【ストロイフェイス】(エグザード)，このアイテムを退場させる：以下から１つを選ぶ。\r\n ・アイテム１つを選び、退場させる。\r\n ・ダメージを受けているキャラクター１体を選び、退場させる。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_029_JA_06 : CardInfo
         this.title = EnumController.Title.Chipmunk;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "あなたの場のキャラクターを数える。キャラクター１体を選び、あなたの次のターンの始めまで、その数だけ-１(攻撃力)する。";
     }
 }

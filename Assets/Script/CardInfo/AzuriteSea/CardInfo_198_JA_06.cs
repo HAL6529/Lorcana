@@ -22,5 +22,6 @@ public class CardInfo_198_JA_06 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "あなたのキャラクター１体を(エグザード)することでキャラクター１体を選び、(エグザード)したキャラクターの(攻撃力)と同じ数のダメージを与える。";
     }
 }

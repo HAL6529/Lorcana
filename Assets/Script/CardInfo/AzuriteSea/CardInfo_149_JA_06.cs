@@ -22,5 +22,6 @@ public class CardInfo_149_JA_06 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【レーザーハンド炸裂だ！】このキャラクターをプレイしたとき、アイテム１つを選び、退場させてもよい。そのアイテムのプレイヤーはロアを１つ得る。\r\n 【高速の超反応】あなたのターンの間、このキャラクターは回避を得る。（このキャラクターは回避を持つキャラクターにチャレンジできる。）";
     }
 }

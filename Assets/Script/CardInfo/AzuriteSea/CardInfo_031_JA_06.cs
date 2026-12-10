@@ -22,5 +22,6 @@ public class CardInfo_031_JA_06 : CardInfo
         this.title = EnumController.Title.ThePrincessAndTheFrog;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【一曲弾こうか！】１(インク)，このアイテムを退場させる：キャラクター１体を選び、そのキャラクターはこのターン、歌を歌う際にコストが+３されているものとして扱う。";
     }
 }

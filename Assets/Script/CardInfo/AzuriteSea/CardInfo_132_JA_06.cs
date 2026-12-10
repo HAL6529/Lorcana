@@ -22,5 +22,6 @@ public class CardInfo_132_JA_06 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【ひとっ走り】２(インク)：あなたのキャラクター１体を選び、そのキャラクターはあなたの次のターンの始めまで、回避を得る。（回避を持つキャラクターには回避を持つキャラクターだけがチャレンジできる。）";
     }
 }

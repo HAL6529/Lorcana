@@ -22,5 +22,6 @@ public class CardInfo_131_JA_06 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "キャラクター１体を選び、退場させる。カードを１枚引く。";
     }
 }

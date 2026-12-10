@@ -22,5 +22,6 @@ public class CardInfo_192_JA_06 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【ヨダレをたらした能天気ぞろい】このキャラクターは海賊・キャラクターにチャレンジされない。\r\n 【万事順調？】あなたの他のキャラクターはチャレンジされている間、耐久 +１を得る。（耐久 +１を持つキャラクターに与えられるダメージは１減る。）";
     }
 }

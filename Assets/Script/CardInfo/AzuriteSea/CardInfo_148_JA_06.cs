@@ -22,5 +22,6 @@ public class CardInfo_148_JA_06 : CardInfo
         this.title = EnumController.Title.Zootopia;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【相棒って最高】あなたの場に支援を持つ他のキャラクターがいる間、このキャラクターは+２(攻撃力)される。";
     }
 }

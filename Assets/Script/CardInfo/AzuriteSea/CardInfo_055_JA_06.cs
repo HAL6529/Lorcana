@@ -22,5 +22,6 @@ public class CardInfo_055_JA_06 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【なーんだつまらない！】２(インク)，カードを１枚選んで捨てる：ロアを１つ得る。";
     }
 }

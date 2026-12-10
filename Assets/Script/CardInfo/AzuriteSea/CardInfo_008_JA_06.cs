@@ -22,5 +22,6 @@ public class CardInfo_008_JA_06 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【華麗なライド】あなたの場に《ナニ》という名前のキャラクターがいる間、このキャラクターは+２(ロア値)される。";
     }
 }

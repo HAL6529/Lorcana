@@ -22,5 +22,6 @@ public class CardInfo_202_JA_06 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【スパイ術】(エグザード)：カードを１枚引き、その後カードを１枚選んで捨てる。";
     }
 }

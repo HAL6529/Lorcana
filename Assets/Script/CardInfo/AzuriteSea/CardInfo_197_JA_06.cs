@@ -22,5 +22,6 @@ public class CardInfo_197_JA_06 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "キャラクター１体を選び、２ダメージを与える。その後、カードを１枚選んで捨てることで他のキャラクター１体を選び、２ダメージを与えてもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_081_JA_06 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【遥かなる岸辺へ】ロケーションにいるあなたの海賊・キャラクター１体がクエストするたび、カードを１枚引く。";
     }
 }

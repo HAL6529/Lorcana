@@ -22,5 +22,6 @@ public class CardInfo_021_JA_06 : CardInfo
         this.title = EnumController.Title.WinnieThePooh;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【ここなら安心】このキャラクターがクエストするたび、あなたの他のキャラクター１体を選び、そのキャラクターはあなたの次のターンの始めまで、チャレンジされない。";
     }
 }

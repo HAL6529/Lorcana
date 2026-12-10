@@ -22,5 +22,6 @@ public class CardInfo_185_JA_06 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【隠さなければ】このキャラクターが退場したとき、アイテム１つかロケーション１つを選び、退場させてもよい。";
     }
 }

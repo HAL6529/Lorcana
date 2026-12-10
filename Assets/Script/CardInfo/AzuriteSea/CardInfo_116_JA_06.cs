@@ -22,5 +22,6 @@ public class CardInfo_116_JA_06 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "レース続行 このキャラクターはダメージを受けている間、+１(ロア値)される。";
     }
 }

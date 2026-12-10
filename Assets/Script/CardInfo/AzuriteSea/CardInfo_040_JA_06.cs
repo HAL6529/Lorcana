@@ -22,5 +22,6 @@ public class CardInfo_040_JA_06 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【花たちの歌が響く】このキャラクターをプレイしたとき、ロアを１つ得る。";
     }
 }

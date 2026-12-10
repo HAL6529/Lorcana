@@ -22,5 +22,6 @@ public class CardInfo_095_JA_06 : CardInfo
         this.title = EnumController.Title.WinnieThePooh;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "（コスト２以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n 対戦相手のキャラクター１体を選び、そのキャラクターはそれのプレイヤーの次のターンの間、クエストできない。カードを１枚引く。";
     }
 }

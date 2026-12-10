@@ -22,5 +22,6 @@ public class CardInfo_170_JA_06 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【ラボへようこそ】ここにいる発明家・キャラクターは+１(意志力)される。\r\n 【限界を押し上げる】あなたのターン開始時、ここにあなたのキャラクターがいるなら、ロアを１つ得る。";
     }
 }

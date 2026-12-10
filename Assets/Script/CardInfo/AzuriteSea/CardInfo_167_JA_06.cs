@@ -22,5 +22,6 @@ public class CardInfo_167_JA_06 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【無限の活用法】 《マイクロボット》はデッキに好きな枚数入れられる。\r\n 【画期的な技術】このアイテムをプレイしたとき、キャラクター１体を選び、このターン、あなたの場の《マイクロボット》という名前のアイテムと同じ数だけ -１(攻撃力)する。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_128_JA_06 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "対戦相手１人を選び、そのプレイヤーはロアを１つ失う。ロアを１つ得る。";
     }
 }

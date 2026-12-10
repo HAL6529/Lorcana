@@ -22,5 +22,6 @@ public class CardInfo_102_JA_06 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【チームワーク】各ターン、あなたが１枚目のアクションをプレイするコストの支払いはここにいるあなたのキャラクターと同じ数だけ１(インク)減る。\r\n 【学びの楽園】各ターン、あなたが２枚目のアクションをプレイするたび、ロアを３つ得る。";
     }
 }

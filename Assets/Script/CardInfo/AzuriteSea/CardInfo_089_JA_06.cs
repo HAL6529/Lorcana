@@ -22,5 +22,6 @@ public class CardInfo_089_JA_06 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "魔除（対戦相手はチャレンジ以外で魔除を持つあなたのキャラクターを選べない。）\r\n 【かしこい設計】このキャラクターがクエストするたび、キャラクター１体を選び、そのキャラクターはあなたの次のターンの始めまで、魔除を得る。";
     }
 }

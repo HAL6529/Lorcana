@@ -22,5 +22,6 @@ public class CardInfo_074_JA_06 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【ここからが見ものよ！】このキャラクターをプレイしたとき、「２(インク)を支払うことで各対戦相手はカードを１枚選んで捨てる。」をしてもよい。";
     }
 }

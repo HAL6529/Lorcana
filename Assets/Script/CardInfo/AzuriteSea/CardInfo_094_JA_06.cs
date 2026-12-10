@@ -22,5 +22,6 @@ public class CardInfo_094_JA_06 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "キャラクター１体を選び、このターン、+２(攻撃力)する。海賊・キャラクターが選ばれたなら、代わりに+３(攻撃力)する。";
     }
 }

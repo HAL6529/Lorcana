@@ -22,5 +22,6 @@ public class CardInfo_160_JA_06 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身６（６(インク)を支払うことであなたの《ヨウカイ》の上にこのカードをプレイしてもよい。）\r\n 【神経トランスミッター】あなたは《マイクロボット》という名前のアイテムをコストを支払わずにプレイしてもよい。\r\n 【技術的優位】このキャラクターがクエストするたび、対戦相手の０のキャラクターと同じ数のカードを引く。";
     }
 }

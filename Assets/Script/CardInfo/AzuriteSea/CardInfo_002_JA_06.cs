@@ -22,5 +22,6 @@ public class CardInfo_002_JA_06 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【もっとステキなところへ！】あなたのターン開始時、このカードがあなたの捨て札にあるなら、「これをプレイする。これはエグザートで場に出る。」をしてもよい。";
     }
 }

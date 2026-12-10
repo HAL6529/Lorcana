@@ -22,5 +22,6 @@ public class CardInfo_194_JA_06 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "変身５（５(インク)を支払うことであなたの《ジョン・シルバー》の上にこのカードをプレイしてもよい。）\r\n 耐久 +２（このキャラクターに与えられるダメージは２減る。）\r\n 【ボケッとしてんじゃねえ！】あなたのターン開始時、レディしている対戦相手の各キャラクターに１ダメージを与える。";
     }
 }

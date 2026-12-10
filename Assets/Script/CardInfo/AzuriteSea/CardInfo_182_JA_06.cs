@@ -22,5 +22,6 @@ public class CardInfo_182_JA_06 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "耐久+１（このキャラクターに与えられるダメージは１減る。）";
     }
 }

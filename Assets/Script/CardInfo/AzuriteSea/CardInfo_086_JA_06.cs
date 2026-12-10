@@ -22,5 +22,6 @@ public class CardInfo_086_JA_06 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "魔除（対戦相手はチャレンジ以外でこのキャラクターを選べない。）\r\n 【力も強い、パパ似だな】３(インク)：ダメージを受けているキャラクター１体を選び、１ダメージを与える。";
     }
 }

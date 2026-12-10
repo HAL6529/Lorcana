@@ -22,5 +22,6 @@ public class CardInfo_026_JA_06 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【手、カソウカ？】１(インク)：このキャラクターはこのターン、+１(攻撃力)される。";
     }
 }

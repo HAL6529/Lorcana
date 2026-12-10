@@ -22,5 +22,6 @@ public class CardInfo_220_JA_06 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【俺は何でも壊す】このキャラクターがクエストするたび、アイテム１つかロケーション１つを選び、退場させることでロアを２つ得てもよい。";
     }
 }

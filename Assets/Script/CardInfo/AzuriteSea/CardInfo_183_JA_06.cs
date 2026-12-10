@@ -22,5 +22,6 @@ public class CardInfo_183_JA_06 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《ジム・ホーキンス》の上にこのカードをプレイしてもよい。）\r\n 【戦闘配置】このキャラクターをプレイしたとき、キャラクター１体かロケーション１つを選び、１ダメージを与えてもよい。";
     }
 }

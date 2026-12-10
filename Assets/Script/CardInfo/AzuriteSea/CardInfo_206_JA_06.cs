@@ -22,5 +22,6 @@ public class CardInfo_206_JA_06 : CardInfo
         this.title = EnumController.Title.ThePrincessAndTheFrog;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【特等席へようこそ】このキャラクターがエグザートしている間、あなたのキャラクター１体がチャレンジされるたび、チャレンジしたキャラクターのプレイヤーが３(インク)を支払わないかぎり、チャレンジしたキャラクターはこのターン、-３(攻撃力)される。";
     }
 }

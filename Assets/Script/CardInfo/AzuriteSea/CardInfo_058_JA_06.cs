@@ -22,5 +22,6 @@ public class CardInfo_058_JA_06 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【つかまえた！】あなたのターンの間、あなたのインクウェルにカード１枚が置かれるたび、対戦相手のキャラクター１体を選び、エグザートする。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_109_JA_06 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【自分で針路を決めろ】このキャラクターがクエストするたび、あなたの他のキャラクター１体を選び、１ダメージを与えてもよい。そうしたなら、そのキャラクターをレディする。それはこのターン、クエストできない。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_169_JA_06 : CardInfo
         this.title = EnumController.Title.Chipmunk;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【作戦会議】あなたのターン開始時、ここにあなたのキャラクターがいるなら、あなたのデッキの一番上のカードをインクウェルにエグザートかつ裏向きで置いてもよい。";
     }
 }

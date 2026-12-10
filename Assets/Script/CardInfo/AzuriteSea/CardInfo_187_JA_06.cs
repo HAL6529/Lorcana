@@ -22,5 +22,6 @@ public class CardInfo_187_JA_06 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【頼もしい支え】あなたの《プルート》という名前のキャラクターは耐久+１を得る。（耐久+１を持つキャラクターに与えられるダメージは１減る。）";
     }
 }

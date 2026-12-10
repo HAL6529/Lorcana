@@ -22,5 +22,6 @@ public class CardInfo_100_JA_06 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【ちょっとしたショーをお見せします】あなたのターン開始時、あなたのキャラクター１体をコストを支払わずにロケーション１つに移動させてもよい。";
     }
 }

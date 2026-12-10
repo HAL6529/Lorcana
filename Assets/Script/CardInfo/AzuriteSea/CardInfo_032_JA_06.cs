@@ -22,5 +22,6 @@ public class CardInfo_032_JA_06 : CardInfo
         this.title = EnumController.Title.WinnieThePooh;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【すぐたすけるよ】(エグザード)，３(インク)：あなたの捨て札から海賊・キャラクター・カード１枚を手札に戻す。";
     }
 }

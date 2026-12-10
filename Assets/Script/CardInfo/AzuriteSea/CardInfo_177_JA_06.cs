@@ -22,5 +22,6 @@ public class CardInfo_177_JA_06 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【あんたについてくぜ】あなたの場に《ミスター・スミー》という名前のキャラクターがいる間、このキャラクターは耐久+１を得る。（このキャラクターに与えられるダメージは１減る。）";
     }
 }

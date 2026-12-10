@@ -22,5 +22,6 @@ public class CardInfo_054_JA_06 : CardInfo
         this.title = EnumController.Title.RayaAndTheLastDragon;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【信じ、信じ合う】このキャラクターがクエストするたび、あなたのデッキの一番上のカードを公開する。それがドラゴン・キャラクター・カードなら、手札に加えてこの効果を繰り返す。そうでないなら、デッキの一番上か一番下に置く。";
     }
 }

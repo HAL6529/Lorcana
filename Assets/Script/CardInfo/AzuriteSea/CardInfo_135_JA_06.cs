@@ -22,5 +22,6 @@ public class CardInfo_135_JA_06 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【群がる海賊】あなたのターン開始時、ここにあなたのキャラクターがいるなら、各対戦相手はロアを１つ失い、あなたはこの方法で失われたロアと同じ数のロアを得る。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_142_JA_06 : CardInfo
         this.title = EnumController.Title.OswaldTheLuckyRabbit;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【ツイてるチャンス】あなたのターンの間、あなたのインクウェルにカード１枚が置かれるたび、あなたのデッキの一番上のカードを公開してもよい。それがアイテム・カードなら、「そのアイテムをコストを支払わずにプレイする。それはエグザートで場に出る。」をしてもよい。公開したカードがプレイされていないなら、デッキの一番下に置く。";
     }
 }

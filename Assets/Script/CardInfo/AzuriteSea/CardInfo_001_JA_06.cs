@@ -22,5 +22,6 @@ public class CardInfo_001_JA_06 : CardInfo
         this.title = EnumController.Title.WinnieThePooh;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【わしが見つけたのだ】あなたのターンの間、あなたのインクウェルにカード１枚が置かれるたび、対戦相手のキャラクター１体を選び、あなたの次のターンの始めまで、-１(攻撃力)する。";
     }
 }

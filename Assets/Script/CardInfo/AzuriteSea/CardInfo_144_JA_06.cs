@@ -22,5 +22,6 @@ public class CardInfo_144_JA_06 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【ハイ！議長！】このキャラクターをプレイしたとき、あなたのキャラクター１体を選び、インクウェルにエグザートかつ裏向きで置く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_141_JA_06 : CardInfo
         this.title = EnumController.Title.Chipmunk;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "魔除（対戦相手はチャレンジ以外でこのキャラクターを選べない。）\r\n 【かく乱作戦】あなたのターンの間、あなたのインクウェルにカード１枚が置かれるたび、他のキャラクター１体を選び、そのキャラクターはあなたの次のターンの始めまで、耐久 +１を得る。（耐久 +１を持つキャラクターに与えられるダメージは１減る。）";
     }
 }

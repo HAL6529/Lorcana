@@ -22,5 +22,6 @@ public class CardInfo_087_JA_06 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【技術の目利き】このキャラクターをプレイしたとき、いずれかの対戦相手の場にアイテムがあるなら、ロアを１つ得る。";
     }
 }

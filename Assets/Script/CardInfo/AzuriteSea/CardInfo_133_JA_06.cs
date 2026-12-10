@@ -22,5 +22,6 @@ public class CardInfo_133_JA_06 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【キラキラアクセス】(エグザード)，１(インク)，このアイテムを退場させる：あなたのキャラクター１体を選び、レディする。そのキャラクターはこのターン、クエストできない。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_096_JA_06 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "キャラクター１体を選び、ダメージ・カウンターを１つ置く。";
     }
 }

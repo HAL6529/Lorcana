@@ -22,5 +22,6 @@ public class CardInfo_014_JA_06 : CardInfo
         this.title = EnumController.Title.Chipmunk;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身５（５(インク)を支払うことであなたの《チップ》か《デール》の上にこのカードをプレイしてもよい。）\r\n （このキャラクターの名前は《チップ》でも《デール》でもある。）\r\n 【サーチ＆レスキュー】あなたのターンの間、あなたのインクウェルにカード１枚が置かれるたび、あなたの捨て札からキャラクター・カード１枚を手札に戻してもよい。";
     }
 }

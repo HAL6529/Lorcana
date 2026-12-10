@@ -22,5 +22,6 @@ public class CardInfo_199_JA_06 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "各対戦相手は自分のキャラクター１体を選び、４ダメージを与える。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_176_JA_06 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身４（４(インク)を支払うことであなたの《ミスター・スミー》の上にこのカードをプレイしてもよい。）\r\n 【さあ旗を掲げろ！】このキャラクターをプレイしたとき、キャラクター１体を選び、あなたの場の他の海賊・キャラクターと同じ数のダメージを与えてもよい。";
     }
 }

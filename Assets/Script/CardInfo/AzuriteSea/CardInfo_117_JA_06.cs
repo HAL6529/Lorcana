@@ -22,5 +22,6 @@ public class CardInfo_117_JA_06 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【私に航海術を教えて】このキャラクターはあなたの場にキャプテン・キャラクターがいないかぎり、チャレンジできない。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_061_JA_06 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "変身５（５(インク)を支払うことであなたの《ジーニー》の上にこのカードをプレイしてもよい。）\r\n 【ごほうび欲しいだろ？】あなたがカードをプレイするたび、カードを１枚引く。\r\n 【触れてはならぬ宝】あなたのターン終了時、あなたの手札にあるすべてのカードを好きな順番でデッキの一番下に置く。";
     }
 }

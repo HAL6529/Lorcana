@@ -22,5 +22,6 @@ public class CardInfo_138_JA_06 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【私のおごりよ！】このキャラクターがクエストするたび、発明家・キャラクター１体を選び、このターン、+１(ロア値)する。";
     }
 }

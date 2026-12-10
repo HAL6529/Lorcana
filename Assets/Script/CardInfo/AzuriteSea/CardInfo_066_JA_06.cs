@@ -22,5 +22,6 @@ public class CardInfo_066_JA_06 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【だめだ、だめだ満員だ】(エグザード)，１(インク)：各対戦相手は自分のデッキの一番上のカードを捨て札に置く。";
     }
 }

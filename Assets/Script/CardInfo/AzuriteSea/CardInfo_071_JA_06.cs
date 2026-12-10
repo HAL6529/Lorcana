@@ -22,5 +22,6 @@ public class CardInfo_071_JA_06 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【恐るべき海賊】このキャラクターがエグザートしている間、対戦相手の海賊・キャラクターはクエストできない。\r\n 【一枚上手だ！】このキャラクターがチャレンジされるたび、カードを１枚引く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_073_JA_06 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n　【メソメソしない、シャンとしな！】このキャラクターをプレイしたとき、２(インク)を支払うことで対戦相手のキャラクター１体を選び、そのキャラクターが受けているダメージと同じ数のロアを得てもよい。";
     }
 }

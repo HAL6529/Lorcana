@@ -22,5 +22,6 @@ public class CardInfo_070_JA_06 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【王女としての命令です】このキャラクターをプレイしたとき、以下から１つを選ぶ。\r\n ・ダメージを受けているキャラクター１体を選び、エグザートする。\r\n ・対戦相手のキャラクター１体を選び、そのキャラクターはそれのプレイヤーの次のターンの間、暴勇を得る。（暴勇を持つキャラクターはクエストできず、可能ならチャレンジする。）";
     }
 }

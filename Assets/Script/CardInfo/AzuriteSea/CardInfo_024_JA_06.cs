@@ -22,5 +22,6 @@ public class CardInfo_024_JA_06 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【みんなそろってる！】あなたの各ターンに一度、あなたが他のキャラクターをプレイするたび、このキャラクターをレディしてもよい。これはこのターン、クエストとチャレンジができない。";
     }
 }

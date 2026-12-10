@@ -22,5 +22,6 @@ public class CardInfo_212_JA_06 : CardInfo
         this.title = EnumController.Title.TheGreatMouseDetective;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "変身４（４(インク)を支払うことであなたの《バジル》の上にこのカードをプレイしてもよい。）\r\n 【実に摩訶不思議だ】あなたのターンの間、あなたのインクウェルにカード１枚が置かれるたび、「１(インク)を支払うことで対戦相手１人を選び、そのプレイヤーはカードを１枚選んで捨てる。」をしてもよい。";
     }
 }

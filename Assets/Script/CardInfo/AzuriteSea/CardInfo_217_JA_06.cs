@@ -22,5 +22,6 @@ public class CardInfo_217_JA_06 : CardInfo
         this.title = EnumController.Title.Chipmunk;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "変身４（４(インク)を支払うことであなたの《ガジェット・ハックレンチ》の上にこのカードをプレイしてもよい。）\r\n 【機械いじりの才能】あなたの場にアイテムが３つ以上ある間、あなたが発明家・キャラクターをプレイするコストの支払いは１(インク)減る。";
     }
 }

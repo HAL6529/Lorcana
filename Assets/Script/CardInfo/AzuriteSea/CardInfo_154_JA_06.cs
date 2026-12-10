@@ -22,5 +22,6 @@ public class CardInfo_154_JA_06 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【僕たちもバージョンアップしないと】あなたの他の発明家・キャラクターは耐久+１を得る。（耐久+１を持つキャラクターに与えられるダメージは１減る。）\r\n 【未来を切り開く】２(インク)：あなたのデッキの一番上のカードを見る。それをデッキの一番上か一番下に置く。";
     }
 }

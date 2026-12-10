@@ -22,5 +22,6 @@ public class CardInfo_044_JA_06 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【こ～の～！】このキャラクターが退場したとき、キャラクター１体を選び、エグザートしてもよい。";
     }
 }

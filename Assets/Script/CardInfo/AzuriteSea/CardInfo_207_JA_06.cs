@@ -22,5 +22,6 @@ public class CardInfo_207_JA_06 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【お前を待ってるぞ！】あなたが他のロケーションからキャラクター１体をここに移動させたとき、「このロケーションを退場させることでロアを３つ得て、カードを３枚引く。」をしてもよい。";
     }
 }
