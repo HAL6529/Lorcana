@@ -22,5 +22,6 @@ public class CardInfo_030_JA_07 : CardInfo
         this.title = EnumController.Title.BrotherBear;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【放っておけないよ】あなたのターン終了時、このキャラクターがエグザートしているなら、「あなたの他のキャラクター１体を選び、レディし、すべてのダメージを取り除く。」をしてもよい。";
     }
 }

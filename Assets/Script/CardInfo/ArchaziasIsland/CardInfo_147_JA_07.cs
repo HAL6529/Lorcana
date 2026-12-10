@@ -22,5 +22,6 @@ public class CardInfo_147_JA_07 : CardInfo
         this.title = EnumController.Title.AtlantisTheLostEmpire;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "あなたのキャラクター全員をレディする。それらのキャラクターはこのターン、暴勇を得る。（暴勇を持つキャラクターはクエストできず、可能ならチャレンジする。）";
     }
 }

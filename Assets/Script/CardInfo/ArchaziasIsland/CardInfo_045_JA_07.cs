@@ -22,5 +22,6 @@ public class CardInfo_045_JA_07 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【どうだでかいだろう】あなたの各ターンに一度、あなたのインクウェルにカード１枚が置かれるたび、「コスト２以下の、キャラクター１体、アイテム１つまたはロケーション１つを選び、それのプレイヤーの手札に戻し、その後そのプレイヤーはカードを１枚引く。」をしてもよい。";
     }
 }

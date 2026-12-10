@@ -22,5 +22,6 @@ public class CardInfo_216_JA_07 : CardInfo
         this.title = EnumController.Title.TheGreatMouseDetective;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【見事なパフォーマンスだ】このキャラクターがエグザートしている間、あなたがアクションをプレイするたび、ロアを１つ得る。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_093_JA_07 : CardInfo
         this.title = EnumController.Title.TheGreatMouseDetective;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【おびき寄せ】このキャラクターがクエストするたび、ダメージを受けている対戦相手のキャラクター全員はそれらのキャラクターのプレイヤーの次のターンの間、暴勇を得る。（暴勇を持つキャラクターはクエストできず、可能ならチャレンジする。）";
     }
 }

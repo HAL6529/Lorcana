@@ -22,5 +22,6 @@ public class CardInfo_059_JA_07 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【勝った！】このキャラクターが退場したとき、あなたの手札が各対戦相手より多いなら、このカードをあなたの手札に戻してもよい。";
     }
 }

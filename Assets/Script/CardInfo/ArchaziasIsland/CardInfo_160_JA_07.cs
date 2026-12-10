@@ -22,5 +22,6 @@ public class CardInfo_160_JA_07 : CardInfo
         this.title = EnumController.Title.OneHundredAndOneDalmatians;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【みんな、よ～く聞いて！】このキャラクターがクエストするたび、あなたのデッキの上からカードを２枚見る。子犬・キャラクター・カードを好きな枚数公開し手札に加えてもよい。残りを好きな順番でデッキの一番下に置く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_019_JA_07 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）";
     }
 }

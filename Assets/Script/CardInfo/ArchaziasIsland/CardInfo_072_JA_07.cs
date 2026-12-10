@@ -22,5 +22,6 @@ public class CardInfo_072_JA_07 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "支援（このキャラクターがクエストするたび、他のキャラクター１体を選び、このターン、これの(攻撃力)をそれの(攻撃力)に加えてもよい。）\r\n 【冬の不意打ち】このキャラクターをプレイしたとき、対戦相手のキャラクター１体を選び、そのキャラクターはそれのプレイヤーの次のターンの始めにレディしない。";
     }
 }

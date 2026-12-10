@@ -22,5 +22,6 @@ public class CardInfo_167_JA_07 : CardInfo
         this.title = EnumController.Title.OneHundredAndOneDalmatians;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【わっ、あぶない！】あなたの子犬・キャラクター１体が退場するたび、そのカードをあなたのインクウェルにエグザートかつ裏向きで置いてもよい。";
     }
 }

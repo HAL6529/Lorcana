@@ -22,5 +22,6 @@ public class CardInfo_196_JA_07 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "";
     }
 }

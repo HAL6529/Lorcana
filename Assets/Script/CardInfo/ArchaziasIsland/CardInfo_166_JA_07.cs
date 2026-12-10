@@ -22,5 +22,6 @@ public class CardInfo_166_JA_07 : CardInfo
         this.title = EnumController.Title.TheAristocats;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【承知しないから】このキャラクターがクエストするたび、キャラクター１体を選び、このターン、-２(攻撃力)してもよい。";
     }
 }

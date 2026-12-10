@@ -22,5 +22,6 @@ public class CardInfo_217_JA_07 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "変身７ \r\n 【サルベージ】このキャラクターを変身を使ってプレイするコストの支払いはあなたの捨て札にあるアイテム・カードと同じ数だけ１(インク)減る。\r\n 【再利用】このキャラクターがクエストするたび、あなたの捨て札からアイテム・カードを３枚まで好きな順番でデッキの一番下に置くことでこの方法で移動したアイテム・カードと同じ数のロアを得てもよい。";
     }
 }

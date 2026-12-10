@@ -22,5 +22,6 @@ public class CardInfo_106_JA_07 : CardInfo
         this.title = EnumController.Title.TheGreatMouseDetective;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "回避（回避を持つキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【全部集めた、リスト通りに】このキャラクターがクエストするたび、あなたの他のキャラクター１体を選び、そのキャラクターはあなたの次のターンの始めまで、回避を得る。";
     }
 }

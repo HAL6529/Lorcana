@@ -22,5 +22,6 @@ public class CardInfo_129_JA_07 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【矛先に立つ】場にダメージを受けているキャラクターがいる間、このキャラクターは+２(攻撃力)される。";
     }
 }

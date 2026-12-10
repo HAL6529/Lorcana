@@ -22,5 +22,6 @@ public class CardInfo_142_JA_07 : CardInfo
         this.title = EnumController.Title.TheJungleBook;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【クマの戦い方を教えてやろう】あなたの７(攻撃力)以上のキャラクターはダメージを受けない。";
     }
 }

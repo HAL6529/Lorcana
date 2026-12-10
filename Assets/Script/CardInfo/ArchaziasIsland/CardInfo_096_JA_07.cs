@@ -22,5 +22,6 @@ public class CardInfo_096_JA_07 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身５（５(インク)を支払うことであなたの《ヒロ・ハマダ》の上にこのカードをプレイしてもよい。）\r\n 【自分の力を信じるんだよ！】下にカードがあるあなたのフラッドボーン・キャラクターは回避と魔除を得る。（回避を持つキャラクターには回避を持つキャラクターだけがチャレンジできる。対戦相手はチャレンジ以外で魔除を持つあなたのキャラクターを選べない。）";
     }
 }

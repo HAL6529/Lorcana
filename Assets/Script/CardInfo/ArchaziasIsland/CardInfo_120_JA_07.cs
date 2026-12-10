@@ -22,5 +22,6 @@ public class CardInfo_120_JA_07 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【きらめきのウィングス】あなたのターンの間、あなたのインクウェルにカード１枚が置かれるたび、キャラクター１体を選び、そのキャラクターはあなたの次のターンの始めまで、回避を得る。（回避を持つキャラクターには回避を持つキャラクターだけがチャレンジできる。）";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_207_JA_07 : CardInfo
         this.title = EnumController.Title.Bolt;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《ボルト》の上にこのカードをプレイしてもよい。）\r\n 【俺のパワーのしるし】あなたがこのキャラクターをレディするたび、あなたの場の１ダメージも受けていない他のキャラクターと同じ数のロアを得る。\r\n 【ボルト、見つめて！】(エグザード)：イリュージョン・キャラクター１体を選び、退場させる。";
     }
 }

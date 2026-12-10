@@ -22,5 +22,6 @@ public class CardInfo_008_JA_07 : CardInfo
         this.title = EnumController.Title.Cinderella;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "";
     }
 }

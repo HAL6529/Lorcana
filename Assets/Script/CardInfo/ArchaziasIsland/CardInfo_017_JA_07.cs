@@ -22,5 +22,6 @@ public class CardInfo_017_JA_07 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【勝つだけがすべてじゃないわ】このキャラクターが退場したとき、キャラクター１体を選び、２ダメージまで取り除いてもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_180_JA_07 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【エネルギー変換器】あなたがフラッドボーン・キャラクターをプレイするたび、それに変身を使ったなら、カードを１枚引いてもよい。";
     }
 }

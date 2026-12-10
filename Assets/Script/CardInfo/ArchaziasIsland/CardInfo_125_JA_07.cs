@@ -22,5 +22,6 @@ public class CardInfo_125_JA_07 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "突進（突進を持つキャラクターはプレイされたターンにチャレンジできる。）\r\n 【やっちまえ！】あなたの他の《スタビントン兄弟》という名前のキャラクターは突進を得る。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_191_JA_07 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【ランチの出待ち】あなたのターンかつ場に海賊・キャラクターがいる間、このキャラクターは回避を得る。（回避を持つキャラクターは回避を持つキャラクターにチャレンジできる。）";
     }
 }

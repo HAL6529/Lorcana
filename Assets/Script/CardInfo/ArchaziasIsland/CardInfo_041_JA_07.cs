@@ -22,5 +22,6 @@ public class CardInfo_041_JA_07 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【いやしのオーラ】あなたのターンの間、あなたのインクウェルにカード１枚が置かれるたび、キャラクター１体を選び、２ダメージまで取り除いてもよい。";
     }
 }

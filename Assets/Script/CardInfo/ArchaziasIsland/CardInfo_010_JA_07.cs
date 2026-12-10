@@ -22,5 +22,6 @@ public class CardInfo_010_JA_07 : CardInfo
         this.title = EnumController.Title.LadyAndTheTramp;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【さあ、パーティーだ】このキャラクターをプレイするコストの支払いはあなたの場のキャラクターと同じ数だけ１(インク)減る。\r\n 【景気どう？】このキャラクターをプレイしたとき、「あなたの場の他のキャラクターと同じ数のカードを引き、その後同じ数のカードを選んで捨てる。」をしてもよい。";
     }
 }

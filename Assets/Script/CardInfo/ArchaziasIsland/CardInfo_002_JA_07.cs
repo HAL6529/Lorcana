@@ -22,5 +22,6 @@ public class CardInfo_002_JA_07 : CardInfo
         this.title = EnumController.Title.OneHundredAndOneDalmatians;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【次は誰かしら？】このキャラクターがクエストするたび、このターン、あなたが次に子犬・キャラクターをプレイするコストの支払いは２(インク)減る。\r\n 【こわくないわよ】あなたの子犬・キャラクターは魔除を得る。（対戦相手はチャレンジ以外で魔除を持つあなたのキャラクターを選べない。）";
     }
 }

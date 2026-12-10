@@ -22,5 +22,6 @@ public class CardInfo_058_JA_07 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "果敢+２（このキャラクターはチャレンジしている間、+２(攻撃力)される。）";
     }
 }

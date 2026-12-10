@@ -22,5 +22,6 @@ public class CardInfo_047_JA_07 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【山ほどの財宝】このキャラクターをプレイしたとき、あなたの場にイリュージョン・キャラクターがいるなら、カードを１枚引いてもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_021_JA_07 : CardInfo
         this.title = EnumController.Title.Bolt;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【変わらない絆】このキャラクターをプレイしたとき、「キャラクター１体を選び、２ダメージまで取り除き、そのキャラクターはあなたの次のターンの始めまで、耐久+１を得る。」をしてもよい。（耐久+１を持つキャラクターに与えられるダメージは１減る。）";
     }
 }

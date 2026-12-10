@@ -22,5 +22,6 @@ public class CardInfo_055_JA_07 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【これからどうする？】このキャラクターがクエストするたび、あなたの場に《アナ》という名前のキャラクターがいるなら、ロアを１つ得る。";
     }
 }

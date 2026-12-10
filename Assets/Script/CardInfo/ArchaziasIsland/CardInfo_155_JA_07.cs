@@ -22,5 +22,6 @@ public class CardInfo_155_JA_07 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【まだ勇敢に戦える】あなたの女王・キャラクターは魔除を得る。（対戦相手はチャレンジ以外で魔除を持つあなたのキャラクターを選べない。）";
     }
 }

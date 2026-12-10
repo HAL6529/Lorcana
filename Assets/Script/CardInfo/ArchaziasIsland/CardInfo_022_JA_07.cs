@@ -22,5 +22,6 @@ public class CardInfo_022_JA_07 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【さあ仕事だよ、行こう！】あなたが自分の捨て札からレーサー・キャラクター・カード１枚を手札に戻すたび、レーサー・キャラクター１体を選び、レディしてもよい。そのキャラクターはこのターン、クエストできない。";
     }
 }

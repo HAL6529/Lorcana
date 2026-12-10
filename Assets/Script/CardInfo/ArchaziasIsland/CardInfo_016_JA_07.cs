@@ -22,5 +22,6 @@ public class CardInfo_016_JA_07 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【君しか見えない】あなたの場に《ドロレス・マドリガル》という名前のキャラクターがいる間、このキャラクターは+１(ロア値)される。";
     }
 }

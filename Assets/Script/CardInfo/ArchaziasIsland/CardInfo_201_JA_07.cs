@@ -22,5 +22,6 @@ public class CardInfo_201_JA_07 : CardInfo
         this.title = EnumController.Title.AtlantisTheLostEmpire;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "あなたのキャラクター全員はあなたの次のターンの始めまで、チャレンジされない。";
     }
 }

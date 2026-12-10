@@ -22,5 +22,6 @@ public class CardInfo_011_JA_07 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "耐久+１（このキャラクターに与えられるダメージは１減る。）\r\n 歌声４（このキャラクターは歌を歌う際にコスト４として扱う。）";
     }
 }

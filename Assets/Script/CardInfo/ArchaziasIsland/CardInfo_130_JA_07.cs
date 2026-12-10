@@ -22,5 +22,6 @@ public class CardInfo_130_JA_07 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【まだまだお役に立ちますぞぉ！】あなたの捨て札にアイテム・カードがある間、このキャラクターは+２(攻撃力)される。";
     }
 }

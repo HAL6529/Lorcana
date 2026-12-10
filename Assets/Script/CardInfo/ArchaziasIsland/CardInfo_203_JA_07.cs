@@ -22,5 +22,6 @@ public class CardInfo_203_JA_07 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【くろがねのフロー】あなたのターンの間、あなたのインクウェルにカード１枚が置かれるたび、「カードを１枚引き、その後カードを１枚選んで捨てる。」をしてもよい。";
     }
 }

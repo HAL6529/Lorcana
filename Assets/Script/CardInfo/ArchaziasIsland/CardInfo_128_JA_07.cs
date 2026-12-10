@@ -22,5 +22,6 @@ public class CardInfo_128_JA_07 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【衝動的犯行】このキャラクターをプレイしたとき、対戦相手１人を選び、そのプレイヤーはロアを１つ失う。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_040_JA_07 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "（コスト５以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n あなたのデッキの上からカードを５枚見る。マドリガル家・キャラクター・カードと歌・カードをそれぞれ１枚まで公開し手札に加えてもよい。残りを好きな順番でデッキの一番上に置く。";
     }
 }

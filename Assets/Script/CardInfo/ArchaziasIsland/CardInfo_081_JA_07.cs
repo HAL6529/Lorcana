@@ -22,5 +22,6 @@ public class CardInfo_081_JA_07 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "（コスト２以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n ロアを１つ得る。カードを１枚引く。";
     }
 }

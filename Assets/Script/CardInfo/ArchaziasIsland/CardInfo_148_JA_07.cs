@@ -22,5 +22,6 @@ public class CardInfo_148_JA_07 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "キャラクター１体を選び、退場させる。";
     }
 }

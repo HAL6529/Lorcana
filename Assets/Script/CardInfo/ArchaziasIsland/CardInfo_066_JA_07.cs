@@ -22,5 +22,6 @@ public class CardInfo_066_JA_07 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 果敢 +２（このキャラクターはチャレンジしている間、+２(攻撃力)される。）";
     }
 }

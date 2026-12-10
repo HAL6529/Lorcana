@@ -22,5 +22,6 @@ public class CardInfo_070_JA_07 : CardInfo
         this.title = EnumController.Title.BrotherBear;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "果敢+２（このキャラクターはチャレンジしている間、+２(攻撃力)される。）\r\n 【立派な男になった少年の物語】あなたのターンの間、このキャラクターがチャレンジ中に退場したとき、このカードをあなたの手札に戻し、ロアを１つ得る。";
     }
 }

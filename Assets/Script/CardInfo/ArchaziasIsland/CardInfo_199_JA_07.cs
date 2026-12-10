@@ -22,5 +22,6 @@ public class CardInfo_199_JA_07 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【全回線を閉じろ】このキャラクターをプレイしたとき、キャラクター全員はあなたの次のターンの始めまで、歌を歌うために(エグザード)できない。\r\n 【逃げようなどと思うな】各プレイヤーがアクションとアイテムをプレイするコストの支払いは２(インク)増える。（キャラクターを(エグザード)して歌を歌う際には２(インク)増えない。）";
     }
 }

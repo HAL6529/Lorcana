@@ -22,5 +22,6 @@ public class CardInfo_161_JA_07 : CardInfo
         this.title = EnumController.Title.TheGreatMouseDetective;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【賢明に進めよう】あなたの各ターンに一度、あなたのインクウェルにカード１枚が置かれるたび、あなたのデッキの一番上のカードを見る。それをデッキの一番上か一番下に置く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_132_JA_07 : CardInfo
         this.title = EnumController.Title.DuckTales;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【急げ！】このキャラクターがクエストするたび、あなたのキャラクター１体を選び、そのキャラクターはこのターン、突進と耐久+１を得る。（突進を持つキャラクターはプレイされたターンにチャレンジできる。耐久+１を持つキャラクターに与えられるダメージは１減る。）";
     }
 }

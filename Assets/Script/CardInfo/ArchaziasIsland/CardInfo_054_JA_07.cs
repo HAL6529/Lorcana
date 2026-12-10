@@ -22,5 +22,6 @@ public class CardInfo_054_JA_07 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身７（７(インク)を支払うことであなたの《テ・カァ》の上にこのカードをプレイしてもよい。）\r\n　【古代の憤怒】あなたのターンの間、対戦相手のキャラクター１体がエグザートするたび、そのキャラクターを退場させる。";
     }
 }

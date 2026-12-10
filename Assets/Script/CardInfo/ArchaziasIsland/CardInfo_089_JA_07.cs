@@ -22,5 +22,6 @@ public class CardInfo_089_JA_07 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【盗めぇ！奪えぇ！】あなたが歌ではないアクションをプレイするたび、アイテム１つを選び、退場させてもよい。";
     }
 }

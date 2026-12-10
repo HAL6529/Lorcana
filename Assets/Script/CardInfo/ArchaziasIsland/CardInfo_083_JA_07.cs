@@ -22,5 +22,6 @@ public class CardInfo_083_JA_07 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "対戦相手のキャラクター全員をエグザートする。このターン、あなたのキャラクター１体がチャレンジ中に他のキャラクター１体を退場させるたび、ロアを２つ得る。";
     }
 }

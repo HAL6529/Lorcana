@@ -22,5 +22,6 @@ public class CardInfo_164_JA_07 : CardInfo
         this.title = EnumController.Title.AtlantisTheLostEmpire;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "魔除（対戦相手はチャレンジ以外でこのキャラクターを選べない。）\r\n 【謎を解く鍵】(エグザード)：あなたのデッキの上からカードを２枚見る。そのうち１枚をデッキの一番上に、もう１枚をインクウェルにエグザートかつ裏向きで置く。（インクウェル・シンボルは必要とされない。）";
     }
 }

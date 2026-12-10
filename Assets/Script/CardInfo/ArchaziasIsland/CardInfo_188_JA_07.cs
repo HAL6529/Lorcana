@@ -22,5 +22,6 @@ public class CardInfo_188_JA_07 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【訓練演習】あなたのキャラクター１体が他のキャラクター１体にチャレンジするたび、それがこのターンで２回目のチャレンジなら、ロアを３つ得る。";
     }
 }

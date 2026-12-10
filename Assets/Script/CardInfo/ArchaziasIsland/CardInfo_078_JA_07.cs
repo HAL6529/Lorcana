@@ -22,5 +22,6 @@ public class CardInfo_078_JA_07 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【あなたしか聞こえない】あなたのキャラクター１体が歌を歌うたび、対戦相手１人を選び、そのプレイヤーは手札を公開する。";
     }
 }

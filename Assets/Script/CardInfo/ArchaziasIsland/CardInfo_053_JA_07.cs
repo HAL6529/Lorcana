@@ -22,5 +22,6 @@ public class CardInfo_053_JA_07 : CardInfo
         this.title = EnumController.Title.TheRescuers;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【沼の探し物】このキャラクターがクエストするたび、あなたの他のキャラクター１体を選び、２ダメージを与えることでプレイヤー１人を選び、そのプレイヤーのデッキの上からカードを３枚捨て札に置いてもよい。";
     }
 }

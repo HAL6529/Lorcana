@@ -22,5 +22,6 @@ public class CardInfo_176_JA_07 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【ナイスショット】対戦相手のターンの間、あなたの仲間・キャラクター１体がダメージを受けるたび、対戦相手のキャラクター１体を選び、１ダメージを与える。\r\n 【フェアプレー】あなたの《レディ・クラック》という名前のキャラクターは耐久 +１を得る。（耐久 +１を持つキャラクターに与えられるダメージは１減る。）";
     }
 }

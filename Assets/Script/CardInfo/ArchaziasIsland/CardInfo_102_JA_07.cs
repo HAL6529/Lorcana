@@ -22,5 +22,6 @@ public class CardInfo_102_JA_07 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【荷物満載】あなたの手札が各対戦相手より多い間、このキャラクターは+２(ロア値)される。";
     }
 }

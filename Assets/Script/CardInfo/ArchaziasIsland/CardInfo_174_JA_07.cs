@@ -22,5 +22,6 @@ public class CardInfo_174_JA_07 : CardInfo
         this.title = EnumController.Title.AtlantisTheLostEmpire;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "支援（このキャラクターがクエストするたび、他のキャラクター１体を選び、このターン、これの(攻撃力)をそれの(攻撃力)に加えてもよい。）\r\n 【4つの食品群ならちゃんと揃ってらあ！】このキャラクターをプレイしたとき、キャラクター１体を選び、そのキャラクターはあなたの次のターンの始めまで、耐久 +１を得る。（耐久 +１を持つキャラクターに与えられるダメージは１減る。）";
     }
 }

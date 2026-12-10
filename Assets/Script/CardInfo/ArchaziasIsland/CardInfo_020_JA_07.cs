@@ -22,5 +22,6 @@ public class CardInfo_020_JA_07 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【甘美な復讐】あなたの他のレーサー・キャラクター１体が退場するたび、各対戦相手は自分のキャラクター１体を選び、退場させる。";
     }
 }

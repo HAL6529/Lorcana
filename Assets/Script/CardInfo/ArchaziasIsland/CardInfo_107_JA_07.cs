@@ -22,5 +22,6 @@ public class CardInfo_107_JA_07 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【野郎さんどもを集めましょ】あなたが歌ではないアクションをプレイするたび、海賊・キャラクター１体を選び、レディしてもよい。";
     }
 }

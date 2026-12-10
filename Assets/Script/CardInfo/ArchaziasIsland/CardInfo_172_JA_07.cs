@@ -22,5 +22,6 @@ public class CardInfo_172_JA_07 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "護衛（このキャラクターをエグザートで場に出してもよい。あなたのキャラクターにチャレンジする対戦相手のキャラクターは、可能なら護衛を持つキャラクターを選ぶ。）\r\n 魔除（対戦相手はチャレンジ以外でこのキャラクターを選べない。）";
     }
 }

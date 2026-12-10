@@ -22,5 +22,6 @@ public class CardInfo_015_JA_07 : CardInfo
         this.title = EnumController.Title.Cinderella;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【もし靴が合えば…】このキャラクターをプレイしたとき、あなたの捨て札から《ガラスの靴》という名前のアイテム・カード１枚をデッキの一番下に置くことでロアを３つ得てもよい。";
     }
 }

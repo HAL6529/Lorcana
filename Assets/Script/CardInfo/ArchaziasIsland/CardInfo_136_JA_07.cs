@@ -22,5 +22,6 @@ public class CardInfo_136_JA_07 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【こんなものではないっ！】(エグザード)，２(インク)，あなたのアイテム２つを退場させる：キャラクター１体を選び、５ダメージを与える。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_198_JA_07 : CardInfo
         this.title = EnumController.Title.TheJungleBook;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "護衛（このキャラクターをエグザートで場に出してもよい。あなたのキャラクターにチャレンジする対戦相手のキャラクターは、可能なら護衛を持つキャラクターを選ぶ。）\r\n 【君も勇敢になれ】対戦相手のターンの間、このキャラクターが退場したとき、対戦相手の各キャラクターに２ダメージを与える。";
     }
 }

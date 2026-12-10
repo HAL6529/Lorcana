@@ -22,5 +22,6 @@ public class CardInfo_139_JA_07 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【スーパースターのチカラ】このキャラクターが他のキャラクター１体にチャレンジするたび、あなたの他のキャラクター全員はこのターン、+１(ロア値)される。";
     }
 }

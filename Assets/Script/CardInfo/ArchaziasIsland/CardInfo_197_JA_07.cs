@@ -22,5 +22,6 @@ public class CardInfo_197_JA_07 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【助けの手】このキャラクターがクエストするたび、コスト３以下の仲間・キャラクター１枚をコストを支払わずにプレイしてもよい。\r\n 【縁の下の力持ち】このキャラクターがエグザートしている間、あなたの仲間・キャラクターは +１(攻撃力)される。";
     }
 }

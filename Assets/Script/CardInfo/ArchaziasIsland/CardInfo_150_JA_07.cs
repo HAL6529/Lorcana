@@ -22,5 +22,6 @@ public class CardInfo_150_JA_07 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【あっという間に修理完了】このアイテムが退場したとき、このターン、あなたが次にアイテムをプレイするコストの支払いは２(インク)減る。";
     }
 }

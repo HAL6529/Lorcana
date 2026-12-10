@@ -22,5 +22,6 @@ public class CardInfo_121_JA_07 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【幸運の守り神はどうだい？】このキャラクターがクエストするたび、あなたのキャラクター１体を選び、このターン、+２(攻撃力)してもよい。";
     }
 }

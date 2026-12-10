@@ -22,5 +22,6 @@ public class CardInfo_114_JA_07 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身４（４(インク)を支払うことであなたの《ピート》の上にこのカードをプレイしてもよい。）\r\n 【恐るべき計略】このキャラクターがエグザートしている間、対戦相手のキャラクターは歌を歌うために(エグザード)できず、あなたの海賊・キャラクターは耐久 +１を得る。（耐久 +１を持つキャラクターに与えられるダメージは１減る。）";
     }
 }

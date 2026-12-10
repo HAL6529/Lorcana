@@ -22,5 +22,6 @@ public class CardInfo_068_JA_07 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身５（５(インク)を支払うことであなたの《イズマ》の上にこのカードをプレイしてもよい。）\r\n 回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【仕事に戻って！】他のキャラクター１体がチャレンジ中に退場するたび、そのカードをそれのプレイヤーの手札に戻し、その後そのプレイヤーはカードを１枚ランダムに選んで捨てる。";
     }
 }

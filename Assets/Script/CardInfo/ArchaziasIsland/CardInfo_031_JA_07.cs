@@ -22,5 +22,6 @@ public class CardInfo_031_JA_07 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【みんな集まって！】あなたがキャラクターをプレイするたび、このキャラクターはこのターン、+１(ロア値)される。\r\n 【あとひとつだけよ】このキャラクターがクエストするたび、対戦相手のキャラクター１体を選び、あなたの次のターンの始めまで、このキャラクターの(ロア値)と同じ数だけ -１(攻撃力)する。";
     }
 }

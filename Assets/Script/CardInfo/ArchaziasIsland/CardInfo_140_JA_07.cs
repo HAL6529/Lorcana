@@ -22,5 +22,6 @@ public class CardInfo_140_JA_07 : CardInfo
         this.title = EnumController.Title.AtlantisTheLostEmpire;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【やっと調子が出てきたところなのにぃ！】あなたの各ターンに一度、あなたのインクウェルにカード１枚が置かれるたび、各キャラクターに２ダメージを与える。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_177_JA_07 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "プレイヤー１人を選び、そのプレイヤーのデッキの上からカードを４枚見る。そのうち１枚をそのプレイヤーのデッキの一番上に、残りを好きな順番で一番下に置く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_043_JA_07 : CardInfo
         this.title = EnumController.Title.OneHundredAndOneDalmatians;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【ドッグフードの王様】あなたの子犬・キャラクターは+１(意志力)される。";
     }
 }

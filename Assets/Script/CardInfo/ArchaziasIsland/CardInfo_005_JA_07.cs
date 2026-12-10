@@ -22,5 +22,6 @@ public class CardInfo_005_JA_07 : CardInfo
         this.title = EnumController.Title.OneHundredAndOneDalmatians;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【よーしよしよし】このキャラクターがクエストするたび、あなたの各子犬・キャラクターからそれぞれ１ダメージまで取り除いてもよい。";
     }
 }

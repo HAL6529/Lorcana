@@ -22,5 +22,6 @@ public class CardInfo_028_JA_07 : CardInfo
         this.title = EnumController.Title.Bolt;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《レディ》の上にこのカードをプレイしてもよい。）\r\n 【きっと素敵なものなのね】このキャラクターをプレイしたとき、あなたの捨て札からコスト２以下のキャラクター・カードを２枚まで手札に戻してもよい。";
     }
 }

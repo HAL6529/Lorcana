@@ -22,5 +22,6 @@ public class CardInfo_111_JA_07 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【好ましくない状態】ダメージを受けているキャラクターはあなたのキャラクターにチャレンジできない。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_007_JA_07 : CardInfo
         this.title = EnumController.Title.LadyAndTheTramp;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【ぞっこんの聴衆】(エグザード)：あなたの場に他のキャラクターが３体以上いるなら、カードを１枚引く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_091_JA_07 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【マッドなニヤニヤ】このキャラクターをプレイしたとき、ダメージを受けているキャラクター１体を選び、２ダメージを与えてもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_171_JA_07 : CardInfo
         this.title = EnumController.Title.TheRescuers;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【手紙のビンは大成功よ！】あなたの場にヒーロー・キャラクターがいる間、このキャラクターは魔除を得る。（対戦相手はチャレンジ以外で魔除を持つあなたのキャラクターを選べない。）";
     }
 }
