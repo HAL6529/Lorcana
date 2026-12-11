@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,7 +9,7 @@ public class CardInfo_178_JA_08 : CardInfo
         this.cardNo = "178_JA_08";
         this.inkCost = 3;
         this.availableInk = true;
-        this.cardName1 = "ã‚ã‚“ã¡ã‚ƒã‚“ãŸã¡ã®ãƒ†ãƒ¬ãƒ“";
+        this.cardName1 = "‚í‚ñ‚¿‚á‚ñ‚½‚¿‚ÌƒeƒŒƒr";
         this.cardName2 = "";
         this.power = -1;
         this.toughness = -1;
@@ -22,5 +22,6 @@ public class CardInfo_178_JA_08 : CardInfo
         this.title = EnumController.Title.OneHundredAndOneDalmatians;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "y‚à‚¤‚Í‚¶‚Ü‚Á‚Ä‚éHz(ƒGƒOƒU[ƒh)C‚P(ƒCƒ“ƒN)F‚ ‚È‚½‚ÌƒfƒbƒL‚Ìˆê”Ôã‚ÌƒJ[ƒh‚ğŒ©‚éB‚»‚ê‚ªqŒ¢EƒLƒƒƒ‰ƒNƒ^[EƒJ[ƒh‚È‚çAŒöŠJ‚µèD‚É‰Á‚¦‚Ä‚à‚æ‚¢B‚»‚ê‚ªèD‚É‰Á‚¦‚ç‚ê‚Ä‚¢‚È‚¢‚È‚çAƒfƒbƒL‚Ìˆê”Ô‰º‚É’u‚­B";
     }
 }

@@ -728,9 +728,9 @@
     <Compile Include="Assets\Script\CardInfo\ArchaziasIsland\CardInfo_148_JA_07.cs" />
     <Compile Include="Assets\Script\CardInfo\ShimmeringSkies\CardInfo_049_JA_05.cs" />
     <Compile Include="Assets\Script\CardInfo\ReignOfJafer\CardInfo_218_JA_08.cs" />
-    <Compile Include="Assets\Script\CardInfo\ReignOfJafer\CardInfo_213_JA_08.cs" />
-    <Compile Include="Assets\Script\CardInfo\WinterSpell\CardInfo_112_JA_11.cs" />
     <Compile Include="Assets\Script\CardInfo\ReignOfJafer\CardInfo_114_JA_08.cs" />
+    <Compile Include="Assets\Script\CardInfo\WinterSpell\CardInfo_112_JA_11.cs" />
+    <Compile Include="Assets\Script\CardInfo\ReignOfJafer\CardInfo_213_JA_08.cs" />
     <Compile Include="Assets\Script\CardInfo\IntoTheInkLands\CardInfo_156_JA_03.cs" />
     <Compile Include="Assets\Script\CardInfo\ReignOfJafer\CardInfo_003_JA_08.cs" />
     <Compile Include="Assets\Script\CardInfo\IntoTheInkLands\CardInfo_086_JA_03.cs" />
@@ -1213,8 +1213,8 @@
     <Compile Include="Assets\Script\CardInfo\TheFirstChapter\CardInfo_041_JA_01.cs" />
     <Compile Include="Assets\Script\CardInfo\UrsulasReturn\CardInfo_106_JA_04.cs" />
     <Compile Include="Assets\Script\CardInfo\IntoTheInkLands\CardInfo_007_JA_03.cs" />
-    <Compile Include="Assets\Script\CardInfo\ReignOfJafer\CardInfo_009_JA_08.cs" />
     <Compile Include="Assets\Script\CardInfo\ReignOfJafer\CardInfo_086_JA_08.cs" />
+    <Compile Include="Assets\Script\CardInfo\ReignOfJafer\CardInfo_009_JA_08.cs" />
     <Compile Include="Assets\Script\CardInfo\WinterSpellInTheWell\CardInfo_098_JA_10.cs" />
     <Compile Include="Assets\Script\CardInfo\UrsulasReturn\CardInfo_131_JA_04.cs" />
     <Compile Include="Assets\Script\CardInfo\TheFirstChapter\CardInfo_107_JA_01.cs" />
@@ -1962,8 +1962,8 @@
     <Compile Include="Assets\Script\CardInfo\IntoTheInkLands\CardInfo_046_JA_03.cs" />
     <Compile Include="Assets\Script\CardInfo\AttackOfTheVine\CardInfo_069_JA_13.cs" />
     <Compile Include="Assets\Script\CardInfo\HyperiaCity\CardInfo_095_JA_14.cs" />
-    <Compile Include="Assets\Script\CardInfo\ReignOfJafer\CardInfo_104_JA_08.cs" />
     <Compile Include="Assets\Script\CardInfo\ReignOfJafer\CardInfo_133_JA_08.cs" />
+    <Compile Include="Assets\Script\CardInfo\ReignOfJafer\CardInfo_104_JA_08.cs" />
     <Compile Include="Assets\Script\CardInfo\UrsulasReturn\CardInfo_017_JA_04.cs" />
     <Compile Include="Assets\Script\CardInfo\WildsUnknown\CardInfo_064_JA_12.cs" />
     <Compile Include="Assets\Script\CardInfo\ArchaziasIsland\CardInfo_032_JA_07.cs" />
@@ -2333,8 +2333,8 @@
     <Compile Include="Assets\Script\CardInfo\IntoTheInkLands\CardInfo_128_JA_03.cs" />
     <Compile Include="Assets\Script\CardInfo\AzuriteSea\CardInfo_068_JA_06.cs" />
     <Compile Include="Assets\Script\CardInfo\AzuriteSea\CardInfo_073_JA_06.cs" />
-    <Compile Include="Assets\Script\CardInfo\ReignOfJafer\CardInfo_167_JA_08.cs" />
     <Compile Include="Assets\Script\CardInfo\ReignOfJafer\CardInfo_081_JA_08.cs" />
+    <Compile Include="Assets\Script\CardInfo\ReignOfJafer\CardInfo_167_JA_08.cs" />
     <Compile Include="Assets\Script\CardInfo\UrsulasReturn\CardInfo_085_JA_04.cs" />
     <Compile Include="Assets\Script\CardInfo\TheFirstChapter\CardInfo_196_JA_01.cs" />
     <Compile Include="Assets\Script\CardInfo\WildsUnknown\CardInfo_067_JA_12.cs" />
@@ -2549,8 +2549,8 @@
     <Compile Include="Assets\Script\CardInfo\IntoTheInkLands\CardInfo_152_JA_03.cs" />
     <Compile Include="Assets\Script\CardInfo\RiseOfTheFloodborn\CardInfo_062_JA_02.cs" />
     <Compile Include="Assets\Script\CardInfo\ShimmeringSkies\CardInfo_105_JA_05.cs" />
-    <Compile Include="Assets\Script\CardInfo\ArchaziasIsland\CardInfo_053_JA_07.cs" />
     <Compile Include="Assets\Script\CardInfo\ArchaziasIsland\CardInfo_049_JA_07.cs" />
+    <Compile Include="Assets\Script\CardInfo\ArchaziasIsland\CardInfo_053_JA_07.cs" />
     <Compile Include="Assets\Script\CardInfo\AzuriteSea\CardInfo_016_JA_06.cs" />
     <Compile Include="Assets\Script\CardInfo\UrsulasReturn\CardInfo_115_JA_04.cs" />
     <Compile Include="Assets\Script\CardInfo\ArchaziasIsland\CardInfo_007_JA_07.cs" />

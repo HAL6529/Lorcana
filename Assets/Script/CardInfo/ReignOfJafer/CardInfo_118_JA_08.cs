@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,7 +9,7 @@ public class CardInfo_118_JA_08 : CardInfo
         this.cardNo = "118_JA_08";
         this.inkCost = 3;
         this.availableInk = false;
-        this.cardName1 = "æ¿æ¸¡ã‚‰ã›ã®åˆ‘ã ï¼";
+        this.cardName1 = "”Â“n‚ç‚¹‚ÌŒY‚¾I";
         this.cardName2 = "";
         this.power = -1;
         this.toughness = -1;
@@ -22,5 +22,6 @@ public class CardInfo_118_JA_08 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "‚ ‚È‚½‚ÌŠC‘¯EƒLƒƒƒ‰ƒNƒ^[‘Sˆõ‚Í‚±‚Ìƒ^[ƒ“Au(ƒGƒOƒU[ƒh)Fƒ_ƒ[ƒW‚ğó‚¯‚Ä‚¢‚éƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ğ‘I‚ÑA‘Şê‚³‚¹‚éBv‚ğ“¾‚éB";
     }
 }

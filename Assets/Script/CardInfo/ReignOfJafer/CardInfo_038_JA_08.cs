@@ -22,5 +22,6 @@ public class CardInfo_038_JA_08 : CardInfo
         this.title = EnumController.Title.OneHundredAndOneDalmatians;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【どこから来たのかしら？】《ダルメシアンの子犬 – しっぽフリフリちゃん》はデッキに９９匹まで入れられる。";
     }
 }

@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_167_JA_08 : CardInfo
         this.cardNo = "167_JA_08";
         this.inkCost = 8;
         this.availableInk = true;
-        this.cardName1 = "ãƒ©ãƒ†ã‚£ã‚¬ãƒ³";
-        this.cardName2 = "å¤©ç½çš„å¤©æ‰";
+        this.cardName1 = "ƒ‰ƒeƒBƒKƒ“";
+        this.cardName2 = "“VĞ“I“VË";
         this.power = 6;
         this.toughness = 7;
         this.lore = 4;
@@ -22,5 +22,6 @@ public class CardInfo_167_JA_08 : CardInfo
         this.title = EnumController.Title.TheGreatMouseDetective;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "–‚œi‘Îí‘Šè‚Íƒ`ƒƒƒŒƒ“ƒWˆÈŠO‚Å‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğ‘I‚×‚È‚¢Bj\r\n yŠÔØ‚êz‚ ‚È‚½‚Ìƒ^[ƒ“I—¹A‚±‚Ìƒ^[ƒ“‚É‚ ‚È‚½‚ªƒCƒ“ƒNƒEƒFƒ‹‚ÉƒJ[ƒh‚ğ’u‚¢‚Ä‚¢‚È‚©‚Á‚½‚È‚çA‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğ‘Şê‚³‚¹‚éB";
     }
 }

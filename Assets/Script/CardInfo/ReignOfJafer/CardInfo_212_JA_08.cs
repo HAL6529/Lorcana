@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,7 +9,7 @@ public class CardInfo_212_JA_08 : CardInfo
         this.cardNo = "212_JA_08";
         this.inkCost = 9;
         this.availableInk = false;
-        this.cardName1 = "ã“ã“ã§ã¯ã¿ã‚“ãªãŒé­”æ³•ä½¿ã„";
+        this.cardName1 = "‚±‚±‚Å‚Í‚İ‚ñ‚È‚ª–‚–@g‚¢";
         this.cardName2 = "";
         this.power = -1;
         this.toughness = -1;
@@ -22,5 +22,6 @@ public class CardInfo_212_JA_08 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "‡¥‚X \r\n ‚±‚Ì‰Ì‚ğ‰Ì‚Á‚½ƒLƒƒƒ‰ƒNƒ^[‚Æ“¯‚¶”‚ÌAƒJ[ƒh‚ğˆø‚«ƒƒA‚ğ“¾‚éB";
     }
 }

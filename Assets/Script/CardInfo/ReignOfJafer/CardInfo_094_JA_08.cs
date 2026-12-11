@@ -1,4 +1,4 @@
-﻿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_094_JA_08 : CardInfo
         this.cardNo = "094_JA_08";
         this.inkCost = 1;
         this.availableInk = true;
-        this.cardName1 = "デール";
-        this.cardName2 = "危険に陥るリス";
+        this.cardName1 = "�f�[��";
+        this.cardName2 = "�댯�Ɋׂ郊�X";
         this.power = 1;
         this.toughness = 3;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_094_JA_08 : CardInfo
         this.title = EnumController.Title.Chipmunk;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "";
     }
 }

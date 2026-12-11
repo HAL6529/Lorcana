@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,7 +9,7 @@ public class CardInfo_208_JA_08 : CardInfo
         this.cardNo = "208_JA_08";
         this.inkCost = 9;
         this.availableInk = false;
-        this.cardName1 = "æ‚©ã¾ãšã«ç”Ÿãã‚‹ã“ã¨ã•";
+        this.cardName1 = "”Y‚Ü‚¸‚É¶‚«‚é‚±‚Æ‚³";
         this.cardName2 = "";
         this.power = -1;
         this.toughness = -1;
@@ -22,5 +22,6 @@ public class CardInfo_208_JA_08 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "‡¥‚X \r\n ‚ ‚È‚½‚ÌÌ‚ÄD‚©‚çƒLƒƒƒ‰ƒNƒ^[EƒJ[ƒh‚ğ‚R–‡‚Ü‚ÅèD‚É–ß‚·B‚±‚Ìƒ^[ƒ“A‚ ‚È‚½‚ªŸ‚ÉƒLƒƒƒ‰ƒNƒ^[‚ğƒvƒŒƒC‚·‚éƒRƒXƒg‚Ìx•¥‚¢‚Í‚Q(ƒCƒ“ƒN)Œ¸‚éB";
     }
 }

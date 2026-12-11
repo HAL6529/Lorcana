@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_190_JA_08 : CardInfo
         this.cardNo = "190_JA_08";
         this.inkCost = 2;
         this.availableInk = true;
-        this.cardName1 = "ãƒˆãƒ“ãƒ¼ãƒ»ã‚¿ãƒ¼ãƒˆãƒ«";
-        this.cardName2 = "ç”¨å¿ƒæ·±ã„å‹ã ã¡";
+        this.cardName1 = "ƒgƒr[Eƒ^[ƒgƒ‹";
+        this.cardName2 = "—pS[‚¢—F‚¾‚¿";
         this.power = 0;
         this.toughness = 4;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_190_JA_08 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "yd‚¢b—…z‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ÍƒGƒOƒU[ƒg‚µ‚Ä‚¢‚éŠÔA‘Ï‹v+‚P‚ğ“¾‚éBi‘Ï‹v+‚P‚ğ‚ÂƒLƒƒƒ‰ƒNƒ^[‚É—^‚¦‚ç‚ê‚éƒ_ƒ[ƒW‚Í‚PŒ¸‚éBj";
     }
 }

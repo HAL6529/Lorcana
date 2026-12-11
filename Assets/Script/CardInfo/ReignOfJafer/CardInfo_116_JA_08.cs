@@ -22,5 +22,6 @@ public class CardInfo_116_JA_08 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "以下から１つを選ぶ。\r\n ・キャラクター１体を選び、そのキャラクターのプレイヤーの手札に戻す。\r\n ・あなたの捨て札から《レバーを引いて！》という名前のカード１枚をデッキの一番下に置くことでキャラクター１体を選び、そのキャラクターのプレイヤーのデッキの一番下に置く。";
     }
 }

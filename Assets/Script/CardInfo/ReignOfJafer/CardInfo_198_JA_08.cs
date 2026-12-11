@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_198_JA_08 : CardInfo
         this.cardNo = "198_JA_08";
         this.inkCost = 5;
         this.availableInk = true;
-        this.cardName1 = "ãƒŠãƒãƒ¼ãƒª";
-        this.cardName2 = "ä¸€æœ¬æ°—ãªå®¿æ•µ";
+        this.cardName1 = "ƒiƒ}[ƒŠ";
+        this.cardName2 = "ˆê–{‹C‚Èh“G";
         this.power = 0;
         this.toughness = 5;
         this.lore = 2;
@@ -22,5 +22,6 @@ public class CardInfo_198_JA_08 : CardInfo
         this.title = EnumController.Title.RayaAndTheLastDragon;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "yí—ª“I—DˆÊz‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒvƒŒƒC‚µ‚½‚Æ‚«A‚Ü‚½‚Í‚ ‚È‚½‚Ìƒ^[ƒ“ŠJnAuƒJ[ƒh‚ğ‚P–‡ˆø‚«A‚»‚ÌŒãƒJ[ƒh‚ğ‚P–‡‘I‚ñ‚ÅÌ‚Ä‚éBv‚ğ‚µ‚Ä‚à‚æ‚¢B\r\n y’´âW’†—Íz‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í‚ ‚È‚½‚ÌÌ‚ÄD‚É‚ ‚éƒJ[ƒh‚Æ“¯‚¶”‚¾‚¯+‚P(UŒ‚—Í)‚³‚ê‚éB";
     }
 }

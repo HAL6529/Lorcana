@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_021_JA_08 : CardInfo
         this.cardNo = "021_JA_08";
         this.inkCost = 4;
         this.availableInk = false;
-        this.cardName1 = "ã‚«ãƒ¼";
-        this.cardName2 = "å‚¬çœ ãƒ‹ã‚·ã‚­ãƒ˜ãƒ“";
+        this.cardName1 = "ƒJ[";
+        this.cardName2 = "Ã–°ƒjƒVƒLƒwƒr";
         this.power = 3;
         this.toughness = 3;
         this.lore = 2;
@@ -22,5 +22,6 @@ public class CardInfo_021_JA_08 : CardInfo
         this.title = EnumController.Title.TheJungleBook;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "y‚Ğ‚Æ‚ª˜b‚µ‚Ä‚¢‚é‚Æ‚«‚Í–Ú‚ğŒ©‚ëz‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ªƒNƒGƒXƒg‚·‚é‚½‚ÑA‘Îí‘Šè‚ÌƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ğ‘I‚ÑA‚»‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í‚ ‚È‚½‚ÌŸ‚Ìƒ^[ƒ“‚Ìn‚ß‚Ü‚ÅA-‚Q(UŒ‚—Í)‚³‚êA–\—E‚ğ“¾‚éBi–\—E‚ğ‚ÂƒLƒƒƒ‰ƒNƒ^[‚ÍƒNƒGƒXƒg‚Å‚«‚¸A‰Â”\‚È‚çƒ`ƒƒƒŒƒ“ƒW‚·‚éBj";
     }
 }

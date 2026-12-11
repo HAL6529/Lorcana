@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_052_JA_08 : CardInfo
         this.cardNo = "052_JA_08";
         this.inkCost = 1;
         this.availableInk = true;
-        this.cardName1 = "ç‹å®®è­¦å‚™å…µ";
-        this.cardName2 = "ã‚¿ã‚³ã«ãªã£ãŸè¡›å…µ";
+        this.cardName1 = "‰¤‹{Œx”õ•º";
+        this.cardName2 = "ƒ^ƒR‚É‚È‚Á‚½‰q•º";
         this.power = 1;
         this.toughness = 2;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_052_JA_08 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "y”ª˜r˜Zä]z‚ ‚È‚½‚ªƒJ[ƒh‚ğ‚P–‡ˆø‚­‚½‚ÑA‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í‚±‚Ìƒ^[ƒ“A‰ÊŠ¸+‚P‚ğ“¾‚éBi‰ÊŠ¸+‚P‚ğ‚ÂƒLƒƒƒ‰ƒNƒ^[‚Íƒ`ƒƒƒŒƒ“ƒW‚µ‚Ä‚¢‚éŠÔA+‚P(UŒ‚—Í)‚³‚ê‚éBj";
     }
 }
