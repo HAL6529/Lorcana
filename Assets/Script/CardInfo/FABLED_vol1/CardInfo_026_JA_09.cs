@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -10,7 +10,7 @@ public class CardInfo_026_JA_09 : CardInfo
         this.inkCost = 8;
         this.availableInk = true;
         this.cardName1 = "CIRCLE OF LIFE";
-        this.cardName2 = "ã‚µãƒ¼ã‚¯ãƒ«ãƒ»ã‚ªãƒ–ãƒ»ãƒ©ã‚¤ãƒ•";
+        this.cardName2 = "ƒT[ƒNƒ‹EƒIƒuEƒ‰ƒCƒt";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_026_JA_09 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "‡¥‚Wi‚ ‚È‚½‚â‚ ‚È‚½‚Ìƒ`[ƒ€ƒƒCƒg‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒRƒXƒg‚Ì‡Œv‚ª‚WˆÈã‚É‚È‚é‚æ‚¤‚ÉD‚«‚È”(ƒGƒOƒU[ƒh)‚·‚é‚±‚Æ‚Å‚±‚Ì‰Ì‚ğƒRƒXƒg‚ğx•¥‚í‚¸‚É‰Ì‚¦‚éBj\r\n ‚ ‚È‚½‚ÌÌ‚ÄD‚©‚çƒLƒƒƒ‰ƒNƒ^[‚P–‡‚ğƒRƒXƒg‚ğx•¥‚í‚¸‚ÉƒvƒŒƒC‚·‚éB";
     }
 }

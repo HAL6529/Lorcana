@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_242_JA_09 : CardInfo
         this.cardNo = "242_JA_09";
         this.inkCost = 3;
         this.availableInk = true;
-        this.cardName1 = "ãƒŸãƒƒã‚­ãƒ¼ãƒã‚¦ã‚¹";
-        this.cardName2 = "ãƒ–ãƒ¬ã‚¤ãƒ–ãƒ»ãƒªãƒˆãƒ«ãƒ»ãƒ—ãƒªãƒ³ã‚¹";
+        this.cardName1 = "ƒ~ƒbƒL[ƒ}ƒEƒX";
+        this.cardName2 = "ƒuƒŒƒCƒuEƒŠƒgƒ‹EƒvƒŠƒ“ƒX";
         this.power = 2;
         this.toughness = 2;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_242_JA_09 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Iconic;
+        this.cardText = "•Ïg‚T(ƒCƒ“ƒN) \r\n ‰ñ”ğ \r\n y‘ÕŠ¥‚Ì‰h—_z‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í‰º‚ÉƒJ[ƒh‚ª‚ ‚éŠÔA+‚R(UŒ‚—Í)‚Æ +‚R(ˆÓu—Í)‚Æ +‚R(ƒƒA’l)‚³‚ê‚éB";
     }
 }
