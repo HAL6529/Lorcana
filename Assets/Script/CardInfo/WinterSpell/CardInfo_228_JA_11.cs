@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -10,7 +10,7 @@ public class CardInfo_228_JA_11 : CardInfo
         this.inkCost = 4;
         this.availableInk = true;
         this.cardName1 = "COLORS OF THE WIND";
-        this.cardName2 = "ã‚«ãƒ©ãƒ¼ãƒ»ã‚ªãƒ–ãƒ»ã‚¶ãƒ»ã‚¦ã‚£ãƒ³ãƒ‰";
+        this.cardName2 = "ƒJƒ‰[EƒIƒuEƒUEƒEƒBƒ“ƒh";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_228_JA_11 : CardInfo
         this.title = EnumController.Title.Pocahontas;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "iƒRƒXƒg‚SˆÈã‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í(ƒGƒOƒU[ƒh)‚·‚é‚±‚Æ‚Å‚±‚Ì‰Ì‚ğƒRƒXƒg‚ğx•¥‚í‚¸‚É‰Ì‚¦‚éBj\r\n ŠeƒvƒŒƒCƒ„[‚Í©•ª‚ÌƒfƒbƒL‚Ìˆê”Ôã‚ÌƒJ[ƒh‚ğŒöŠJ‚·‚éB‚ ‚È‚½‚Í‚±‚Ì•û–@‚ÅŒöŠJ‚³‚ê‚½ƒJ[ƒh‚ÌƒCƒ“ƒNEƒ^ƒCƒv‚Ìí—Ş‚Æ“¯‚¶”‚ÌƒJ[ƒh‚ğˆø‚­B";
     }
 }

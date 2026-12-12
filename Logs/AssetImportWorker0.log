@@ -15,7 +15,7 @@ C:/Users/matty/Unity/Lorcana
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-53501
+54832
 Successfully changed project path to: C:/Users/matty/Unity/Lorcana
 C:/Users/matty/Unity/Lorcana
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
@@ -49,11 +49,11 @@ C:/Users/matty/Unity/Lorcana
     "memorysetup-temp-allocator-size-cloud-worker=32768"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [55792] Host "[IP] 192.168.10.102 [Port] 0 [Flags] 2 [Guid] 877400754 [EditorId] 877400754 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-62U0HVH) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+Player connection [34716] Host "[IP] 192.168.10.102 [Port] 0 [Flags] 2 [Guid] 3608919316 [EditorId] 3608919316 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-62U0HVH) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
 
-Player connection [55792] Host "[IP] 192.168.10.102 [Port] 0 [Flags] 2 [Guid] 877400754 [EditorId] 877400754 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-62U0HVH) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [34716] Host "[IP] 192.168.10.102 [Port] 0 [Flags] 2 [Guid] 3608919316 [EditorId] 3608919316 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-62U0HVH) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
 
-Refreshing native plugins compatible for Editor in 11.37 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 11.52 ms, found 5 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 2022.3.3f1 (7cdc2969a641)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.3.3f1/Editor/Data/Resources/UnitySubsystems
@@ -69,53 +69,53 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.3f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.3f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.3f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56920
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56388
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.3f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.3f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.3f1/Editor/Data/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.3f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.011227 seconds.
-- Loaded All Assemblies, in  0.254 seconds
+Registered in 0.010055 seconds.
+- Loaded All Assemblies, in  0.255 seconds
 Native extension for WindowsStandalone target not found
 [usbmuxd] Start listen thread
 [usbmuxd] Listen thread started
 Native extension for iOS target not found
 Native extension for Android target not found
-Android Extension - Scanning For ADB Devices 377 ms
+Android Extension - Scanning For ADB Devices 251 ms
 Native extension for WebGL target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.639 seconds
-Domain Reload Profiling: 891ms
+- Finished resetting the current domain, in  0.476 seconds
+Domain Reload Profiling: 729ms
 	BeginReloadAssembly (67ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (0ms)
-	RebuildCommonClasses (23ms)
-	RebuildNativeTypeToScriptingClass (8ms)
-	initialDomainReloadingComplete (49ms)
-	LoadAllAssembliesAndSetupDomain (105ms)
+	RebuildCommonClasses (24ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (48ms)
+	LoadAllAssembliesAndSetupDomain (108ms)
 		LoadAssemblies (66ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (99ms)
-			TypeCache.Refresh (98ms)
-				TypeCache.ScanAssembly (89ms)
+		AnalyzeDomain (102ms)
+			TypeCache.Refresh (102ms)
+				TypeCache.ScanAssembly (94ms)
 			ScanForSourceGeneratedMonoScriptInfo (0ms)
 			ResolveRequiredComponents (0ms)
-	FinalizeReload (639ms)
+	FinalizeReload (476ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (593ms)
+		SetupLoadedEditorAssemblies (437ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (475ms)
+			InitializePlatformSupportModulesInManaged (340ms)
 			SetLoadedEditorAssemblies (3ms)
 			RefreshPlugins (0ms)
 			BeforeProcessingInitializeOnLoad (1ms)
-			ProcessInitializeOnLoadAttributes (74ms)
-			ProcessInitializeOnLoadMethodAttributes (39ms)
+			ProcessInitializeOnLoadAttributes (62ms)
+			ProcessInitializeOnLoadMethodAttributes (31ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -125,54 +125,54 @@ Worker process is ready to serve import requests
 Begin MonoManager ReloadAssembly
 Symbol file LoadedFromMemory doesn't match image C:\Users\matty\Unity\Lorcana\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll
 Symbol file LoadedFromMemory doesn't match image C:\Users\matty\Unity\Lorcana\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll
-- Loaded All Assemblies, in  0.708 seconds
-Refreshing native plugins compatible for Editor in 6.87 ms, found 5 plugins.
+- Loaded All Assemblies, in  0.692 seconds
+Refreshing native plugins compatible for Editor in 5.47 ms, found 5 plugins.
 Native extension for WindowsStandalone target not found
 Native extension for iOS target not found
 Native extension for Android target not found
 Native extension for WebGL target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.536 seconds
-Domain Reload Profiling: 1242ms
-	BeginReloadAssembly (114ms)
+- Finished resetting the current domain, in  0.507 seconds
+Domain Reload Profiling: 1196ms
+	BeginReloadAssembly (115ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (4ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (17ms)
-	RebuildCommonClasses (26ms)
-	RebuildNativeTypeToScriptingClass (8ms)
-	initialDomainReloadingComplete (40ms)
-	LoadAllAssembliesAndSetupDomain (517ms)
-		LoadAssemblies (306ms)
+		CreateAndSetChildDomain (16ms)
+	RebuildCommonClasses (24ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (37ms)
+	LoadAllAssembliesAndSetupDomain (506ms)
+		LoadAssemblies (308ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (262ms)
-			TypeCache.Refresh (239ms)
-				TypeCache.ScanAssembly (229ms)
+		AnalyzeDomain (257ms)
+			TypeCache.Refresh (234ms)
+				TypeCache.ScanAssembly (224ms)
 			ScanForSourceGeneratedMonoScriptInfo (20ms)
-			ResolveRequiredComponents (4ms)
-	FinalizeReload (536ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (507ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (391ms)
+		SetupLoadedEditorAssemblies (365ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (35ms)
-			SetLoadedEditorAssemblies (3ms)
+			InitializePlatformSupportModulesInManaged (33ms)
+			SetLoadedEditorAssemblies (4ms)
 			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (74ms)
-			ProcessInitializeOnLoadAttributes (243ms)
+			BeforeProcessingInitializeOnLoad (66ms)
+			ProcessInitializeOnLoadAttributes (228ms)
 			ProcessInitializeOnLoadMethodAttributes (28ms)
-			AfterProcessingInitializeOnLoad (8ms)
+			AfterProcessingInitializeOnLoad (6ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
 		AwakeInstancesAfterBackupRestoration (7ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 3.53 seconds
-Refreshing native plugins compatible for Editor in 6.29 ms, found 5 plugins.
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.08 seconds
+Refreshing native plugins compatible for Editor in 6.06 ms, found 5 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 7263 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 77 unused Assets / (249.0 KB). Loaded Objects now: 7719.
-Memory consumption went from 214.6 MB to 214.4 MB.
-Total: 3.245500 ms (FindLiveObjects: 0.340900 ms CreateObjectMapping: 0.228200 ms MarkObjects: 2.440000 ms  DeleteObjects: 0.235000 ms)
+Unloading 77 unused Assets / (249.1 KB). Loaded Objects now: 7719.
+Memory consumption went from 214.6 MB to 214.3 MB.
+Total: 3.515500 ms (FindLiveObjects: 0.364400 ms CreateObjectMapping: 0.227400 ms MarkObjects: 2.733900 ms  DeleteObjects: 0.188600 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
@@ -186,57 +186,118 @@ AssetImportParameters requested are different than current active one (requested
   custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
   custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
 ========================================================================
+Received Import Request.
+  Time since last request: 1262439.398214 seconds.
+  path: Assets/Script/CardInfo/WinterSpell/CardInfo_027_JA_11.cs
+  artifactKey: Guid(8090cedc6ffa7a342828f4b5664c058e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Script/CardInfo/WinterSpell/CardInfo_027_JA_11.cs using Guid(8090cedc6ffa7a342828f4b5664c058e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '00000000000000000000000000000000') in 0.318082 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/script/cardinfo/winterspell/cardinfo_027_ja_11.cs in SourceAssetDB has modification time of '2026-11-23T11:58:09.0332838Z' while content on disk has modification time of '0001-01-01T00:00:00Z' with error code 2
+Stacktrace:
+0x00007ff6cae32fdd (Unity) StackWalker::GetCurrentCallstack
+0x00007ff6cae37f89 (Unity) StackWalker::ShowCallstack
+0x00007ff6cbe02fd1 (Unity) GetStacktrace
+0x00007ff6cc19b933 (Unity) GetAssetHashAndValidate
+0x00007ff6cc196123 (Unity) AssetVersionBuilder::BuildHashOfSourceAssetArray
+0x00007ff6cc19401c (Unity) AssetVersionBuilder::BuildAssetVersion
+0x00007ff6cc118a01 (Unity) CreateAssetVersionBuilder
+0x00007ff6cc11f721 (Unity) ImportToObjects
+0x00007ff6cc11e4bc (Unity) ImportAsset
+0x00007ff6cc1430a8 (Unity) AssetImportWorker::Import
+0x00007ff6cc1aa9e2 (Unity) <lambda_183697078dc22ecb201e4599e9982eaf>::operator()
+0x00007ff6cc1e65d2 (Unity) asio::detail::completion_handler<core::mutable_function<void __cdecl(void)>,asio::io_context::basic_executor_type<std::allocator<void>,0> >::do_complete
+0x00007ff6cc1d257e (Unity) asio::detail::win_iocp_io_context::do_one
+0x00007ff6cc1d41e4 (Unity) asio::detail::win_iocp_io_context::run
+0x00007ff6cc1e497c (Unity) IOService::Run
+0x00007ff6cc1b913f (Unity) AssetImportWorkerClient::Run
+0x00007ff6cc183e47 (Unity) RunAssetImportWorkerClientV2
+0x00007ff6cc183ecb (Unity) RunAssetImporterV2
+0x00007ff6cb98a291 (Unity) Application::InitializeProject
+0x00007ff6cbe0e415 (Unity) WinMain
+0x00007ff6cd1f313e (Unity) __scrt_common_main_seh
+0x00007fff9089dda7 (KERNEL32) BaseThreadInitThunk
+0x00007fff92519c5c (ntdll) RtlUserThreadStart
+
+  ERROR: Build asset version error: assets/script/cardinfo/winterspell/cardinfo_027_ja_11.cs in SourceAssetDB has modification time of '2026-11-23T11:58:09.0332838Z' while content on disk has modification time of '0001-01-01T00:00:00Z' with error code 2
+Stacktrace:
+0x00007ff6cae32fdd (Unity) StackWalker::GetCurrentCallstack
+0x00007ff6cae37f89 (Unity) StackWalker::ShowCallstack
+0x00007ff6cbe02fd1 (Unity) GetStacktrace
+0x00007ff6cc19b933 (Unity) GetAssetHashAndValidate
+0x00007ff6cc196123 (Unity) AssetVersionBuilder::BuildHashOfSourceAssetArray
+0x00007ff6cc19401c (Unity) AssetVersionBuilder::BuildAssetVersion
+0x00007ff6cc118a01 (Unity) CreateAssetVersionBuilder
+0x00007ff6cc11f721 (Unity) ImportToObjects
+0x00007ff6cc11e4bc (Unity) ImportAsset
+0x00007ff6cc1430a8 (Unity) AssetImportWorker::Import
+0x00007ff6cc1aa9e2 (Unity) <lambda_183697078dc22ecb201e4599e9982eaf>::operator()
+0x00007ff6cc1e65d2 (Unity) asio::detail::completion_handler<core::mutable_function<void __cdecl(void)>,asio::io_context::basic_executor_type<std::allocator<void>,0> >::do_complete
+0x00007ff6cc1d257e (Unity) asio::detail::win_iocp_io_context::do_one
+0x00007ff6cc1d41e4 (Unity) asio::detail::win_iocp_io_context::run
+0x00007ff6cc1e497c (Unity) IOService::Run
+0x00007ff6cc1b913f (Unity) AssetImportWorkerClient::Run
+0x00007ff6cc183e47 (Unity) RunAssetImportWorkerClientV2
+0x00007ff6cc183ecb (Unity) RunAssetImporterV2
+0x00007ff6cb98a291 (Unity) Application::InitializeProject
+0x00007ff6cbe0e415 (Unity) WinMain
+0x00007ff6cd1f313e (Unity) __scrt_common_main_seh
+0x00007fff9089dda7 (KERNEL32) BaseThreadInitThunk
+0x00007fff92519c5c (ntdll) RtlUserThreadStart
+
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
 Received Prepare
 Begin MonoManager ReloadAssembly
 Symbol file LoadedFromMemory doesn't match image C:\Users\matty\Unity\Lorcana\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll
 Symbol file LoadedFromMemory doesn't match image C:\Users\matty\Unity\Lorcana\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll
-- Loaded All Assemblies, in  0.529 seconds
-Refreshing native plugins compatible for Editor in 5.39 ms, found 5 plugins.
+- Loaded All Assemblies, in  0.546 seconds
+Refreshing native plugins compatible for Editor in 4.64 ms, found 5 plugins.
 Native extension for WindowsStandalone target not found
 Native extension for iOS target not found
 Native extension for Android target not found
 Native extension for WebGL target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.689 seconds
-Domain Reload Profiling: 1214ms
-	BeginReloadAssembly (113ms)
+- Finished resetting the current domain, in  0.700 seconds
+Domain Reload Profiling: 1242ms
+	BeginReloadAssembly (111ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (8ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (29ms)
-	RebuildCommonClasses (22ms)
-	RebuildNativeTypeToScriptingClass (11ms)
+		CreateAndSetChildDomain (27ms)
+	RebuildCommonClasses (23ms)
+	RebuildNativeTypeToScriptingClass (7ms)
 	initialDomainReloadingComplete (24ms)
-	LoadAllAssembliesAndSetupDomain (355ms)
-		LoadAssemblies (219ms)
+	LoadAllAssembliesAndSetupDomain (376ms)
+		LoadAssemblies (230ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (181ms)
-			TypeCache.Refresh (174ms)
-				TypeCache.ScanAssembly (167ms)
+		AnalyzeDomain (192ms)
+			TypeCache.Refresh (185ms)
+				TypeCache.ScanAssembly (177ms)
 			ScanForSourceGeneratedMonoScriptInfo (4ms)
 			ResolveRequiredComponents (3ms)
-	FinalizeReload (689ms)
+	FinalizeReload (700ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (282ms)
+		SetupLoadedEditorAssemblies (286ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (25ms)
+			InitializePlatformSupportModulesInManaged (29ms)
 			SetLoadedEditorAssemblies (3ms)
 			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (56ms)
+			BeforeProcessingInitializeOnLoad (55ms)
 			ProcessInitializeOnLoadAttributes (173ms)
-			ProcessInitializeOnLoadMethodAttributes (19ms)
-			AfterProcessingInitializeOnLoad (5ms)
+			ProcessInitializeOnLoadMethodAttributes (18ms)
+			AfterProcessingInitializeOnLoad (6ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (9ms)
-Refreshing native plugins compatible for Editor in 4.77 ms, found 5 plugins.
+		AwakeInstancesAfterBackupRestoration (10ms)
+Refreshing native plugins compatible for Editor in 4.57 ms, found 5 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 7257 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7256 Unused Serialized files (Serialized files now loaded: 0)
 Unloading 49 unused Assets / (222.2 KB). Loaded Objects now: 7725.
-Memory consumption went from 212.2 MB to 212.0 MB.
-Total: 13.905900 ms (FindLiveObjects: 0.388700 ms CreateObjectMapping: 0.232500 ms MarkObjects: 13.107900 ms  DeleteObjects: 0.175400 ms)
+Memory consumption went from 212.1 MB to 211.9 MB.
+Total: 2.628500 ms (FindLiveObjects: 0.338000 ms CreateObjectMapping: 0.218000 ms MarkObjects: 1.929800 ms  DeleteObjects: 0.142000 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 AssetImportParameters requested are different than current active one (requested -> active):

@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_026_JA_11 : CardInfo
         this.cardNo = "026_JA_11";
         this.inkCost = 6;
         this.availableInk = false;
-        this.cardName1 = "ãƒˆã‚¥ã‚¤ãƒ¼ãƒ‰å¤«äºº";
-        this.cardName2 = "å¿ƒå„ªã—ã„æœªäº¡äºº";
+        this.cardName1 = "ƒgƒDƒC[ƒh•vl";
+        this.cardName2 = "S—D‚µ‚¢–¢–Sl";
         this.power = 2;
         this.toughness = 8;
         this.lore = 2;
@@ -22,5 +22,6 @@ public class CardInfo_026_JA_11 : CardInfo
         this.title = EnumController.Title.TheFoxAndTheHound;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "y‚³‚ ‚¨‚¢‚ÅA‚¨‚¿‚Ñ‚³‚ñz‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒvƒŒƒC‚µ‚½‚Æ‚«A‚ ‚È‚½‚ÌÌ‚ÄD‚©‚çƒLƒƒƒ‰ƒNƒ^[EƒJ[ƒh‚P–‡‚ğèD‚É–ß‚·B‚»‚ê‚ªsƒgƒbƒht‚Æ‚¢‚¤–¼‘O‚È‚çAƒRƒXƒg‚ğx•¥‚í‚¸‚ÉƒvƒŒƒC‚µ‚Ä‚à‚æ‚¢B";
     }
 }

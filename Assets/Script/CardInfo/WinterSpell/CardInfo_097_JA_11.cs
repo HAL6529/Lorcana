@@ -22,5 +22,6 @@ public class CardInfo_097_JA_11 : CardInfo
         this.title = EnumController.Title.TheFoxAndTheHound;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "（コスト４以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n 以下から１つを選ぶ。\r\n • カードを１枚引く。あなたのキャラクター１体を選び、そのキャラクターはあなたの次のターンの始めまで、+１(ロア値)され、回避を得る。（回避を持つキャラクターには回避を持つキャラクターのみがチャレンジできる。）\r\n • ダメージを受けているキャラクター１体を選び、退場させる。";
     }
 }

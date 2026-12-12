@@ -1938,9 +1938,9 @@
     <Compile Include="Assets\Script\CardInfo\RiseOfTheFloodborn\CardInfo_046_JA_02.cs" />
     <Compile Include="Assets\Script\CardInfo\WinterSpellInTheWell\CardInfo_074_JA_10.cs" />
     <Compile Include="Assets\Script\CardInfo\IntoTheInkLands\CardInfo_030_JA_03.cs" />
-    <Compile Include="Assets\Script\CardInfo\WinterSpell\CardInfo_091_JA_11.cs" />
     <Compile Include="Assets\Script\CardInfo\WinterSpell\CardInfo_090_JA_11.cs" />
     <Compile Include="Assets\Script\CardInfo\HyperiaCity\CardInfo_074_JA_14.cs" />
+    <Compile Include="Assets\Script\CardInfo\WinterSpell\CardInfo_091_JA_11.cs" />
     <Compile Include="Assets\Script\CardInfo\RiseOfTheFloodborn\CardInfo_008_JA_02.cs" />
     <Compile Include="Assets\Script\CardInfo\HyperiaCity\CardInfo_030_JA_14.cs" />
     <Compile Include="Assets\Script\CardInfo\WildsUnknown\CardInfo_117_JA_12.cs" />

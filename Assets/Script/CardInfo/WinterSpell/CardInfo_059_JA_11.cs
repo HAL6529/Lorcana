@@ -1,4 +1,4 @@
-Ôªøusing System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_059_JA_11 : CardInfo
         this.cardNo = "059_JA_11";
         this.inkCost = 1;
         this.availableInk = true;
-        this.cardName1 = "„Éó„Ç¢";
-        this.cardName2 = "„Éñ„Éº„Åü„Çå„Å¶„Çã„Éñ„Çø";
+        this.cardName1 = "ÉvÉA";
+        this.cardName2 = "ÉuÅ[ÇΩÇÍÇƒÇÈÉuÉ^";
         this.power = 2;
         this.toughness = 2;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_059_JA_11 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "";
     }
 }
