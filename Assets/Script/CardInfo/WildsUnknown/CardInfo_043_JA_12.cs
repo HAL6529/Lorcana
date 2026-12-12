@@ -1,4 +1,4 @@
-Ôªøusing System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_043_JA_12 : CardInfo
         this.cardNo = "043_JA_12";
         this.inkCost = 2;
         this.availableInk = true;
-        this.cardName1 = "„Åî„Åç„Åí„Çì";
-        this.cardName2 = "„ÉÑ„É≥„ÉÑ„É≥„Åô„Çã„Åì„Å≥„Å®";
+        this.cardName1 = "Ç≤Ç´Ç∞ÇÒ";
+        this.cardName2 = "ÉcÉìÉcÉìÇ∑ÇÈÇ±Ç—Ç∆";
         this.power = 3;
         this.toughness = 3;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_043_JA_12 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "";
     }
 }

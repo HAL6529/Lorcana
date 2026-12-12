@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -10,7 +10,7 @@ public class CardInfo_240_JA_12 : CardInfo
         this.inkCost = 2;
         this.availableInk = true;
         this.cardName1 = "TOUCH THE SKY";
-        this.cardName2 = "ã‚¿ãƒƒãƒãƒ»ã‚¶ãƒ»ã‚¹ã‚«ã‚¤";
+        this.cardName2 = "ƒ^ƒbƒ`EƒUEƒXƒJƒC";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_240_JA_12 : CardInfo
         this.title = EnumController.Title.Brave;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "‚ ‚È‚½‚ÌƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ğƒRƒXƒg‚ğx•¥‚í‚¸‚ÉƒƒP[ƒVƒ‡ƒ“‚P‚Â‚ÉˆÚ“®‚³‚¹‚éB‚»‚ÌŒãA‚»‚ÌƒƒP[ƒVƒ‡ƒ“‚Ì(ƒƒA’l)‚Æ“¯‚¶”‚ÌƒJ[ƒh‚ğˆø‚­B";
     }
 }

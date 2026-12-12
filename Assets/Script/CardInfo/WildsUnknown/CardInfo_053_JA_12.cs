@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_053_JA_12 : CardInfo
         this.cardNo = "053_JA_12";
         this.inkCost = 4;
         this.availableInk = true;
-        this.cardName1 = "ãƒŸãƒ©ãƒ¼ã‚¸ãƒ¥";
-        this.cardName2 = "ã‚¹ãƒ¼ãƒ‘ãƒ¼ãƒ’ãƒ¼ãƒ­ãƒ¼ã®ã‚¹ã‚«ã‚¦ãƒˆ";
+        this.cardName1 = "ƒ~ƒ‰[ƒWƒ…";
+        this.cardName2 = "ƒX[ƒp[ƒq[ƒ[‚ÌƒXƒJƒEƒg";
         this.power = 3;
         this.toughness = 3;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_053_JA_12 : CardInfo
         this.title = EnumController.Title.TheIncredibles;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "y‹Æ–±Œ_–ñz‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒvƒŒƒC‚µ‚½‚Æ‚«A‚ ‚È‚½‚Ìê‚Éƒq[ƒ[/ƒX[ƒp[EƒLƒƒƒ‰ƒNƒ^[‚ª‚¢‚é‚È‚çAƒJ[ƒh‚ğ‚P–‡ˆø‚¢‚Ä‚à‚æ‚¢B";
     }
 }

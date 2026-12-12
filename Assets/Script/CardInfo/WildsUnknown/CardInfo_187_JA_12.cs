@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_187_JA_12 : CardInfo
         this.cardNo = "187_JA_12";
         this.inkCost = 4;
         this.availableInk = true;
-        this.cardName1 = "ãƒ•ã‚¡ãƒƒãƒˆã‚­ãƒ£ãƒƒãƒˆ";
-        this.cardName2 = "çŠ¯ç½ªå®Ÿæ¥­å®¶";
+        this.cardName1 = "ƒtƒ@ƒbƒgƒLƒƒƒbƒg";
+        this.cardName2 = "”ÆßÀ‹Æ‰Æ";
         this.power = 3;
         this.toughness = 4;
         this.lore = 2;
@@ -22,5 +22,6 @@ public class CardInfo_187_JA_12 : CardInfo
         this.title = EnumController.Title.Chipmunk;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "y–×‚©‚é“Š‘z‚ ‚È‚½‚ÌƒƒP[ƒVƒ‡ƒ“‚Í‘Ï‹v+‚P‚ğ“¾‚éBi‘Ï‹v+‚P‚ğ‚ÂƒƒP[ƒVƒ‡ƒ“‚É—^‚¦‚ç‚ê‚éƒ_ƒ[ƒW‚Í‚PŒ¸‚éBj";
     }
 }

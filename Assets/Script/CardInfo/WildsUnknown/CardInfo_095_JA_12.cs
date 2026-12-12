@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -10,7 +10,7 @@ public class CardInfo_095_JA_12 : CardInfo
         this.inkCost = 4;
         this.availableInk = true;
         this.cardName1 = "STRANGE THINGS";
-        this.cardName2 = "ã™ã¹ã¦ãŒã‚¹ãƒˆãƒ¬ãƒ³ã‚¸";
+        this.cardName2 = "‚·‚×‚Ä‚ªƒXƒgƒŒƒ“ƒW";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_095_JA_12 : CardInfo
         this.title = EnumController.Title.ToyStory;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "iƒRƒXƒg‚SˆÈã‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í(ƒGƒOƒU[ƒh)‚·‚é‚±‚Æ‚Å‚±‚Ì‰Ì‚ğƒRƒXƒg‚ğx•¥‚í‚¸‚É‰Ì‚¦‚éBj\r\n ƒLƒƒƒ‰ƒNƒ^[‚ğ‚Q‘Ì‚Ü‚Å‘I‚ÑA‚»‚ê‚ç‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í‚ ‚È‚½‚ÌŸ‚Ìƒ^[ƒ“‚Ìn‚ß‚Ü‚ÅAƒNƒGƒXƒg‚Å‚«‚È‚¢BƒJ[ƒh‚ğ‚P–‡ˆø‚­B";
     }
 }

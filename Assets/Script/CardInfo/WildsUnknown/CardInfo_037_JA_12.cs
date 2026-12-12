@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_037_JA_12 : CardInfo
         this.cardNo = "037_JA_12";
         this.inkCost = 3;
         this.availableInk = true;
-        this.cardName1 = "ç™½é›ªå§«";
-        this.cardName2 = "æœæ—¥ã®ã‚ˆã†ã«æœ—ã‚‰ã‹ã«";
+        this.cardName1 = "”’á•P";
+        this.cardName2 = "’©“ú‚Ì‚æ‚¤‚É˜N‚ç‚©‚É";
         this.power = 2;
         this.toughness = 3;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_037_JA_12 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "yƒ‰ƒbƒp‚Ì‡}z‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ªƒNƒGƒXƒg‚·‚é‚½‚ÑA‚ ‚È‚½‚Ì‚Vl‚Ì‚±‚Ñ‚ÆEƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ğ‘I‚ÑAèD‚É–ß‚·‚±‚Æ‚ÅƒJ[ƒh‚ğ‚P–‡ˆø‚¢‚Ä‚à‚æ‚¢B\r\n y‚¢‚Â‚Ü‚Å‚à‚ ‚È‚½‚ÌS‚Éz‘Îí‘Šè‚Ìƒ^[ƒ“‚ÌŠÔA‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ªƒ`ƒƒƒŒƒ“ƒW’†‚É‘Şê‚µ‚½‚Æ‚«A‚±‚ÌƒJ[ƒh‚ğ‚ ‚È‚½‚ÌèD‚É–ß‚·B";
     }
 }

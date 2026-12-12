@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_181_JA_12 : CardInfo
         this.cardNo = "181_JA_12";
         this.inkCost = 4;
         this.availableInk = false;
-        this.cardName1 = "ãƒãƒƒã‚­ãƒ³ãƒˆãƒƒã‚·ãƒ¥å¿";
-        this.cardName2 = "ã‚«ãƒŸãƒŠãƒªè¦ªçˆ¶";
+        this.cardName1 = "ƒ}ƒbƒLƒ“ƒgƒbƒVƒ…‹¨";
+        this.cardName2 = "ƒJƒ~ƒiƒŠe•ƒ";
         this.power = 3;
         this.toughness = 4;
         this.lore = 2;
@@ -22,5 +22,6 @@ public class CardInfo_181_JA_12 : CardInfo
         this.title = EnumController.Title.Brave;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "yª«Œ©‚¹‚ëIz‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒGƒOƒU[ƒg‚Åê‚Éo‚· F ƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ğ‘I‚ÑA‚»‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í‚ ‚È‚½‚ÌŸ‚Ìƒ^[ƒ“‚Ìn‚ß‚Ü‚ÅA‘Ï‹v+‚Q‚ğ“¾‚éBi‚±‚Ì”\—Í‚Í‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒvƒŒƒC‚·‚éÛ‚Ég—p‚Å‚«‚éBj";
     }
 }
