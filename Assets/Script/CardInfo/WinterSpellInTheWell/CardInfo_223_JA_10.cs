@@ -22,5 +22,6 @@ public class CardInfo_223_JA_10 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "変身５（５(インク)を支払うことであなたの《グーフィー》の上にこのカードをプレイしてもよい。）\r\n 【とことん追跡】このキャラクターをプレイしたとき、またはこれがクエストするたび、対戦相手の各キャラクターはあなたの次のターンの始めまで、-１(攻撃力)される。";
     }
 }

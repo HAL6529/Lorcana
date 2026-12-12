@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_194_JA_10 : CardInfo
         this.cardNo = "194_JA_10";
         this.inkCost = 4;
         this.availableInk = true;
-        this.cardName1 = "é¦–ãªã—é¨å£«";
-        this.cardName2 = "æã‚ã—ã„æ€¨éœŠ";
+        this.cardName1 = "ñ‚È‚µ‹Rm";
+        this.cardName2 = "‹°‚ë‚µ‚¢‰…—ì";
         this.power = 4;
         this.toughness = 4;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_194_JA_10 : CardInfo
         this.title = EnumController.Title.TheAdventuresOfIchabodAndMrToad;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "Œì‰qi‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒGƒOƒU[ƒg‚Åê‚Éo‚µ‚Ä‚à‚æ‚¢B‚ ‚È‚½‚ÌƒLƒƒƒ‰ƒNƒ^[‚Éƒ`ƒƒƒŒƒ“ƒW‚·‚é‘Îí‘Šè‚ÌƒLƒƒƒ‰ƒNƒ^[‚ÍA‰Â”\‚È‚çŒì‰q‚ğ‚ÂƒLƒƒƒ‰ƒNƒ^[‚ğ‘I‚ÔBj";
     }
 }

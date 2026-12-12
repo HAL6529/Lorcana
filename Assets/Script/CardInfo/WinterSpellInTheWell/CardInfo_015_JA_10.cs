@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_015_JA_10 : CardInfo
         this.cardNo = "015_JA_10";
         this.inkCost = 5;
         this.availableInk = true;
-        this.cardName1 = "ã‚¿ãƒ¼ãƒ©ãƒ³";
-        this.cardName2 = "è±šã®ä¸–è©±ä¿‚";
+        this.cardName1 = "ƒ^[ƒ‰ƒ“";
+        this.cardName2 = "“Ø‚Ì¢˜bŒW";
         this.power = 5;
         this.toughness = 5;
         this.lore = 2;
@@ -22,5 +22,6 @@ public class CardInfo_015_JA_10 : CardInfo
         this.title = EnumController.Title.TheBlackCauldron;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "x‰‡i‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ªƒNƒGƒXƒg‚·‚é‚½‚ÑA‘¼‚ÌƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ğ‘I‚ÑA‚±‚Ìƒ^[ƒ“A‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚Ì(UŒ‚—Í)‚ğ‚»‚ê‚Ì(UŒ‚—Í)‚É‰Á‚¦‚Ä‚à‚æ‚¢Bj\r\n y“Ø‚Í‚Ç‚±‚¾z‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ªƒNƒGƒXƒg‚·‚é‚½‚ÑA‚ ‚È‚½‚ÌÌ‚ÄD‚©‚çsƒwƒ“EƒEƒFƒ“t‚Æ‚¢‚¤–¼‘O‚ÌƒLƒƒƒ‰ƒNƒ^[EƒJ[ƒh‚P–‡‚ğèD‚É–ß‚µ‚Ä‚à‚æ‚¢B";
     }
 }

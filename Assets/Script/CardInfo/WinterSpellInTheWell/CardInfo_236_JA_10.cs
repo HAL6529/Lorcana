@@ -22,5 +22,6 @@ public class CardInfo_236_JA_10 : CardInfo
         this.title = EnumController.Title.Cinderella;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【祈り続ければ】あなたのターン終了時、このターンにあなたがプリンセス・キャラクターをプレイしていたなら、あなたの手札１枚をインクウェルに裏向きで置くことでカードを１枚引いてもよい。（インクウェル・シンボルは必要とされない。）";
     }
 }

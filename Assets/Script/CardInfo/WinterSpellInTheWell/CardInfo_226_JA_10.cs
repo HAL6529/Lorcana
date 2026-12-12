@@ -22,5 +22,6 @@ public class CardInfo_226_JA_10 : CardInfo
         this.title = EnumController.Title.TheBlackCauldron;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "変身２（２(インク)を支払うことであなたの《ホーンド・キング》の上にこのカードをプレイしてもよい。）\r\n 【甦れ！】あなたの他のキャラクター１体がチャレンジ中に退場するたび、「そのカードをあなたの手札に戻し、その後カードを１枚選んで捨てる。」をしてもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_239_JA_10 : CardInfo
         this.title = EnumController.Title.Zootopia;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《ニック・ワイルド》の上にこのカードをプレイしてもよい。）\r\n 【事件解決】あなたのターンの間、あなたの探偵・キャラクター１体がチャレンジ中に他のキャラクター１体を退場させるたび、カードを１枚引く。";
     }
 }

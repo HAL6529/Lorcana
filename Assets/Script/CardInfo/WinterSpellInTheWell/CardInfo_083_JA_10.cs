@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_083_JA_10 : CardInfo
         this.cardNo = "083_JA_10";
         this.inkCost = 4;
         this.availableInk = true;
-        this.cardName1 = "ãƒ©ãƒ³ãƒãƒ‘ãƒƒãƒ‰";
-        this.cardName2 = "ã‚¹ã‚´è…•ãƒ‘ã‚¤ãƒ­ãƒƒãƒˆ";
+        this.cardName1 = "ƒ‰ƒ“ƒ`ƒpƒbƒh";
+        this.cardName2 = "ƒXƒS˜rƒpƒCƒƒbƒg";
         this.power = 4;
         this.toughness = 4;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_083_JA_10 : CardInfo
         this.title = EnumController.Title.DuckTales;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "y’n}‚©‚çÁ‚¦‚¿‚á‚Á‚½Iz‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒvƒŒƒC‚µ‚½‚Æ‚«AƒƒP[ƒVƒ‡ƒ“‚P‚Â‚ğ‘I‚ÑA‘Şê‚³‚¹‚Ä‚à‚æ‚¢B";
     }
 }

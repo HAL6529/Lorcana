@@ -22,5 +22,6 @@ public class CardInfo_225_JA_10 : CardInfo
         this.title = EnumController.Title.TheBlackCauldron;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【コルドロンの呼び声】(エグザード)，１(インク)：あなたの捨て札からキャラクター・カード１枚をこのアイテムの下に表向きで置く。\r\n 【戦士たちよ、起ち上がれ！】(エグザード)，１(インク)：このターン、あなたはこのアイテムの下にあるキャラクターをプレイしてもよい。";
     }
 }
