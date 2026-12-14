@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -10,7 +10,7 @@ public class CardInfo_134_JA_13 : CardInfo
         this.inkCost = 7;
         this.availableInk = false;
         this.cardName1 = "Red Moon Ritual";
-        this.cardName2 = "èµ¤ã„æœˆã®å„€å¼";
+        this.cardName2 = "Ô‚¢Œ‚Ì‹V®";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_134_JA_13 : CardInfo
         this.title = EnumController.Title.TurningRed;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "‡¥‚Vi‚ ‚È‚½‚â‚ ‚È‚½‚Ìƒ`[ƒ€ƒƒCƒg‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒRƒXƒg‚Ì‡Œv‚ª‚VˆÈã‚É‚È‚é‚æ‚¤‚ÉD‚«‚È”(ƒGƒOƒU[ƒh)‚·‚é‚±‚Æ‚Å‚±‚Ì‰Ì‚ğƒRƒXƒg‚ğx•¥‚í‚¸‚É‰Ì‚¦‚éBj\r\n ƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ğ‘I‚ÑA‘Şê‚³‚¹‚éB";
     }
 }

@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,7 +9,7 @@ public class CardInfo_101_JA_13 : CardInfo
         this.cardNo = "101_JA_13";
         this.inkCost = 4;
         this.availableInk = false;
-        this.cardName1 = "èŠ±ã‚‚æ¯ã‚Œã‚‹ã…ï¼ãƒ˜ãƒƒãƒ˜ãƒƒãƒ˜ï¼";
+        this.cardName1 = "‰Ô‚àŒÍ‚ê‚é‚£IƒwƒbƒwƒbƒwI";
         this.cardName2 = "";
         this.power = -1;
         this.toughness = -1;
@@ -22,5 +22,6 @@ public class CardInfo_101_JA_13 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "iƒRƒXƒg‚SˆÈã‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í(ƒGƒOƒU[ƒh)‚·‚é‚±‚Æ‚Å‚±‚Ì‰Ì‚ğƒRƒXƒg‚ğx•¥‚í‚¸‚É‰Ì‚¦‚éBj\r\n ƒ_ƒ[ƒW‚ğó‚¯‚Ä‚¢‚é‘Îí‘Šè‚ÌŠeƒLƒƒƒ‰ƒNƒ^[‚É‚Qƒ_ƒ[ƒW‚ğ—^‚¦‚éB";
     }
 }

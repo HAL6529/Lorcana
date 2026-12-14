@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_083_JA_13 : CardInfo
         this.cardNo = "083_JA_13";
         this.inkCost = 1;
         this.availableInk = false;
-        this.cardName1 = "ãƒ«ãƒ¼";
-        this.cardName2 = "ã¯ã¡ã¿ã¤ã®ãƒ­ãƒ¼ã‚°";
+        this.cardName1 = "ƒ‹[";
+        this.cardName2 = "‚Í‚¿‚İ‚Â‚Ìƒ[ƒO";
         this.power = 1;
         this.toughness = 1;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_083_JA_13 : CardInfo
         this.title = EnumController.Title.WinnieThePooh;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "–‚œi‘Îí‘Šè‚Íƒ`ƒƒƒŒƒ“ƒWˆÈŠO‚Å‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğ‘I‚×‚È‚¢Bj\r\n y‚Ğ‚ç‚è–¼lz‚ ‚È‚½‚Ìê‚É‘¼‚Ìƒnƒj[EƒLƒƒƒ‰ƒNƒ^[‚ª‚¢‚éŠÔA‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í‰ñ”ğ‚ğ“¾‚éBi‰ñ”ğ‚ğ‚ÂƒLƒƒƒ‰ƒNƒ^[‚É‚Í‰ñ”ğ‚ğ‚ÂƒLƒƒƒ‰ƒNƒ^[‚Ì‚İ‚ªƒ`ƒƒƒŒƒ“ƒW‚Å‚«‚éBj";
     }
 }

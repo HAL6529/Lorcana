@@ -22,5 +22,6 @@ public class CardInfo_077_JA_13 : CardInfo
         this.title = EnumController.Title.ToyStory;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【アクションフィギュア】このキャラクターをプレイしたとき、以下から１つを選ぶ。あなたの場に他のトイ・キャラクターがいるなら、代わりに両方を選ぶ。\r\n • あなたの捨て札からコスト２以下のアクション・カード１枚を手札に戻してもよい。\r\n • コスト２以下のアクション１枚をコストを支払わずにプレイしてもよい。";
     }
 }

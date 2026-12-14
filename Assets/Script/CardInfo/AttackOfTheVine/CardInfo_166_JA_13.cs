@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,7 +9,7 @@ public class CardInfo_166_JA_13 : CardInfo
         this.cardNo = "166_JA_13";
         this.inkCost = 4;
         this.availableInk = true;
-        this.cardName1 = "ã‚¨ãƒãƒ«ã‚®ãƒ¼æ€¥ä¸Šæ˜‡";
+        this.cardName1 = "ƒGƒlƒ‹ƒM[‹}ã¸";
         this.cardName2 = "";
         this.power = -1;
         this.toughness = -1;
@@ -22,5 +22,6 @@ public class CardInfo_166_JA_13 : CardInfo
         this.title = EnumController.Title.MonstersInc;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "ŠeƒvƒŒƒCƒ„[‚Í©•ª‚ÌƒfƒbƒL‚Ìã‚©‚çƒJ[ƒh‚ğ‚Q–‡ƒCƒ“ƒNƒEƒFƒ‹‚ÉƒGƒOƒU[ƒg‚©‚Â— Œü‚«‚Å’u‚­B";
     }
 }

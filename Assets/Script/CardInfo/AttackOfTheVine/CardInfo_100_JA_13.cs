@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_100_JA_13 : CardInfo
         this.cardNo = "100_JA_13";
         this.inkCost = 5;
         this.availableInk = true;
-        this.cardName1 = "ãƒ©ãƒ—ãƒ³ãƒ„ã‚§ãƒ«ï¼†ãƒ•ãƒªãƒ³ãƒ»ãƒ©ã‚¤ãƒ€ãƒ¼";
-        this.cardName2 = "å‡ºä¼šã†ã¯ãšã®ãªã‹ã£ãŸãµãŸã‚Š";
+        this.cardName1 = "ƒ‰ƒvƒ“ƒcƒFƒ‹•ƒtƒŠƒ“Eƒ‰ƒCƒ_[";
+        this.cardName2 = "o‰ï‚¤‚Í‚¸‚Ì‚È‚©‚Á‚½‚Ó‚½‚è";
         this.power = 4;
         this.toughness = 4;
         this.lore = 2;
@@ -22,5 +22,6 @@ public class CardInfo_100_JA_13 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "•Ïg‚Ri‚R(ƒCƒ“ƒN)‚ğx•¥‚¤‚±‚Æ‚Å‚ ‚È‚½‚Ìsƒ‰ƒvƒ“ƒcƒFƒ‹t‚©sƒtƒŠƒ“Eƒ‰ƒCƒ_[t‚Ìã‚É‚±‚ÌƒJ[ƒh‚ğƒvƒŒƒC‚µ‚Ä‚à‚æ‚¢Bj\r\n y”²‚¯–Ú‚È‚¢‚·‚è‘Ö‚¦z‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ªƒNƒGƒXƒg‚·‚é‚½‚ÑAuƒJ[ƒh‚ğ‚P–‡ˆø‚«A‚»‚ÌŒãƒJ[ƒh‚ğ‚P–‡‘I‚ñ‚ÅÌ‚Ä‚éBv‚ğ‚µ‚Ä‚à‚æ‚¢B\r\n yV‚½‚È‚Í‚¶‚Ü‚èz‚ ‚È‚½‚Ìƒ^[ƒ“‚ÌŠÔA‚ ‚È‚½‚ªƒLƒƒƒ‰ƒNƒ^[EƒJ[ƒh‚ğ‚P–‡Ì‚Ä‚é‚½‚ÑA‚ ‚È‚½‚ÌÌ‚ÄD‚©‚ç‚»‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒvƒŒƒC‚µ‚Ä‚à‚æ‚¢Bi‚·‚×‚Ä‚ÌƒRƒXƒg‚ğx•¥‚¤Bj";
     }
 }

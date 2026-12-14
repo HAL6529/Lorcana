@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_235_JA_13 : CardInfo
         this.cardNo = "235_JA_13";
         this.inkCost = 7;
         this.availableInk = true;
-        this.cardName1 = "ãƒãƒ¬ãƒ•ã‚£ã‚»ãƒ³ãƒˆï¼†ãƒ‡ã‚£ã‚¢ãƒ–ãƒ­";
-        this.cardName2 = "æ‚ªã®æ¨©åŒ–";
+        this.cardName1 = "ƒ}ƒŒƒtƒBƒZƒ“ƒg•ƒfƒBƒAƒuƒ";
+        this.cardName2 = "ˆ«‚ÌŒ ‰»";
         this.power = 6;
         this.toughness = 5;
         this.lore = 2;
@@ -22,5 +22,6 @@ public class CardInfo_235_JA_13 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "•Ïg‚Ti‚T(ƒCƒ“ƒN)‚ğx•¥‚¤‚±‚Æ‚Å‚ ‚È‚½‚Ìsƒ}ƒŒƒtƒBƒZƒ“ƒgt‚©sƒfƒBƒAƒuƒt‚Ìã‚É‚±‚ÌƒJ[ƒh‚ğƒvƒŒƒC‚µ‚Ä‚à‚æ‚¢Bj\r\n y‹ğ‚©Ò‚ß‚ªIz‚ ‚È‚½‚ÌÌ‚ÄD‚©‚çƒLƒƒƒ‰ƒNƒ^[EƒJ[ƒh‚T–‡‚ğD‚«‚È‡”Ô‚ÅƒfƒbƒL‚Ìˆê”Ô‰º‚É’u‚­‚±‚Æ‚Å‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒRƒXƒg‚ğx•¥‚í‚¸‚É•Ïg‚³‚¹‚Ä‚à‚æ‚¢B\r\n yƒƒ^ƒŠƒKƒ‰ƒX‚ÌŒÄ‚Ñºz‚ ‚È‚½‚Ìƒ^[ƒ“‚ÌŠÔA‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ªƒGƒOƒU[ƒg‚·‚é‚½‚ÑAƒJ[ƒh‚ğ‚P–‡ˆø‚­B";
     }
 }
