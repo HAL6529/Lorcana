@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_215_JA_14 : CardInfo
         this.cardNo = "215_JA_14";
         this.inkCost = 1;
         this.availableInk = true;
-        this.cardName1 = "ãƒ˜ã‚¯ã‚¿ãƒ¼ãƒ»ãƒªãƒ´ã‚§ãƒ©";
-        this.cardName2 = "è¡—è§’ã®éŸ³æ¥½å®¶";
+        this.cardName1 = "ƒwƒNƒ^[EƒŠƒ”ƒFƒ‰";
+        this.cardName2 = "ŠXŠp‚Ì‰¹Šy‰Æ";
         this.power = 2;
         this.toughness = 1;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_215_JA_14 : CardInfo
         this.title = EnumController.Title.Coco;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Epic;
+        this.cardText = "‰Ìº‚Qi‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í‰Ì‚ğ‰Ì‚¤Û‚ÉƒRƒXƒg‚Q‚Æ‚µ‚Äˆµ‚¤Bj\r\n yS‚É‹¿‚¯z‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒvƒŒƒC‚µ‚½‚Æ‚«A‚ ‚È‚½‚ÌƒfƒbƒL‚Ìˆê”Ôã‚ÌƒJ[ƒh‚ğÌ‚ÄD‚É’u‚¢‚Ä‚à‚æ‚¢B";
     }
 }

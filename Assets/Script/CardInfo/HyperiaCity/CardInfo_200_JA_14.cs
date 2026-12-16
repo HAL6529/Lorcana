@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,7 +9,7 @@ public class CardInfo_200_JA_14 : CardInfo
         this.cardNo = "200_JA_14";
         this.inkCost = 7;
         this.availableInk = true;
-        this.cardName1 = "äººæ°—ã®ãŠåº—ã«ã™ã‚‹ã‚";
+        this.cardName1 = "l‹C‚Ì‚¨“X‚É‚·‚é‚í";
         this.cardName2 = "";
         this.power = -1;
         this.toughness = -1;
@@ -22,5 +22,6 @@ public class CardInfo_200_JA_14 : CardInfo
         this.title = EnumController.Title.ThePrincessAndTheFrog;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "iƒRƒXƒg‚VˆÈã‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í(ƒGƒOƒU[ƒh)‚·‚é‚±‚Æ‚Å‚±‚Ì‰Ì‚ğƒRƒXƒg‚ğx•¥‚í‚¸‚É‰Ì‚¦‚éBj\r\n ‚ ‚È‚½‚ÌèD‚©Ì‚ÄD‚©‚çƒƒP[ƒVƒ‡ƒ“‚P–‡‚ğƒRƒXƒg‚ğx•¥‚í‚¸‚ÉƒvƒŒƒC‚·‚éB‚±‚Ì‰Ì‚ğƒLƒƒƒ‰ƒNƒ^[‚ª‰Ì‚Á‚Ä‚¢‚½‚È‚çA‚»‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒRƒXƒg‚ğx•¥‚í‚¸‚É‚»‚ÌƒƒP[ƒVƒ‡ƒ“‚ÉˆÚ“®‚³‚¹‚Ä‚à‚æ‚¢B";
     }
 }

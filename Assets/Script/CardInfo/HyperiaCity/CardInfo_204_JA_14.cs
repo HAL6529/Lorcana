@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_204_JA_14 : CardInfo
         this.cardNo = "204_JA_14";
         this.inkCost = 5;
         this.availableInk = true;
-        this.cardName1 = "ã‚«ãƒ¼ãƒ³ç”£æ¥­";
-        this.cardName2 = "ã‚°ãƒªãƒ¼ãƒ³ã‚¦ã‚§ã‚¤ã®åæ‰€";
+        this.cardName1 = "ƒJ[ƒ“Y‹Æ";
+        this.cardName2 = "ƒOƒŠ[ƒ“ƒEƒFƒC‚Ì–¼Š";
         this.power = 2;
         this.toughness = 8;
         this.lore = 2;
@@ -22,5 +22,6 @@ public class CardInfo_204_JA_14 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "yŒµdŒx”õz‚±‚±‚É‚¢‚éƒLƒƒƒ‰ƒNƒ^[‚Íƒ`ƒƒƒŒƒ“ƒW‚³‚ê‚È‚¢B";
     }
 }

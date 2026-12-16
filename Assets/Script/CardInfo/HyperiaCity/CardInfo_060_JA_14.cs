@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -10,7 +10,7 @@ public class CardInfo_060_JA_14 : CardInfo
         this.inkCost = 5;
         this.availableInk = false;
         this.cardName1 = "Everyone Knows Juanita";
-        this.cardName2 = "ã‚ã“ãŒã‚Œã®ãƒ•ã‚¡ãƒ‹ãƒ¼ã‚¿";
+        this.cardName2 = "‚ ‚±‚ª‚ê‚Ìƒtƒ@ƒj[ƒ^";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_060_JA_14 : CardInfo
         this.title = EnumController.Title.Coco;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "iƒRƒXƒg‚TˆÈã‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í(ƒGƒOƒU[ƒh)‚·‚é‚±‚Æ‚Å‚±‚Ì‰Ì‚ğƒRƒXƒg‚ğx•¥‚í‚¸‚É‰Ì‚¦‚éBj\r\n ƒJ[ƒh‚ğ‚Q–‡ˆø‚­B‚ ‚È‚½‚ÌÌ‚ÄD‚ÉƒJ[ƒh‚ª‚P‚O–‡ˆÈã‚ ‚é‚È‚çA‘ã‚í‚è‚ÉƒJ[ƒh‚ğ‚R–‡ˆø‚­B";
     }
 }
