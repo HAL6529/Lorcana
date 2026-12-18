@@ -21,6 +21,8 @@ public class PanelPicture : MonoBehaviour
     public Text t_cost;
     public Text t_cardName;
     public Text t_cardName2;
+    public Text t_expantion;
+    public Text t_title;
     public Text t_attack;
     public Text t_toughness;
     public Text t_lores;
@@ -48,6 +50,10 @@ public class PanelPicture : MonoBehaviour
     public RectTransform parent_card_upper_upper_explanation_cardText2_cardName2;
     public RectTransform parent_card_upper_upper_explanation_cardText2_cardName2_forDual;
     public RectTransform parent_card_upper_upper_explanation_cardText2_cardName2_text;
+    public RectTransform parent_card_upper_upper_explanation_cardText2_cardName2_space;
+    public RectTransform parent_card_upper_upper_explanation_cardText2_cardName2_expantion;
+    public RectTransform parent_card_upper_upper_explanation_cardText2_cardName2_space2;
+    public RectTransform parent_card_upper_upper_explanation_cardText2_cardName2_title;
     public RectTransform parent_card_upper_upper_explanation_cardText2_right;
     public RectTransform parent_card_upper_upper_explanation_cardText2_right_status;
     public RectTransform parent_card_upper_upper_explanation_cardText2_right_status_status;
@@ -86,6 +92,8 @@ public class PanelPicture : MonoBehaviour
         t_cost.text = m_CardInfo.GetInkCost().ToString();
         t_cardName.text = m_CardInfo.GetCardName1();
         t_cardName2.text = m_CardInfo.GetCardName2();
+        t_expantion.text = m_ExtendUtil.ConvertToStringFromExpantion(m_CardInfo.GetExpantion());
+        t_title.text = m_ExtendUtil.ConvertToStringFromTitle(m_CardInfo.GetTitle());
 
         if (m_CardInfo.GetType() == EnumController.Type.Character || m_CardInfo.GetType() == EnumController.Type.Location)
         {
@@ -424,6 +432,10 @@ public class PanelPicture : MonoBehaviour
         parent_card_upper_upper_explanation_cardText2_cardName2.sizeDelta = new Vector2(parent_card_upper_upper_explanation_cardText2_cardName2.sizeDelta.x * magnification, parent_card_upper_upper_explanation_cardText2_cardName2.sizeDelta.y * magnification);
         parent_card_upper_upper_explanation_cardText2_cardName2_text.sizeDelta = new Vector2(parent_card_upper_upper_explanation_cardText2_cardName2_text.sizeDelta.x * magnification, parent_card_upper_upper_explanation_cardText2_cardName2_text.sizeDelta.y * magnification);
         parent_card_upper_upper_explanation_cardText2_cardName2_forDual.sizeDelta = new Vector2(parent_card_upper_upper_explanation_cardText2_cardName2_forDual.sizeDelta.x * magnification, parent_card_upper_upper_explanation_cardText2_cardName2_forDual.sizeDelta.y * magnification);
+        parent_card_upper_upper_explanation_cardText2_cardName2_space.sizeDelta = new Vector2(parent_card_upper_upper_explanation_cardText2_cardName2_space.sizeDelta.x * magnification, parent_card_upper_upper_explanation_cardText2_cardName2_space.sizeDelta.y * magnification);
+        parent_card_upper_upper_explanation_cardText2_cardName2_expantion.sizeDelta = new Vector2(parent_card_upper_upper_explanation_cardText2_cardName2_expantion.sizeDelta.x * magnification, parent_card_upper_upper_explanation_cardText2_cardName2_expantion.sizeDelta.y * magnification);
+        parent_card_upper_upper_explanation_cardText2_cardName2_space2.sizeDelta = new Vector2(parent_card_upper_upper_explanation_cardText2_cardName2_space2.sizeDelta.x * magnification, parent_card_upper_upper_explanation_cardText2_cardName2_space2.sizeDelta.y * magnification);
+        parent_card_upper_upper_explanation_cardText2_cardName2_title.sizeDelta = new Vector2(parent_card_upper_upper_explanation_cardText2_cardName2_title.sizeDelta.x * magnification, parent_card_upper_upper_explanation_cardText2_cardName2_title.sizeDelta.y * magnification);
         parent_card_upper_upper_explanation_cardText2_right.sizeDelta = new Vector2(parent_card_upper_upper_explanation_cardText2_right.sizeDelta.x * magnification, parent_card_upper_upper_explanation_cardText2_right.sizeDelta.y * magnification);
         parent_card_upper_upper_explanation_cardText2_right_status.sizeDelta = new Vector2(parent_card_upper_upper_explanation_cardText2_right_status.sizeDelta.x * magnification, parent_card_upper_upper_explanation_cardText2_right_status.sizeDelta.y * magnification);
         parent_card_upper_upper_explanation_cardText2_right_status_status.sizeDelta = new Vector2(parent_card_upper_upper_explanation_cardText2_right_status_status.sizeDelta.x * magnification, parent_card_upper_upper_explanation_cardText2_right_status_status.sizeDelta.y * magnification);
@@ -474,6 +486,8 @@ public class PanelPicture : MonoBehaviour
         t_cost.fontSize = (int)(t_cost.fontSize * magnification);
         t_cardName.fontSize = (int)(t_cardName.fontSize * magnification);
         t_cardName2.fontSize = (int)(t_cardName2.fontSize * magnification);
+        t_expantion.fontSize = (int)(t_expantion.fontSize * magnification);
+        t_title.fontSize = (int)(t_title.fontSize * magnification);
         t_attack.fontSize = (int)(t_attack.fontSize * magnification);
         t_toughness.fontSize = (int)(t_toughness.fontSize * magnification);
         t_lores.fontSize = (int)(t_lores.fontSize * magnification);
