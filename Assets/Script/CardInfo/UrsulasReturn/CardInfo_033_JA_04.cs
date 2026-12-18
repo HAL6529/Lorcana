@@ -22,5 +22,6 @@ public class CardInfo_033_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【水中の音響】ここにいるキャラクターは、歌を歌う際にコストが+２されているものとして扱う。";
     }
 }

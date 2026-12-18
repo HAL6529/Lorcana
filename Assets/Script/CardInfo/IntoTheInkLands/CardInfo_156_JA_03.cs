@@ -22,5 +22,6 @@ public class CardInfo_156_JA_03 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【計算高いうぬぼれ屋】このキャラクターがクエストするたび、あなたのデッキの上からカードを３枚見て、それらを好きな順番でデッキの一番上に置いてもよい。";
     }
 }

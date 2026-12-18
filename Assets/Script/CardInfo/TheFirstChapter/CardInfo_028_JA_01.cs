@@ -22,5 +22,6 @@ public class CardInfo_028_JA_01 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "キャラクター１体を選び、２ダメージまで取り除く。";
     }
 }

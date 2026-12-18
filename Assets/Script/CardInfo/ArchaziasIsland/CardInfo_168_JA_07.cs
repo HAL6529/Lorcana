@@ -22,5 +22,6 @@ public class CardInfo_168_JA_07 : CardInfo
         this.title = EnumController.Title.OneHundredAndOneDalmatians;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【とにかくかわいい！】このキャラクターをプレイしたとき、対戦相手のキャラクター１体を選び、このターン、-１(攻撃力)する。";
     }
 }

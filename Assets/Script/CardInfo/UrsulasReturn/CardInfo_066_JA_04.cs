@@ -22,5 +22,6 @@ public class CardInfo_066_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【力の象徴】このアイテムを退場させる ： キャラクター１体を選び、このターン、あなたの手札にあるカードと同じ数だけ+１(攻撃力)する。";
     }
 }

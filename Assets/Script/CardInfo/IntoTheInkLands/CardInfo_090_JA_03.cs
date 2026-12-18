@@ -22,5 +22,6 @@ public class CardInfo_090_JA_03 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【ほんのおしるし程度でいいの】このキャラクターをプレイしたとき、対戦相手１人を選び、そのプレイヤーは手札を公開し、あなたが選んだ歌・カードを１枚捨てる。";
     }
 }

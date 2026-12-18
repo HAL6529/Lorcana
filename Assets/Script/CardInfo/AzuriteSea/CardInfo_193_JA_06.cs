@@ -22,5 +22,6 @@ public class CardInfo_193_JA_06 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【ほうびはちゃんと取らせるぞ】あなたのターンの間、あなたのインクウェルにカード１枚が置かれるたび、キャラクター１体を選び、１ダメージを与える。";
     }
 }

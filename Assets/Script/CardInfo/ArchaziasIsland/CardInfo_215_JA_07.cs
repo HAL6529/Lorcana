@@ -22,5 +22,6 @@ public class CardInfo_215_JA_07 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "各プレイヤーは自分の手札からキャラクター・カードを１枚公開しコストを支払わずにプレイしてもよい。";
     }
 }

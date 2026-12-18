@@ -22,5 +22,6 @@ public class CardInfo_115_JA_07 : CardInfo
         this.title = EnumController.Title.Cinderella;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【おやめなさい】(エグザード)：ダメージを受けているキャラクター１体を選び、そのキャラクターのプレイヤーの手札に戻す。その後、各対戦相手はカードを１枚ランダムに選んで捨てる。";
     }
 }

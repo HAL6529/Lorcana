@@ -22,5 +22,6 @@ public class CardInfo_152_JA_03 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_126_JA_01 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "暴勇（このキャラクターはクエストできず、可能ならチャレンジする。）";
     }
 }

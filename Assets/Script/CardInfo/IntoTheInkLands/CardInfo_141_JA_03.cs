@@ -22,5 +22,6 @@ public class CardInfo_141_JA_03 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "";
     }
 }

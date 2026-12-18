@@ -22,5 +22,6 @@ public class CardInfo_056_JA_06 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【見るからにすごい毒でしょ】(エグザード)：あなたの手札が３枚より少ないなら、手札が３枚になるまでカードを引く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_194_JA_02 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【心変わり】このキャラクターがクエストするたび、「カードを１枚引き、その後カードを１枚選んで捨てる。」をしてもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_196_JA_06 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "（コスト３以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n キャラクター１体を選び、そのキャラクターはあなたの次のターンの始めまで、耐久 +２を得る。カードを１枚引く。（耐久 +２を持つキャラクターに与えられるダメージは２減る。）";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_222_JA_04 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【国土防衛】ここにエグザートしているキャラクターがいる間、あなたの他のロケーションはチャレンジされない。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_170_JA_11 : CardInfo
         this.title = EnumController.Title.TheFoxAndTheHound;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【こういう細工はお手のもんでな】このアイテムはエグザートで場に出る。\r\n 【ガチン！】(エグザード)，このアイテムを退場させる：以下から１つを選ぶ。\r\n • アイテム１つを選び、退場させる。\r\n • 対戦相手のキャラクター１体を選び、このターン、-２(攻撃力)する。";
     }
 }

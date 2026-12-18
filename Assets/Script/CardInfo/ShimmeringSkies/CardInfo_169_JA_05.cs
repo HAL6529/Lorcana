@@ -22,5 +22,6 @@ public class CardInfo_169_JA_05 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "y‚ ‚½‚½‚©‚¢Š½Œ}z‚±‚±‚É‚¢‚éx‰‡‚ğ‚ÂƒLƒƒƒ‰ƒNƒ^[‚Í+‚P(ƒƒA’l)‚Æ+‚Q(ˆÓu—Í)‚³‚ê‚éB";
     }
 }

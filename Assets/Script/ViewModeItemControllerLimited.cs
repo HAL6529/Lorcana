@@ -8,10 +8,7 @@ using UnityEngine.UI;
 [RequireComponent(typeof(InfiniteScrollForViewMode))]
 public class ViewModeItemControllerLimited : UIBehaviour, IInfiniteScrollSetup
 {
-    [SerializeField] private ViewModeItemManager m_ViewModeItemManager;
-    [SerializeField] private EditCardPanelManager m_EditCardPanelManager;
     [SerializeField] private ViewMode m_ViewMode;
-
     [SerializeField, Range(1, 9999)]
     private int max = 30;
 

@@ -22,5 +22,6 @@ public class CardInfo_093_JA_03 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【お暇しましょう！】このキャラクターはロケーションにいる間、+１(ロア値)される。";
     }
 }

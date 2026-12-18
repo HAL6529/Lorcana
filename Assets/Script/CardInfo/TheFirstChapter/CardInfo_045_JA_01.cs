@@ -22,5 +22,6 @@ public class CardInfo_045_JA_01 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "果敢+３（このキャラクターはチャレンジしている間、+３(攻撃力)される。）";
     }
 }

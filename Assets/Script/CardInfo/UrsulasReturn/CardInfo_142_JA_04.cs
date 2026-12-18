@@ -22,5 +22,6 @@ public class CardInfo_142_JA_04 : CardInfo
         this.title = EnumController.Title.RayaAndTheLastDragon;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【ほら早く答えな】あなたの他のヴィランズ・キャラクターは支援を得る。（支援を持つキャラクターがクエストするたび、他のキャラクター１体を選び、このターン、それの(攻撃力)を選んだキャラクターの(攻撃力)に加えてもよい。）";
     }
 }

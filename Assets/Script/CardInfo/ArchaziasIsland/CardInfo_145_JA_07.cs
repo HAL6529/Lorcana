@@ -22,5 +22,6 @@ public class CardInfo_145_JA_07 : CardInfo
         this.title = EnumController.Title.AtlantisTheLostEmpire;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【僕に任せて！】あなたがアクションをプレイするたび、キャラクター１体を選び、このターン、+２(攻撃力)してもよい。";
     }
 }

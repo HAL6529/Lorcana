@@ -22,5 +22,6 @@ public class CardInfo_074_JA_03 : CardInfo
         this.title = EnumController.Title.AtlantisTheLostEmpire;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《ヘルガ・シンクレア》の上にこのカードをプレイしてもよい。）\r\n 【予定外よ】このキャラクターがクエストするたび、ダメージを受けているキャラクター１体を選び、３ダメージを与えてもよい。";
     }
 }

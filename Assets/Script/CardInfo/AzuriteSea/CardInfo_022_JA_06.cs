@@ -22,5 +22,6 @@ public class CardInfo_022_JA_06 : CardInfo
         this.title = EnumController.Title.WinnieThePooh;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【もっと気をつけろ】このキャラクターをプレイしたとき、キャラクター１体を選び、１ダメージまで取り除いてもよい。";
     }
 }

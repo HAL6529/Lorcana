@@ -22,5 +22,6 @@ public class CardInfo_214_JA_05 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "変身４（４(インク)を支払うことであなたの《ドナルドダック》の上にこのカードをプレイしてもよい。）\r\n 【いっパイ食えよ】このキャラクターをプレイしたとき、それに変身を使ったなら、各対戦相手はロアを２つ失う。\r\n 【投げるぞダック】いずれかの対戦相手のロアが１０以上である間、このキャラクターは +６(攻撃力)される。";
     }
 }

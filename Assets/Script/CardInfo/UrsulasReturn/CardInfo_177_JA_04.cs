@@ -22,5 +22,6 @@ public class CardInfo_177_JA_04 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【小心憂天】このキャラクターは１ダメージも受けていない間、+２(ロア値)される。";
     }
 }

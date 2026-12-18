@@ -22,5 +22,6 @@ public class CardInfo_195_JA_02 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "護衛（このキャラクターをエグザートで場に出してもよい。あなたのキャラクターにチャレンジする対戦相手のキャラクターは、可能なら護衛を持つキャラクターを選ぶ。）\r\n 耐久 +１（このキャラクターに与えられるダメージは１減る。）";
     }
 }

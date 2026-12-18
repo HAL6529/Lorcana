@@ -22,5 +22,6 @@ public class CardInfo_174_JA_06 : CardInfo
         this.title = EnumController.Title.Zootopia;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【名声】このキャラクターは２(攻撃力)以上のキャラクターにチャレンジされない。";
     }
 }

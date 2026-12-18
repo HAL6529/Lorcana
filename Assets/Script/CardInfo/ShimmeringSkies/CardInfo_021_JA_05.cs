@@ -22,5 +22,6 @@ public class CardInfo_021_JA_05 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【世界一の友だちがいるから】このキャラクターをプレイしたとき、あなたの捨て札からキャラクター・カード１枚を手札に戻す。それがプリンセス・キャラクター・カードなら、ロアを２つ得る。";
     }
 }

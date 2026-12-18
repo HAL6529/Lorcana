@@ -22,5 +22,6 @@ public class CardInfo_166_JA_05 : CardInfo
         this.title = EnumController.Title.TheGreatMouseDetective;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【隠された真実を探せ】(エグザード)，２(インク)： あなたのデッキの上からカードを３枚見る。アイテム・カードを１枚公開し手札に加えてもよい。残りを好きな順番でデッキの一番下に置く。";
     }
 }

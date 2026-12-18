@@ -22,5 +22,6 @@ public class CardInfo_069_JA_05 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【あとは任せろ！】このキャラクターをプレイするコストの支払いは対戦相手のキャラクター全員が受けているダメージの合計と同じ数だけ１(インク)減る。\r\n 魔除（対戦相手はチャレンジ以外でこのキャラクターを選べない。）";
     }
 }

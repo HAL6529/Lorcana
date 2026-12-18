@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_147_JA_13 : CardInfo
         this.cardNo = "147_JA_13";
         this.inkCost = 5;
         this.availableInk = false;
-        this.cardName1 = "ã‚¯ã‚¢ãƒƒã‚«ãƒ¼ã‚¸ãƒ£ãƒƒã‚¯";
-        this.cardName2 = "ãŠã‹ã—ãªãŠã‚‚ã¡ã‚ƒè·äºº";
+        this.cardName1 = "ƒNƒAƒbƒJ[ƒWƒƒƒbƒN";
+        this.cardName2 = "‚¨‚©‚µ‚È‚¨‚à‚¿‚áEl";
         this.power = 2;
         this.toughness = 4;
         this.lore = 2;
@@ -22,5 +22,6 @@ public class CardInfo_147_JA_13 : CardInfo
         this.title = EnumController.Title.DarkwingDuck;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "y”½ˆÀ‘SİŒvz‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒvƒŒƒC‚µ‚½‚Æ‚«A‚Ü‚½‚Í‚±‚ê‚ªƒNƒGƒXƒg‚·‚é‚½‚ÑA‚ ‚È‚½‚ÌƒfƒbƒL‚Ìã‚©‚çƒJ[ƒh‚ğ‚S–‡Ì‚ÄD‚É’u‚­BƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ğ‘I‚ÑA‚±‚Ì•û–@‚Å‚ ‚È‚½‚ÌÌ‚ÄD‚É’u‚©‚ê‚½ƒAƒCƒeƒ€EƒJ[ƒh‚Æ“¯‚¶”‚Ìƒ_ƒ[ƒW‚ğ—^‚¦‚Ä‚à‚æ‚¢B";
     }
 }

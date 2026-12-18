@@ -22,5 +22,6 @@ public class CardInfo_129_JA_06 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "あなたのキャラクター全員はこのターン、+２(攻撃力)される。";
     }
 }

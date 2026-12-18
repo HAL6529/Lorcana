@@ -22,5 +22,6 @@ public class CardInfo_140_JA_01 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_018_JA_06 : CardInfo
         this.title = EnumController.Title.Chipmunk;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【これでも食らいナッツ！】このキャラクターをプレイしたとき、あなたのデッキの上からカードを３枚捨て札に置くことでキャラクター１体を選び、あなたの次のターンの始めまで、-３(攻撃力)してもよい。";
     }
 }

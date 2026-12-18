@@ -22,5 +22,6 @@ public class CardInfo_041_JA_03 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【今日からわしが主人だ】このキャラクターをプレイしたとき、あなたのデッキの上からカードを２枚見る。そのうち１枚をデッキの一番上に、もう１枚を一番下に置く。";
     }
 }

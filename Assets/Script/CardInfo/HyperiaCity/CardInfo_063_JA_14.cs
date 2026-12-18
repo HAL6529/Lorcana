@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -10,7 +10,7 @@ public class CardInfo_063_JA_14 : CardInfo
         this.inkCost = 3;
         this.availableInk = true;
         this.cardName1 = "UN POCO LOCO";
-        this.cardName2 = "ã‚¦ãƒ³ãƒ»ãƒã‚³ãƒ»ãƒ­ã‚³";
+        this.cardName2 = "ƒEƒ“Eƒ|ƒREƒƒR";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_063_JA_14 : CardInfo
         this.title = EnumController.Title.Coco;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "‡¥‚Ri‚ ‚È‚½‚â‚ ‚È‚½‚Ìƒ`[ƒ€ƒƒCƒg‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒRƒXƒg‚Ì‡Œv‚ª‚RˆÈã‚É‚È‚é‚æ‚¤‚ÉD‚«‚È”(ƒGƒOƒU[ƒh)‚·‚é‚±‚Æ‚Å‚±‚Ì‰Ì‚ğƒRƒXƒg‚ğx•¥‚í‚¸‚É‰Ì‚¦‚éBj\r\n ‚ ‚È‚½‚ÌƒLƒƒƒ‰ƒNƒ^[‚Q‘Ì‚ğ‘I‚ÔB‚»‚ê‚ç‚ÌƒLƒƒƒ‰ƒNƒ^[‚Ì‚¤‚¿‚P‘Ì‚Å‚àƒRƒXƒg‚RˆÈ‰º‚È‚çA—¼•û‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğ‚ ‚È‚½‚ÌèD‚É–ß‚·B";
     }
 }

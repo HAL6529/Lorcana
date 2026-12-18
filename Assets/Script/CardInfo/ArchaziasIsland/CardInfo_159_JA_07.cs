@@ -22,5 +22,6 @@ public class CardInfo_159_JA_07 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【片付けないとね】あなたのターンの間、あなたのアイテム１つを選び、退場させることでこのキャラクターをコストを支払わずにプレイしてもよい。";
     }
 }

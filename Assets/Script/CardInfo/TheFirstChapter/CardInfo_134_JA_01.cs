@@ -22,5 +22,6 @@ public class CardInfo_134_JA_01 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【ひとくちお食べ…】１(インク)，このアイテムを退場させる：キャラクター１体を選び、エグザートする。プリンセス・キャラクターが選ばれたなら、代わりに退場させる。";
     }
 }

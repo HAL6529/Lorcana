@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,7 +9,7 @@ public class CardInfo_180_JA_08 : CardInfo
         this.cardNo = "180_JA_08";
         this.inkCost = 2;
         this.availableInk = true;
-        this.cardName1 = "ã‚¢ãƒˆãƒ©ãƒ³ãƒ†ã‚£ã‚¹ã®ã‚¯ãƒªã‚¹ã‚¿ãƒ«";
+        this.cardName1 = "ƒAƒgƒ‰ƒ“ƒeƒBƒX‚ÌƒNƒŠƒXƒ^ƒ‹";
         this.cardName2 = "";
         this.power = -1;
         this.toughness = -1;
@@ -22,5 +22,6 @@ public class CardInfo_180_JA_08 : CardInfo
         this.title = EnumController.Title.AtlantisTheLostEmpire;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "yŒõ‚ÌƒV[ƒ‹ƒhz(ƒGƒOƒU[ƒh)C‚Q(ƒCƒ“ƒN)FƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ğ‘I‚ÑA‚»‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í‚ ‚È‚½‚ÌŸ‚Ìƒ^[ƒ“‚Ìn‚ß‚Ü‚ÅA‘Ï‹v+‚Q‚Æx‰‡‚ğ“¾‚éBi‘Ï‹v+‚Q‚ğ‚ÂƒLƒƒƒ‰ƒNƒ^[‚É—^‚¦‚ç‚ê‚éƒ_ƒ[ƒW‚Í‚QŒ¸‚éBx‰‡‚ğ‚ÂƒLƒƒƒ‰ƒNƒ^[‚ªƒNƒGƒXƒg‚·‚é‚½‚ÑA‘¼‚ÌƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ğ‘I‚ÑA‚±‚Ìƒ^[ƒ“A‚»‚ê‚Ì(UŒ‚—Í)‚ğ‘I‚ñ‚¾ƒLƒƒƒ‰ƒNƒ^[‚Ì(UŒ‚—Í)‚É‰Á‚¦‚Ä‚à‚æ‚¢Bj";
     }
 }

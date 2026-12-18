@@ -22,5 +22,6 @@ public class CardInfo_163_JA_06 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "このターン、あなたは追加で手札を１枚インクウェルに裏向きで置いてもよい。カードを１枚引く。（追加でインクウェルに置くカードもインクウェル・シンボルを見せる。）";
     }
 }

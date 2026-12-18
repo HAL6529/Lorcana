@@ -22,5 +22,6 @@ public class CardInfo_153_JA_07 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "支援（このキャラクターがクエストするたび、他のキャラクター１体を選び、このターン、これの(攻撃力)をそれの(攻撃力)に加えてもよい。）\r\n 【ここで最新ニュースです】支援を持つあなたの他のキャラクターは+１(攻撃力)される。";
     }
 }

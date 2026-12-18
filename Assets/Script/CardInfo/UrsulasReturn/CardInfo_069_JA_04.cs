@@ -22,5 +22,6 @@ public class CardInfo_069_JA_04 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【縁満幸朗喜】このキャラクターをプレイしたとき、あなたの他のキャラクター全員はこのターン、+３(攻撃力)される。";
     }
 }

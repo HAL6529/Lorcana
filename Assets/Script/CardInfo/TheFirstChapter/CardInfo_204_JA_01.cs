@@ -22,5 +22,6 @@ public class CardInfo_204_JA_01 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【早撃ち】(エグザード)，２(インク)：キャラクター１体を選び、１ダメージを与える。";
     }
 }

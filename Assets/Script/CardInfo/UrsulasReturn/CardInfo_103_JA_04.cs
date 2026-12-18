@@ -22,5 +22,6 @@ public class CardInfo_103_JA_04 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【痛いぞ！】このキャラクターは４ダメージを負って場に出る。";
     }
 }

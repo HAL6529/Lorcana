@@ -22,5 +22,6 @@ public class CardInfo_169_JA_03 : CardInfo
         this.title = EnumController.Title.DuckTales;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "";
     }
 }

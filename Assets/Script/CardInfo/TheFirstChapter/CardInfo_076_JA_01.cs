@@ -22,5 +22,6 @@ public class CardInfo_076_JA_01 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身６（６(インク)を支払うことでこのカードをあなたの《ジーニー》の上にプレイしてもよい。）\r\n　回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n【驚異の大宇宙パワー！】このキャラクターがクエストするたび、コスト５以下のアクション１枚をコストを支払わずにプレイしてもよい。";
     }
 }

@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -22,5 +22,6 @@ public class CardInfo_028_JA_14 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "‡¥‚Xi‚ ‚È‚½‚â‚ ‚È‚½‚Ìƒ`[ƒ€ƒƒCƒg‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒRƒXƒg‚Ì‡Œv‚ª‚XˆÈã‚É‚È‚é‚æ‚¤‚ÉD‚«‚È”(ƒGƒOƒU[ƒh)‚·‚é‚±‚Æ‚Å‚±‚Ì‰Ì‚ğƒRƒXƒg‚ğx•¥‚í‚¸‚É‰Ì‚¦‚éBj\r\n ‚ ‚È‚½‚ÌƒfƒbƒL‚Ìã‚©‚çƒJ[ƒh‚ğ‚X–‡Œ©‚éB‰Ìº‚ğ‚ÂƒLƒƒƒ‰ƒNƒ^[EƒJ[ƒh‚ğ‚R–‡‚Ü‚ÅŒöŠJ‚µèD‚É‰Á‚¦‚éBc‚è‚ğD‚«‚È‡”Ô‚ÅƒfƒbƒL‚Ìˆê”Ô‰º‚É’u‚­B";
     }
 }

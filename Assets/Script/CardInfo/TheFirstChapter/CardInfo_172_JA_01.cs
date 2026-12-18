@@ -22,5 +22,6 @@ public class CardInfo_172_JA_01 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【かんしゃく】このキャラクターをプレイしたとき、アイテム１つを選び、退場させてもよい。";
     }
 }

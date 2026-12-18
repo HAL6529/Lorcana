@@ -22,5 +22,6 @@ public class CardInfo_166_JA_04 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【氷の守り】あなたがキャラクターをプレイするたび、そのキャラクターはあなたの次のターンの始めまで、耐久+１を得る。（耐久+１を持つキャラクターに与えられるダメージは１減る。）";
     }
 }

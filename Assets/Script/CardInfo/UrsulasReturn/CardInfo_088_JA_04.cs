@@ -22,5 +22,6 @@ public class CardInfo_088_JA_04 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【輝く道しるべ】あなたの他のヒーロー・キャラクターは魔除を得る。（対戦相手はチャレンジ以外で魔除を持つあなたのキャラクターを選べない。）";
     }
 }

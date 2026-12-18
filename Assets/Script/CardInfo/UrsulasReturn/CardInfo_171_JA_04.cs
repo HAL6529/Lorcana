@@ -22,5 +22,6 @@ public class CardInfo_171_JA_04 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身 ： ロケーション・カードを１枚捨てる（ロケーション・カードを１枚捨てることであなたの《アラジン》の上にこのカードをプレイしてもよい。）\r\n 【ぶっ壊すゾウ！】このキャラクターがクエストするたび、アイテム１つを選び、退場させてもよい。";
     }
 }

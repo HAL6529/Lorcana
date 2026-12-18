@@ -22,5 +22,6 @@ public class CardInfo_163_JA_07 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《ヘイヘイ》の上にこのカードをプレイしてもよい。）\r\n 耐久 +１（このキャラクターに与えられるダメージは１減る。）\r\n 【手札即是空】このキャラクターをプレイしたとき、あなたの手札にあるすべてのカードをインクウェルにエグザートかつ裏向きで置く。";
     }
 }

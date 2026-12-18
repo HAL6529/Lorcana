@@ -22,5 +22,6 @@ public class CardInfo_103_JA_02 : CardInfo
         this.title = EnumController.Title.TheJungleBook;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "";
     }
 }

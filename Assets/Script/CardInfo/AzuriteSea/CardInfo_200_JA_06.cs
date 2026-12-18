@@ -22,5 +22,6 @@ public class CardInfo_200_JA_06 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【王家の象徴】あなたのプリンス/王様・キャラクターは耐久+１を得る。（耐久+１を持つキャラクターに与えられるダメージは１減る。）\r\n 【王族の捜索】(エグザード)，２(インク)：あなたのデッキの一番上のカードを公開する。それがプリンス / 王様・キャラクター・カードなら、手札に加えてもよい。公開したカードが手札に加えられていないなら、デッキの一番上に置く。";
     }
 }

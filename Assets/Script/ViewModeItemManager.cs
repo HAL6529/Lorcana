@@ -24,12 +24,12 @@ public class ViewModeItemManager : MonoBehaviour
     [SerializeField] private RectTransform CanvasRectTransform;
 
     [SerializeField] private ViewMode m_ViewMode;
-    [SerializeField] private EditCardPanelManager m_EditCardPanelManager;
     [SerializeField] private Menu_ConvertSpriteFromCardNo m_Menu_ConvertSpriteFromCardNo;
     [SerializeField] private List<ViewMode_Image> m_ViewMode_ImageList = new List<ViewMode_Image>();
 
     public void Start()
     {
+        Debug.Log("Start");
         UpdateImage(CanvasRectTransform.sizeDelta.x / 890, CanvasRectTransform.sizeDelta.y / 1920);
     }
 
@@ -85,11 +85,5 @@ public class ViewModeItemManager : MonoBehaviour
         Image_5.sizeDelta = new Vector2(Image_5.sizeDelta.x * magnification, Image_5.sizeDelta.y * magnification);
         countImage_5.sizeDelta = new Vector2(countImage_5.sizeDelta.x * magnification, countImage_5.sizeDelta.y * magnification);
         t_count_5.fontSize = (int)(t_count_5.fontSize * magnification);
-
-        /*Vector2 left_position = new Vector2(0, 1);
-        parent_1.anchorMin = left_position;
-        parent_1.anchorMax = left_position;
-        parent_1.pivot = left_position;
-        parent_1.anchoredPosition = Vector2.zero;*/
     }
 }

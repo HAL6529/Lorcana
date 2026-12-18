@@ -22,5 +22,6 @@ public class CardInfo_073_JA_03 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【血も涙もない泥棒め！】このキャラクターをプレイしたとき、手札が最も多いプレイヤー全員はカードを１枚選んで捨てる。";
     }
 }

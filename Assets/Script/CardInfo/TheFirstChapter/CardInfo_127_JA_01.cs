@@ -22,5 +22,6 @@ public class CardInfo_127_JA_01 : CardInfo
         this.title = EnumController.Title.WinnieThePooh;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）";
     }
 }

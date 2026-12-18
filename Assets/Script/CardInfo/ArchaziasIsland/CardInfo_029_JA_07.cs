@@ -22,5 +22,6 @@ public class CardInfo_029_JA_07 : CardInfo
         this.title = EnumController.Title.Bolt;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【見つけたぞ、いたずらっ子め】あなたのターン開始時、あなたのインクウェルにあるすべてのカードを見る。そこから子犬・キャラクター１枚をコストを支払わずにプレイしてもよい。";
     }
 }

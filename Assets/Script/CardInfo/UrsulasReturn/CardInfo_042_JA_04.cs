@@ -22,5 +22,6 @@ public class CardInfo_042_JA_04 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【テンペスト】(エグザード)： キャラクター１体を選び、そのキャラクターはこのターン、果敢+２と突進を得る。（果敢+２を持つキャラクターはチャレンジしている間、+２(攻撃力)される。突進を持つキャラクターはプレイされたターンにチャレンジできる。）";
     }
 }

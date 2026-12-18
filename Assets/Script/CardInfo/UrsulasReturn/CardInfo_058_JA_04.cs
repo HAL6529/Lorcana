@@ -22,5 +22,6 @@ public class CardInfo_058_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "変身５（５(インク)を支払うことであなたの《アースラ》の上にこのカードをプレイしてもよい。）\r\n 【あたしが支配者だよ！】このキャラクターがクエストするたび、キャラクター１体を選び、エグザートする。\r\n 【この女王にひれ伏すのだ！】他のキャラクターは歌を歌うためにできない。";
     }
 }

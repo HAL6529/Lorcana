@@ -22,5 +22,6 @@ public class CardInfo_178_JA_07 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "（コスト５以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n あなたの捨て札からカードを２枚までインクウェルにエグザートかつ裏向きで置く。（インクウェル・シンボルは必要とされない。）";
     }
 }

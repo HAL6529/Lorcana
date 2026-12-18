@@ -22,5 +22,6 @@ public class CardInfo_168_JA_05 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【パワー充填】このアイテムはエグザートで場に出る。\r\n 【サファイアの光】(エグザード)，２(インク)，あなたのアイテム１つを退場させる ： ロアを２つ得る。";
     }
 }

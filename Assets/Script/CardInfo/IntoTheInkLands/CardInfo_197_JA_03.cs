@@ -22,5 +22,6 @@ public class CardInfo_197_JA_03 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "このターン、あなたのキャラクターはロケーションにチャレンジしている間、+３(攻撃力)される。";
     }
 }

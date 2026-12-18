@@ -22,5 +22,6 @@ public class CardInfo_080_JA_03 : CardInfo
         this.title = EnumController.Title.AtlantisTheLostEmpire;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "変身４（４(インク)を支払うことであなたの《マイロ・サッチ》の上にこのカードをプレイしてもよい。）\r\n 【あいつらを驚かそう！】このキャラクターが退場したとき、対戦相手のキャラクター全員をそれらのプレイヤーの手札に戻す。";
     }
 }

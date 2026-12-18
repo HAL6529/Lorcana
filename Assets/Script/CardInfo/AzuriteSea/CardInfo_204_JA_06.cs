@@ -22,5 +22,6 @@ public class CardInfo_204_JA_06 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【連邦の判決】ここにあなたのエイリアン/ロボット・キャラクターがいる間、このロケーションはチャレンジされない。";
     }
 }

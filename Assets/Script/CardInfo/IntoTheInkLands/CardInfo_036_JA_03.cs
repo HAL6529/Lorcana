@@ -22,5 +22,6 @@ public class CardInfo_036_JA_03 : CardInfo
         this.title = EnumController.Title.Fantasia;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【安らげぬ魂】このキャラクターがクエストするたび、これを退場させることでカードを１枚引いてもよい。";
     }
 }

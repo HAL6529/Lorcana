@@ -22,5 +22,6 @@ public class CardInfo_015_JA_04 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "支援（このキャラクターがクエストするたび、他のキャラクター１体を選び、このターン、これの(攻撃力)をそれの(攻撃力)に加えてもよい。）\r\n 【ストライク・アップ・ザ・ミュージック】このキャラクターをプレイしたとき、キャラクター１体を選び、そのキャラクターはこのターン、支援を得る。";
     }
 }

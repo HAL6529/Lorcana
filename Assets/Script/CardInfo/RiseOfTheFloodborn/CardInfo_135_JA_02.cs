@@ -22,5 +22,6 @@ public class CardInfo_135_JA_02 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "回避を持つあなたのキャラクターは+１(攻撃力)される。";
     }
 }

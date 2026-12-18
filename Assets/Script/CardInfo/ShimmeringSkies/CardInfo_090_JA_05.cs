@@ -22,5 +22,6 @@ public class CardInfo_090_JA_05 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【一歩うしろで】このキャラクターをプレイしたとき、いずれかの対戦相手の手札があなたより多いなら、カードを１枚引いてもよい。";
     }
 }

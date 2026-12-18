@@ -22,5 +22,6 @@ public class CardInfo_175_JA_06 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【捕まえました船長！】あなたのターンの間、このキャラクターは回避を得る。（このキャラクターは回避を持つキャラクターにチャレンジできる。）";
     }
 }

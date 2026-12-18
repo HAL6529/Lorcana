@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -10,7 +10,7 @@ public class CardInfo_035_JA_13 : CardInfo
         this.inkCost = 5;
         this.availableInk = false;
         this.cardName1 = "NOBODY LIKE U";
-        this.cardName2 = "ãƒãƒ¼ãƒãƒ‡ã‚£ãƒ»ãƒ©ã‚¤ã‚¯ãƒ»ãƒ¦ãƒ¼";
+        this.cardName2 = "ƒm[ƒoƒfƒBEƒ‰ƒCƒNEƒ†[";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_035_JA_13 : CardInfo
         this.title = EnumController.Title.TurningRed;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "‡¥‚Ti‚ ‚È‚½‚â‚ ‚È‚½‚Ìƒ`[ƒ€ƒƒCƒg‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒRƒXƒg‚Ì‡Œv‚ª‚TˆÈã‚É‚È‚é‚æ‚¤‚ÉD‚«‚È”(ƒGƒOƒU[ƒh)‚·‚é‚±‚Æ‚Å‚±‚Ì‰Ì‚ğƒRƒXƒg‚ğx•¥‚í‚¸‚É‰Ì‚¦‚éBj\r\n ƒRƒXƒg‚SˆÈ‰º‚ÌƒLƒƒƒ‰ƒNƒ^[‚P–‡‚ğƒRƒXƒg‚ğx•¥‚í‚¸‚ÉƒvƒŒƒC‚·‚éB";
     }
 }

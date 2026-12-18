@@ -22,5 +22,6 @@ public class CardInfo_081_JA_01 : CardInfo
         this.title = EnumController.Title.OneHundredAndOneDalmatians;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【子犬さらい】このキャラクターがクエストするたび、対戦相手のキャラクター１体を選び、そのキャラクターはそれのプレイヤーの次のターンの間、クエストできない。";
     }
 }

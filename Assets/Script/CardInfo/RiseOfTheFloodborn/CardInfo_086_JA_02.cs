@@ -22,5 +22,6 @@ public class CardInfo_086_JA_02 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【今参ります、悲しみの大王様】このキャラクターは５(攻撃力)以上である間、+２(ロア値)される。";
     }
 }

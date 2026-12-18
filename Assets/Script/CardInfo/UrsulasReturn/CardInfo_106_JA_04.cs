@@ -22,5 +22,6 @@ public class CardInfo_106_JA_04 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【ギリギリの活路】あなたのターン開始時、あなたの場に対戦相手の各キャラクターより(攻撃力)の大きいキャラクターがいるなら、ロアを３つ得る。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_208_JA_06 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "変身７（７(インク)を支払うことであなたの《ラフィキ》の上にこのカードをプレイしてもよい。）\r\n 【星の調律】あなたのターンの間、あなたのインクウェルにカード１枚が置かれるたび、カードを１枚引いてもよい。";
     }
 }

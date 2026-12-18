@@ -22,5 +22,6 @@ public class CardInfo_071_JA_07 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【状況が悪くなってるような気がする】あなたのターン開始時、以下から１つを選ぶ。\r\n ・各プレイヤーはカードを１枚引く。\r\n ・各プレイヤーはカードを１枚選んで捨てる。";
     }
 }

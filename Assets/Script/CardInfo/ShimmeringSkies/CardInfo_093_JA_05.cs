@@ -22,5 +22,6 @@ public class CardInfo_093_JA_05 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "魔除（対戦相手はチャレンジ以外でこのキャラクターを選べない。）\r\n 【この世は不公平なものだ】あなたのキャラクター１体がダメージを受けているキャラクター１体にチャレンジするたび、カードを１枚引いてもよい。";
     }
 }

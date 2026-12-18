@@ -22,5 +22,6 @@ public class CardInfo_041_JA_05 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【掘り出され物】このキャラクターをプレイしたとき、各対戦相手はカードを１枚引く。";
     }
 }

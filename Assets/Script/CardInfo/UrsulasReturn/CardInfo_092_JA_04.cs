@@ -22,5 +22,6 @@ public class CardInfo_092_JA_04 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【やり投げ練習】このキャラクターが他のキャラクター１体にチャレンジするたび、キャラクター１体を選び、これはこのターン、そのキャラクターの(攻撃力)と同じ数だけ+１(攻撃力)される。";
     }
 }

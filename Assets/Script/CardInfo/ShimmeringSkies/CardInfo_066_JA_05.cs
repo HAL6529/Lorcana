@@ -22,5 +22,6 @@ public class CardInfo_066_JA_05 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【アメジストの光】(エグザード)： 各プレイヤーはカードを１枚引いてもよい。";
     }
 }

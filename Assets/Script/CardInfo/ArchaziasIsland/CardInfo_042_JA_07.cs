@@ -22,5 +22,6 @@ public class CardInfo_042_JA_07 : CardInfo
         this.title = EnumController.Title.LadyAndTheTramp;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【最高のごちそう】(エグザード)，１(インク)：あなたの場にキャラクターが２体以上いるなら、ロアを１つ得る。";
     }
 }

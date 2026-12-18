@@ -22,5 +22,6 @@ public class CardInfo_205_JA_05 : CardInfo
         this.title = EnumController.Title.ThePrincessAndTheFrog;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "歌声６（このキャラクターは歌を歌う際にコスト６として扱う。）\r\n 【美しいだろう？】このキャラクターをプレイしたとき、コスト６以下の歌１枚をコストを支払わずにプレイしてもよい。";
     }
 }

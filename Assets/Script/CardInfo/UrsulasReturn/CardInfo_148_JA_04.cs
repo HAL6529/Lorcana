@@ -22,5 +22,6 @@ public class CardInfo_148_JA_04 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "";
     }
 }

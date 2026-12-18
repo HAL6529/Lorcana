@@ -22,5 +22,6 @@ public class CardInfo_216_JA_04 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【今日もいい喧嘩】ここにいる３(攻撃力)以上のキャラクター１体が他のキャラクター１体にチャレンジするたび、ロアを１つ得る。チャレンジしているキャラクターが６(攻撃力)以上であるなら、代わりにロアを３つ得る。";
     }
 }

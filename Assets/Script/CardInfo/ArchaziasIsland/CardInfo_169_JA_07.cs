@@ -22,5 +22,6 @@ public class CardInfo_169_JA_07 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【ねっ、素敵でしょ？】あなたがフラッドボーン・キャラクターをプレイするたび、それに変身を使ったなら、キャラクター１体を選び、２ダメージまで取り除いてもよい。";
     }
 }

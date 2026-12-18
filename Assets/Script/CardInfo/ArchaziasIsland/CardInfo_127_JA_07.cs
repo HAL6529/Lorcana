@@ -22,5 +22,6 @@ public class CardInfo_127_JA_07 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【群体精神】このキャラクターはあなたの場の他のキャラクターと同じ数だけ+１(攻撃力)される。";
     }
 }

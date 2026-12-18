@@ -22,5 +22,6 @@ public class CardInfo_098_JA_02 : CardInfo
         this.title = EnumController.Title.TheJungleBook;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "各対戦相手はカードを１枚選んで捨てる。カードを１枚引く。";
     }
 }

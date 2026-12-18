@@ -22,5 +22,6 @@ public class CardInfo_195_JA_05 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【ホイッスル】このキャラクターをプレイしたとき、あなたの次のターンの始めまで、対戦相手はアクションをプレイできない。";
     }
 }

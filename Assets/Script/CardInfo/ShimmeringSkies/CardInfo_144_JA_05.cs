@@ -22,5 +22,6 @@ public class CardInfo_144_JA_05 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《女王》の上にこのカードをプレイしてもよい。）\r\n 魔除（対戦相手はチャレンジ以外でこのキャラクターを選べない。）\r\n 【虚栄の鏡影】このキャラクターはあなたの場の他の《女王》という名前のキャラクターと同じ数だけ +１(ロア値)される。";
     }
 }

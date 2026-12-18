@@ -22,5 +22,6 @@ public class CardInfo_132_JA_04 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【規律と強さ】(エグザード)，２(インク)： キャラクター１体を選び、このターン、+２(攻撃力)する。このターン、そのキャラクターが他のキャラクター１体にチャレンジするたび、カードを１枚引いてもよい。";
     }
 }

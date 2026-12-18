@@ -22,5 +22,6 @@ public class CardInfo_015_JA_05 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身４（４(インク)を支払うことであなたの《ミニーマウス》の上にこのカードをプレイしてもよい。）\r\n 【パレードの指揮】このキャラクターをプレイしたとき、それに変身を使ったなら、「あなたのデッキからキャラクター・カード１枚を探してプレイヤー全員に公開する。」をしてもよい。あなたのデッキをシャッフルしてそのカードを一番上に置く。";
     }
 }

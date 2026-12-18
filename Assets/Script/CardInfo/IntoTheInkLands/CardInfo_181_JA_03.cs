@@ -22,5 +22,6 @@ public class CardInfo_181_JA_03 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【調べてみよう】このキャラクターはあなたの場のロケーションと同じ数だけ+１(攻撃力)される。";
     }
 }

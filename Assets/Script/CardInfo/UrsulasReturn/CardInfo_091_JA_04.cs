@@ -22,5 +22,6 @@ public class CardInfo_091_JA_04 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "";
     }
 }

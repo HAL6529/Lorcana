@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,7 +9,7 @@ public class CardInfo_082_JA_08 : CardInfo
         this.cardNo = "082_JA_08";
         this.inkCost = 4;
         this.availableInk = true;
-        this.cardName1 = "èª°ã ã£ã¦å¼±ç‚¹ã¯ã‚ã‚‹";
+        this.cardName1 = "’N‚¾‚Á‚Äã“_‚Í‚ ‚é";
         this.cardName2 = "";
         this.power = -1;
         this.toughness = -1;
@@ -22,5 +22,6 @@ public class CardInfo_082_JA_08 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "ƒ_ƒ[ƒW‚ğó‚¯‚Ä‚¢‚é‚ ‚È‚½‚ÌŠeƒLƒƒƒ‰ƒNƒ^[‚©‚çƒ_ƒ[ƒWEƒJƒEƒ“ƒ^[‚ğ‚P‚Â‚¸‚ÂA‘I‚ñ‚¾‘Îí‘Šè‚ÌƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ÉˆÚ“®‚·‚éB‚±‚Ì•û–@‚ÅˆÚ“®‚µ‚½ƒ_ƒ[ƒWEƒJƒEƒ“ƒ^[‚Æ“¯‚¶”‚ÌƒJ[ƒh‚ğˆø‚­B";
     }
 }

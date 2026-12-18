@@ -22,5 +22,6 @@ public class CardInfo_189_JA_07 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【ジャファー様のご命令だ】このキャラクターをプレイしたとき、あなたの場に《ジャファー》という名前のキャラクターがいるなら、アイテム１つを選び、退場させてもよい。";
     }
 }

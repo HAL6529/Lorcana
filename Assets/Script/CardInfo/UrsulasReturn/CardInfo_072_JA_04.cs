@@ -22,5 +22,6 @@ public class CardInfo_072_JA_04 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【悲しげな子犬の目】このキャラクターがチャレンジされて退場したとき、各対戦相手は自分のキャラクター１体を選び、そのカードのプレイヤーの手札に戻す。";
     }
 }

@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,7 +9,7 @@ public class CardInfo_036_JA_13 : CardInfo
         this.cardNo = "036_JA_13";
         this.inkCost = 1;
         this.availableInk = true;
-        this.cardName1 = "ãƒ‘ã‚¦ã‚¢ã‚¿ãƒ³ã®æ–";
+        this.cardName1 = "ƒpƒEƒAƒ^ƒ“‚Ìñ";
         this.cardName2 = "";
         this.power = -1;
         this.toughness = -1;
@@ -22,5 +22,6 @@ public class CardInfo_036_JA_13 : CardInfo
         this.title = EnumController.Title.Pocahontas;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "y‘O‚Öi‚İo‚æz(ƒGƒOƒU[ƒh)C‚P(ƒCƒ“ƒN)F‚±‚Ìƒ^[ƒ“A‚ ‚È‚½‚ªŸ‚ÉƒvƒŒƒC‚·‚éƒLƒƒƒ‰ƒNƒ^[‚ÍƒGƒOƒU[ƒg‚Åê‚Éo‚ÄA‚ ‚È‚½‚ÌŸ‚Ìƒ^[ƒ“‚Ìn‚ß‚Ü‚ÅAŒì‰q‚ğ“¾‚éBi‚ ‚È‚½‚ÌƒLƒƒƒ‰ƒNƒ^[‚Éƒ`ƒƒƒŒƒ“ƒW‚·‚é‘Îí‘Šè‚ÌƒLƒƒƒ‰ƒNƒ^[‚ÍA‰Â”\‚È‚çŒì‰q‚ğ‚ÂƒLƒƒƒ‰ƒNƒ^[‚ğ‘I‚ÔBj";
     }
 }

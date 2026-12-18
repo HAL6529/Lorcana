@@ -22,5 +22,6 @@ public class CardInfo_202_JA_01 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【カァーン！】このアイテムを退場させる：キャラクター１体を選び、そのキャラクターはそれのプレイヤーの次のターンの間、チャレンジできない。";
     }
 }

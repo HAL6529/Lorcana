@@ -22,5 +22,6 @@ public class CardInfo_115_JA_04 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【光輝奮闘】あなたがアクションをプレイするたび、このキャラクターはこのターン、+２(攻撃力)される。";
     }
 }

@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -10,7 +10,7 @@ public class CardInfo_225_JA_12 : CardInfo
         this.inkCost = 3;
         this.availableInk = true;
         this.cardName1 = "YOU'VE GOT A FRIEND IN ME";
-        this.cardName2 = "å›ã¯ã¨ã‚‚ã ã¡";
+        this.cardName2 = "ŒN‚Í‚Æ‚à‚¾‚¿";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_225_JA_12 : CardInfo
         this.title = EnumController.Title.ToyStory;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "‚ ‚È‚½‚ÌƒfƒbƒL‚Ìã‚©‚çƒJ[ƒh‚ğ‚S–‡Œ©‚éBƒgƒCEƒLƒƒƒ‰ƒNƒ^[EƒJ[ƒh‚ğ‚Q–‡‚Ü‚ÅŒöŠJ‚µèD‚É‰Á‚¦‚Ä‚à‚æ‚¢Bc‚è‚ğD‚«‚È‡”Ô‚ÅƒfƒbƒL‚Ìˆê”Ô‰º‚É’u‚­B";
     }
 }

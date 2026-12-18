@@ -22,5 +22,6 @@ public class CardInfo_057_JA_07 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "霧消（対戦相手がアクションでこのキャラクターを選んだとき、これを退場させる。）\r\n 【謎めいた優位】このキャラクターをプレイしたとき、カードを１枚選んで捨てることでロアを２つ得てもよい。";
     }
 }

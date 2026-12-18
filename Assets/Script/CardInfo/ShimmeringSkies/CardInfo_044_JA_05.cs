@@ -22,5 +22,6 @@ public class CardInfo_044_JA_05 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【ちょっとしたゲーム】このキャラクターをプレイしたとき、あなたの他のキャラクター１体を選び、手札に戻さないかぎり、これを退場させる。\r\n 【ズルい手】あなたのターン開始時、このキャラクターからダメージ・カウンターを２つまで、選んだ対戦相手のキャラクター１体に移動してもよい。";
     }
 }

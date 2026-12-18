@@ -22,5 +22,6 @@ public class CardInfo_098_JA_03 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【森の贈り物】(エグザード)： ダメージを受けている、キャラクター１体かロケーション１つを選び、１ダメージを与える。\r\n 【どうってことないぜ】あなたの《ロビン・フッド》という名前のキャラクター１体がクエストするたび、このアイテムをレディしてもよい。";
     }
 }

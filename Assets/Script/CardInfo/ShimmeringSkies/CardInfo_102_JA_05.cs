@@ -22,5 +22,6 @@ public class CardInfo_102_JA_05 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【おやつの時間】ダメージを受けている対戦相手のキャラクターは暴勇を得る。（暴勇を持つキャラクターはクエストできず、可能ならチャレンジする。）";
     }
 }

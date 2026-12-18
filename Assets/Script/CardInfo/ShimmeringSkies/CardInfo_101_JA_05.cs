@@ -22,5 +22,6 @@ public class CardInfo_101_JA_05 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【森の我が家】あなたの《ロビン・フッド》という名前のキャラクターはコストを支払わずにここに移動できる。\r\n 【俺の庭】ここにいるキャラクターは魔除と「(エグザード)，１(インク)： ダメージを受けているキャラクター１体を選び、２ダメージを与える。」を得る。（対戦相手はチャレンジ以外で魔除を持つあなたのキャラクターを選べない。）";
     }
 }

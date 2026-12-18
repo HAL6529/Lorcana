@@ -22,5 +22,6 @@ public class CardInfo_069_JA_06 : CardInfo
         this.title = EnumController.Title.ThePrincessAndTheFrog;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【やるだろう？】あなたのターン開始時、ここにいるキャラクター１体を選び、そのキャラクターからダメージ・カウンター１つを、選んだ対戦相手のキャラクター１体に移動してもよい。\r\n 【コツコツ学んだのさ】あなたのターン開始時、ここにあなたの《ママ・オーディ》という名前のキャラクターがいるなら、ロアを１つ得る。";
     }
 }

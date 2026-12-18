@@ -22,5 +22,6 @@ public class CardInfo_022_JA_03 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【新しい友だち】このキャラクターをプレイしたとき、あなたのデッキの上からカードを４枚見る。キャラクター・カードを１枚公開し手札に加えてもよい。残りを好きな順番でデッキの一番下に置く。";
     }
 }

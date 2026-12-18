@@ -22,5 +22,6 @@ public class CardInfo_221_JA_07 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【ボクに続け！】あなたのターンの間、このキャラクターがチャレンジ中に他のキャラクター１体を退場させるたび、キャラクター１枚をコストを支払わずにプレイしてもよい。";
     }
 }

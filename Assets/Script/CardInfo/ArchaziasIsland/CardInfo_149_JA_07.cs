@@ -22,5 +22,6 @@ public class CardInfo_149_JA_07 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【くれないのスパーク】あなたのターンの間、あなたのインクウェルにカード１枚が置かれるたび、キャラクター１体を選び、このターン、+２(攻撃力)する。";
     }
 }

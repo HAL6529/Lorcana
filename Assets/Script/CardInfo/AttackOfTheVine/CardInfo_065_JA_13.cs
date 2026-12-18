@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -10,7 +10,7 @@ public class CardInfo_065_JA_13 : CardInfo
         this.inkCost = 6;
         this.availableInk = true;
         this.cardName1 = "WITH A FEW GOOD FRIENDS";
-        this.cardName2 = "ã‚¦ã‚£ã‚ºãƒ»ã‚¢ãƒ»ãƒ•ãƒ¥ãƒ¼ãƒ»ã‚°ãƒƒãƒ‰ãƒ»ãƒ•ãƒ¬ãƒ³ã‚º";
+        this.cardName2 = "ƒEƒBƒYEƒAEƒtƒ…[EƒOƒbƒhEƒtƒŒƒ“ƒY";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_065_JA_13 : CardInfo
         this.title = EnumController.Title.WinnieThePooh;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "‡¥‚Ui‚ ‚È‚½‚â‚ ‚È‚½‚Ìƒ`[ƒ€ƒƒCƒg‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒRƒXƒg‚Ì‡Œv‚ª‚UˆÈã‚É‚È‚é‚æ‚¤‚ÉD‚«‚È”(ƒGƒOƒU[ƒh)‚·‚é‚±‚Æ‚Å‚±‚Ì‰Ì‚ğƒRƒXƒg‚ğx•¥‚í‚¸‚É‰Ì‚¦‚éBj\r\n ƒvƒŒƒCƒ„[‚Pl‚ğ‘I‚ÑA‚»‚ÌƒvƒŒƒCƒ„[‚Í‚ ‚È‚½‚Ìê‚ÌƒLƒƒƒ‰ƒNƒ^[‚ÌƒCƒ“ƒNEƒ^ƒCƒv‚Ìí—Ş‚Æ“¯‚¶”‚ÌƒJ[ƒh‚ğˆø‚­B";
     }
 }

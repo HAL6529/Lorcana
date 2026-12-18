@@ -22,5 +22,6 @@ public class CardInfo_104_JA_07 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "だれでも変身４（４(インク)を支払うことであなたのキャラクターの上にこのカードをプレイしてもよい。）\r\n 【性能をアップ】このキャラクターをプレイしたとき、それに変身を使ったなら、このキャラクターからすべてのダメージを取り除く。";
     }
 }

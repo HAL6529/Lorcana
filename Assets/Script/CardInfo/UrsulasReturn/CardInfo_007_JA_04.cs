@@ -22,5 +22,6 @@ public class CardInfo_007_JA_04 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【潜入】このキャラクターをプレイしたとき、各対戦相手はカードを１枚選んで捨てる。";
     }
 }

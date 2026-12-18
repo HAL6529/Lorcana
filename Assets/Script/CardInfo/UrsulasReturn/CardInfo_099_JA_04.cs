@@ -22,5 +22,6 @@ public class CardInfo_099_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【細かい注意書き】対戦相手が歌をプレイするたび、カードを１枚引いてもよい。";
     }
 }

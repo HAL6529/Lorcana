@@ -22,5 +22,6 @@ public class CardInfo_151_JA_07 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【ぶっ壊れ】このアイテムが退場したとき、あなたの捨て札からコスト２以下のアイテム・カード１枚を手札に戻してもよい。";
     }
 }

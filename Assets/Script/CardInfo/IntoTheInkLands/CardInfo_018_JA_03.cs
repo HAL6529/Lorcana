@@ -22,5 +22,6 @@ public class CardInfo_018_JA_03 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【いい子だ！】(エグザード)： このターン、あなたが次にキャラクターをプレイするコストの支払いは１(インク)減る。";
     }
 }

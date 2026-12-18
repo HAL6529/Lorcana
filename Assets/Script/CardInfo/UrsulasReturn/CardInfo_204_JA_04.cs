@@ -22,5 +22,6 @@ public class CardInfo_204_JA_04 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【ここで名を上げれば一流だ】あなたのターンの間、ここにいるキャラクター１体がチャレンジ中に他のキャラクター１体を退場させるたび、ロアを２つ得る。";
     }
 }

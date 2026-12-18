@@ -22,5 +22,6 @@ public class CardInfo_134_JA_06 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【スペっど切れる鋭さ】ダメージを受けているあなたのキャラクターは+１(攻撃力)される。";
     }
 }

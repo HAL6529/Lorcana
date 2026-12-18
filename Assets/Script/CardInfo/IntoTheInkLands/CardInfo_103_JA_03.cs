@@ -22,5 +22,6 @@ public class CardInfo_103_JA_03 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【励ましの歌声】あなたが歌をプレイするたび、あなたのキャラクター１体を選び、そのキャラクターはあなたの次のターンの始めまで、回避を得る。";
     }
 }

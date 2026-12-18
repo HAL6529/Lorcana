@@ -22,5 +22,6 @@ public class CardInfo_067_JA_07 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【アビテ・ディジトニウム】このキャラクターがクエストするたび、カードの名前１つを指定し、その後あなたのデッキの一番上のカードを公開する。それが指定した名前のカードなら、インクウェルにエグザートかつ裏向きで置く。そうでないなら、デッキの一番上に置く。";
     }
 }

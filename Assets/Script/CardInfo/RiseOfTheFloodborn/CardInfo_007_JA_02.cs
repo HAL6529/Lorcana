@@ -22,5 +22,6 @@ public class CardInfo_007_JA_02 : CardInfo
         this.title = EnumController.Title.ThePrincessAndTheFrog;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_023_JA_01 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身４（４(インク)を支払うことでこのカードをあなたの《スティッチ》の上にプレイしてもよい。）\r\n【熱烈なファン】あなたがコスト２以下のキャラクターをプレイするたび、そのキャラクターをエグザートすることでカードを１枚引いてもよい。";
     }
 }

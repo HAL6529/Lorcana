@@ -22,5 +22,6 @@ public class CardInfo_012_JA_05 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《フィックス・イット・フェリックス JR.》の上にこのカードをプレイしてもよい。）\r\n 【一緒に作ろう】あなたのロケーションは+２(意志力)される。";
     }
 }

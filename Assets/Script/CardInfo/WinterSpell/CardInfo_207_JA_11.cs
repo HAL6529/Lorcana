@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_207_JA_11 : CardInfo
         this.cardNo = "207_JA_11";
         this.inkCost = 5;
         this.availableInk = true;
-        this.cardName1 = "ã‚¹ãƒ†ã‚£ãƒƒãƒ";
-        this.cardName2 = "ãŠæ°—æ¥½ã‚¹ãƒãƒ¼ãƒœãƒ¼ãƒ€ãƒ¼";
+        this.cardName1 = "ƒXƒeƒBƒbƒ`";
+        this.cardName2 = "‚¨‹CŠyƒXƒm[ƒ{[ƒ_[";
         this.power = 4;
         this.toughness = 5;
         this.lore = 2;
@@ -22,5 +22,6 @@ public class CardInfo_207_JA_11 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Epic;
+        this.cardText = "yƒgƒ‚ƒ_ƒ`‚ÆƒCƒbƒVƒ‡z‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ªƒNƒGƒXƒg‚·‚é‚½‚ÑA‚ ‚È‚½‚Ìê‚É‘¼‚ÌƒLƒƒƒ‰ƒNƒ^[‚ª‚Q‘ÌˆÈã‚¢‚é‚È‚çAƒJ[ƒh‚ğ‚P–‡ˆø‚¢‚Ä‚à‚æ‚¢B";
     }
 }

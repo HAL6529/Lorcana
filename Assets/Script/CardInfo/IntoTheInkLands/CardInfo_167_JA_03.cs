@@ -22,5 +22,6 @@ public class CardInfo_167_JA_03 : CardInfo
         this.title = EnumController.Title.DuckTales;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【封鎖】あなたのロケーションと、ロケーションにいるあなたのキャラクターは耐久+１を得る。（耐久+１を持つロケーションとキャラクターに与えられるダメージは１減る。）";
     }
 }

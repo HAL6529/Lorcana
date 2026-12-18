@@ -22,5 +22,6 @@ public class CardInfo_039_JA_07 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "キャラクター１体かロケーション１つを選び、３ダメージまで取り除く。カードを１枚引く。";
     }
 }

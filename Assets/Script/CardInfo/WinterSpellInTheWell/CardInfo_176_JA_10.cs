@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_176_JA_10 : CardInfo
         this.cardNo = "176_JA_10";
         this.inkCost = 3;
         this.availableInk = true;
-        this.cardName1 = "ãƒ•ãƒ©ãƒ³ã‚·ãƒ¼ãƒ³";
-        this.cardName2 = "ä¸€å¿ƒä¸ä¹±ã«è¨¼æ‹ ç¢ºèª";
+        this.cardName1 = "ƒtƒ‰ƒ“ƒV[ƒ“";
+        this.cardName2 = "ˆêS•s—‚ÉØ‹’Šm”F";
         this.power = 4;
         this.toughness = 3;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_176_JA_10 : CardInfo
         this.title = EnumController.Title.Zootopia;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "‘Ï‹v+‚Pi‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚É—^‚¦‚ç‚ê‚éƒ_ƒ[ƒW‚Í‚PŒ¸‚éBj";
     }
 }

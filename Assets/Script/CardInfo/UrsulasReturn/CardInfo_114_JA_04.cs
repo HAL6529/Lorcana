@@ -22,5 +22,6 @@ public class CardInfo_114_JA_04 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "変身５ \r\n 【直射手】このキャラクターをプレイしたとき、それに変身を使ったなら、これはこのターン、+３(攻撃力)される。\r\n 【三重矢】あなたのターンの間、このキャラクターがチャレンジ中に他のキャラクター１体にダメージを与えるたび、その２体以外のキャラクターを２体まで選び、それらのキャラクターに同じ数のダメージを与える。";
     }
 }

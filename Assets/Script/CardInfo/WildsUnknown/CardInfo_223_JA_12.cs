@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_223_JA_12 : CardInfo
         this.cardNo = "223_JA_12";
         this.inkCost = 3;
         this.availableInk = true;
-        this.cardName1 = "ã‚¸ã‚§ã‚·ãƒ¼";
-        this.cardName2 = "ã˜ã‚ƒã˜ã‚ƒé¦¬ã‚«ã‚¦ã‚¬ãƒ¼ãƒ«";
+        this.cardName1 = "ƒWƒFƒV[";
+        this.cardName2 = "‚¶‚á‚¶‚á”nƒJƒEƒK[ƒ‹";
         this.power = 3;
         this.toughness = 3;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_223_JA_12 : CardInfo
         this.title = EnumController.Title.ToyStory;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "y‰Æ‘°‚ª‚Å‚«‚½z‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ªƒNƒGƒXƒg‚·‚é‚½‚ÑA‚ ‚È‚½‚Ìê‚É‘¼‚ÌƒgƒCEƒLƒƒƒ‰ƒNƒ^[‚ª‚Q‘ÌˆÈã‚¢‚é‚È‚çAƒJ[ƒh‚ğ‚P–‡ˆø‚¢‚Ä‚à‚æ‚¢B\r\n yƒˆ[ƒƒŒ[ƒq[ƒt[Iz‚ ‚È‚½‚ªƒJ[ƒh‚ğƒvƒŒƒC‚·‚é‚½‚ß‚É‚Q(ƒCƒ“ƒN)ˆÈ‰º‚ğx•¥‚¤‚½‚ÑA‘Îí‘Šè‚ÌƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ğ‘I‚ÑA‚ ‚È‚½‚ÌŸ‚Ìƒ^[ƒ“‚Ìn‚ß‚Ü‚ÅA-‚P(UŒ‚—Í)‚·‚éB";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_019_JA_06 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "支援（このキャラクターがクエストするたび、他のキャラクター１体を選び、このターン、これの(攻撃力)をそれの(攻撃力)に加えてもよい。）\r\n 【ホントにごめんなさい】２(インク)： キャラクター１体を選び、あなたの次のターンの始めまで、-１(攻撃力)する。";
     }
 }

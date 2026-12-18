@@ -22,5 +22,6 @@ public class CardInfo_217_JA_04 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【助けるわ！】このキャラクターがクエストするたび、あなたの他のヒーロー・キャラクター全員はこのターン、+１(ロア値)される。";
     }
 }

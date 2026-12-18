@@ -22,5 +22,6 @@ public class CardInfo_020_JA_05 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【定番曲】あなたが歌をプレイするたび、ロアを１つ得る。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_039_JA_02 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "果敢+３（このキャラクターはチャレンジしている間、+３(攻撃力)される。）";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_087_JA_03 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "魔除（対戦相手はチャレンジ以外でこのキャラクターを選べない。）";
     }
 }

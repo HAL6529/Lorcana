@@ -22,5 +22,6 @@ public class CardInfo_139_JA_06 : CardInfo
         this.title = EnumController.Title.Chipmunk;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【自由な発想】あなたがアイテムをプレイするたび、このキャラクターはこのターン、+１(ロア値)される。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_122_JA_05 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【勇羽毛なるプレイ】このキャラクターが他のキャラクター１体にチャレンジするたび、各対戦相手はロアを１つ失う。";
     }
 }

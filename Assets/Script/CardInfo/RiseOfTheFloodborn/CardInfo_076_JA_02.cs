@@ -22,5 +22,6 @@ public class CardInfo_076_JA_02 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【おジャマ作戦】このキャラクターがクエストするたび、各対戦相手はカードを１枚選んで捨てる。";
     }
 }

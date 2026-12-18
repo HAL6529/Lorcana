@@ -22,5 +22,6 @@ public class CardInfo_020_JA_03 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【全部私の道だよ】このキャラクターがクエストするたび、あなたの他のヴィランズ・キャラクター全員はこのターン、+１(ロア値)される。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_006_JA_06 : CardInfo
         this.title = EnumController.Title.Chipmunk;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【デールの相棒】このキャラクターをプレイしたとき、キャラクター１体を選び、このターン、+１(ロア値)する。";
     }
 }

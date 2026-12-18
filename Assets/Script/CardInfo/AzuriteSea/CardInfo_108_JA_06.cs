@@ -22,5 +22,6 @@ public class CardInfo_108_JA_06 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【きびきび動いて、みんな！】あなたの場に他の海賊・キャラクターがいる間、このキャラクターは +１(攻撃力)と +１(ロア値)される。";
     }
 }

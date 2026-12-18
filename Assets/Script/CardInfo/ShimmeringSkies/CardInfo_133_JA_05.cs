@@ -22,5 +22,6 @@ public class CardInfo_133_JA_05 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【授けられし王権】あなたのターン開始時、あなたの場に対戦相手の各キャラクターより(攻撃力)の大きいキャラクターがいるなら、各対戦相手はロアを１つ失い、あなたはこの方法で失われたロアと同じ数のロアを得る。";
     }
 }

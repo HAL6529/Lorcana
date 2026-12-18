@@ -22,5 +22,6 @@ public class CardInfo_205_JA_04 : CardInfo
         this.title = EnumController.Title.Cinderella;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "歌声９（このキャラクターは歌を歌う際にコスト９として扱う。）\r\n 【麗しの歌声】このキャラクターが歌を歌うたび、あなたの他のプリンセス・キャラクター全員はこのターン、+１(ロア値)される。";
     }
 }

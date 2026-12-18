@@ -22,5 +22,6 @@ public class CardInfo_096_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "各対戦相手はカードを１枚選んで捨ててもよい。そうしなかった対戦相手と同じ数のカードを引く。";
     }
 }

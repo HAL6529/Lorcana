@@ -22,5 +22,6 @@ public class CardInfo_127_JA_06 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【野心と牙】このキャラクターをプレイしたとき、あなたのキャラクター１体を選び、２ダメージを与えることでそのキャラクター以外のキャラクター１体を選び、２ダメージを与える。";
     }
 }

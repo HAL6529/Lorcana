@@ -22,5 +22,6 @@ public class CardInfo_033_JA_06 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【自分で作ったのよ】あなたのキャラクター１体をする：キャラクター１体を選び、あなたの次のターンの始めまで、-２(攻撃力)する。";
     }
 }

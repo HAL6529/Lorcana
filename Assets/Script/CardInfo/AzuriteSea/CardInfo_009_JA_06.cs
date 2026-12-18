@@ -22,5 +22,6 @@ public class CardInfo_009_JA_06 : CardInfo
         this.title = EnumController.Title.ThePrincessAndTheFrog;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《ナヴィーン王子》の上にこのカードをプレイしてもよい。）\r\n 護衛（このキャラクターをエグザートで場に出してもよい。あなたのキャラクターにチャレンジする対戦相手のキャラクターは、可能なら護衛を持つキャラクターを選ぶ。）";
     }
 }

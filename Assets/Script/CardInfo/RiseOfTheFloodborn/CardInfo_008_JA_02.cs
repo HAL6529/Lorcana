@@ -22,5 +22,6 @@ public class CardInfo_008_JA_02 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "歌声５（このキャラクターは歌を歌う際にコスト５として扱う。）";
     }
 }

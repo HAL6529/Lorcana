@@ -22,5 +22,6 @@ public class CardInfo_046_JA_01 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n【這い寄りの左ヒレ】あなたの《フロットサム》という名前のキャラクターは回避を得る。";
     }
 }

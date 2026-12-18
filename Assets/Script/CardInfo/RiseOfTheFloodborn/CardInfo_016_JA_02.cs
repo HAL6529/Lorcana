@@ -22,5 +22,6 @@ public class CardInfo_016_JA_02 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身２（２(インク)を支払うことでこのカードをあなたの《ムーラン》の上にプレイしてもよい。）\r\n 【ご先祖様に名誉を】このキャラクターがクエストするたび、あなたのデッキの一番上のカードを公開してもよい。それが歌・カードなら、コストを支払わずにプレイしてもよい。公開したカードがプレイされていないなら、デッキの一番上に置く。";
     }
 }

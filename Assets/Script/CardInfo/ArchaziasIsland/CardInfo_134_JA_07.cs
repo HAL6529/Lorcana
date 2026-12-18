@@ -22,5 +22,6 @@ public class CardInfo_134_JA_07 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【冒険の心】このキャラクターが他のキャラクター１体にチャレンジするたび、あなたの他のキャラクター１体を選び、このターン、+３(攻撃力)する。";
     }
 }

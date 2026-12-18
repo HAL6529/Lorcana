@@ -22,5 +22,6 @@ public class CardInfo_206_JA_01 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【オハナ】このキャラクターをプレイしたとき、あなたの場に他のキャラクターが２体以上いるなら、カードを２枚引いてもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_123_JA_07 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【この恥さらし！】このキャラクターが他のキャラクター１体にチャレンジするたび、各対戦相手はロアを１つ失う。";
     }
 }

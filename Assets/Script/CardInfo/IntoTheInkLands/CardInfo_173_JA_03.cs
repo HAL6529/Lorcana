@@ -22,5 +22,6 @@ public class CardInfo_173_JA_03 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【ぐるぐる巻き】このキャラクターはエグザートで場に出て、あなたのターンの始めにレディしない。\r\n 【ブチ切れ】あなたのターンの間、あなたの他のキャラクター１体がチャレンジ中に他のキャラクター１体を退場させるたび、このキャラクターをレディしてもよい。";
     }
 }

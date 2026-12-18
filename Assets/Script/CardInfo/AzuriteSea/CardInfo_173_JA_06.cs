@@ -22,5 +22,6 @@ public class CardInfo_173_JA_06 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【働けばいいんだろ？】あなたのターンの間、あなたのインクウェルにカード１枚が置かれるたび、このキャラクターはこのターン、果敢+２を得る。（このキャラクターはチャレンジしている間、+２(攻撃力)される。）";
     }
 }

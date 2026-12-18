@@ -22,5 +22,6 @@ public class CardInfo_213_JA_06 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "キャラクター１体を選び、レディする。";
     }
 }

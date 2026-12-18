@@ -22,5 +22,6 @@ public class CardInfo_028_JA_06 : CardInfo
         this.title = EnumController.Title.Zootopia;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "（コスト２以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n あなたの捨て札からコスト２以下のキャラクター・カード１枚を手札に戻す。";
     }
 }

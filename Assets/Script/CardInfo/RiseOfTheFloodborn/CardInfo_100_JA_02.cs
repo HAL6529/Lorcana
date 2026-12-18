@@ -22,5 +22,6 @@ public class CardInfo_100_JA_02 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "対戦相手全員の場のダメージを受けているキャラクターと同じ数のロアを得る。";
     }
 }

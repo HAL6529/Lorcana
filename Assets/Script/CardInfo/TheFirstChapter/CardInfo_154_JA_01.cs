@@ -22,5 +22,6 @@ public class CardInfo_154_JA_01 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【手がかり発見】このキャラクターをプレイしたとき、あなたのデッキの一番上のカードをインクウェルにエグザートかつ裏向きで置いてもよい。";
     }
 }

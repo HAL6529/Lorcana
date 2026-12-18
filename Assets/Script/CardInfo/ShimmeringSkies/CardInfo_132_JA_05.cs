@@ -22,5 +22,6 @@ public class CardInfo_132_JA_05 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【悪徳の調合薬】１(インク)，このアイテムを退場させる ： キャラクター１体を選び、このターン、+３(攻撃力)する。ヴィランズ・キャラクターが選ばれたなら、代わりに+４(攻撃力)する。";
     }
 }

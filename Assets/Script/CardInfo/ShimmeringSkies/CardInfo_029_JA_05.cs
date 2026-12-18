@@ -22,5 +22,6 @@ public class CardInfo_029_JA_05 : CardInfo
         this.title = EnumController.Title.Cinderella;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "あなたのデッキの上からカードを２枚公開する。公開されたすべてのキャラクター・カードを手札に加える。残りを好きな順番でデッキの一番下に置く。";
     }
 }

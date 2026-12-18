@@ -22,5 +22,6 @@ public class CardInfo_047_JA_05 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《アルキメデス》の上にこのカードをプレイしてもよい。）\r\n 回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 果敢 +３（このキャラクターはチャレンジしている間、+３(攻撃力)される。）";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_027_JA_07 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【おとり作戦】あなたのターンの間、あなたの他のキャラクター１体が退場するたび、このキャラクターはこのターン、+１(ロア値)される。";
     }
 }

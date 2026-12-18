@@ -22,5 +22,6 @@ public class CardInfo_212_JA_04 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【巧妙なる戦術】このキャラクターをプレイしたとき、またはこれがチャレンジされるたび、各対戦相手はカードを１枚選んで捨てる。";
     }
 }

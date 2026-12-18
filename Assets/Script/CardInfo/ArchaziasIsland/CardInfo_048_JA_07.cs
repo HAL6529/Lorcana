@@ -22,5 +22,6 @@ public class CardInfo_048_JA_07 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【第５の精霊の話】このキャラクターをプレイしたとき、いずれかの対戦相手の場にエグザートしているキャラクターがいるなら、ロアを１つ得る。";
     }
 }

@@ -10,7 +10,7 @@ public class CardInfo_129_JA_03 : CardInfo
         this.inkCost = 2;
         this.availableInk = true;
         this.cardName1 = "I've Got a Dream";
-        this.cardName2 = "";
+        this.cardName2 = "誰にでも夢はある";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_129_JA_03 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "（コスト２以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n ロケーションにいるあなたのキャラクター１体を選び、レディする。そのキャラクターはこのターン、クエストできない。そのロケーションの(ロア値)と同じ数のロアを得る。";
     }
 }

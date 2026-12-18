@@ -22,5 +22,6 @@ public class CardInfo_116_JA_07 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "ダメージを受けているキャラクター１体を選び、そのキャラクターのプレイヤーの手札に戻す。";
     }
 }

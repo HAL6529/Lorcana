@@ -22,5 +22,6 @@ public class CardInfo_059_JA_01 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【バッチリいただきさ！】このキャラクターをプレイしたとき、各対戦相手はロアを１つ失う。この方法で失われたロアと同じ数のカードを引いてもよい。";
     }
 }

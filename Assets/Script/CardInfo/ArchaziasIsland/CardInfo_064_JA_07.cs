@@ -22,5 +22,6 @@ public class CardInfo_064_JA_07 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【あたしを怒らせたわね】あなたのキャラクター１体がチャレンジするたび、キャラクター１体を選び、そのキャラクターからダメージ・カウンター１つを、選んだ対戦相手のキャラクター１体に移動してもよい。";
     }
 }

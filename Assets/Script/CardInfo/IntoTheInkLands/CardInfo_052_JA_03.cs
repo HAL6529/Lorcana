@@ -22,5 +22,6 @@ public class CardInfo_052_JA_03 : CardInfo
         this.title = EnumController.Title.ThePrincessAndTheFrog;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【ママの歌をお聴き】このキャラクターがクエストするたび、キャラクター１体を選び、そのキャラクターからダメージ・カウンターを２つまで、選んだ対戦相手のキャラクター１体に移動してもよい。";
     }
 }

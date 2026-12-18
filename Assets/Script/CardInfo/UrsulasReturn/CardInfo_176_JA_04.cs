@@ -22,5 +22,6 @@ public class CardInfo_176_JA_04 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "耐久+１（このキャラクターに与えられるダメージは１減る。）";
     }
 }

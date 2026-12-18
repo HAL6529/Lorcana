@@ -22,5 +22,6 @@ public class CardInfo_167_JA_02 : CardInfo
         this.title = EnumController.Title.ThePrincessAndTheFrog;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【最高にウマいスープだ！】(エグザード)： キャラクターを２体まで選び、それらのキャラクターからそれぞれ１ダメージを取り除く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_026_JA_07 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身４（４(インク)を支払うことであなたの《カルホーン》の上にこのカードをプレイしてもよい。）\r\n 【スタート位置に戻れ！】このキャラクターが他のキャラクター１体にチャレンジするたび、あなたの捨て札からレーサー・キャラクター・カード１枚を手札に戻してもよい。";
     }
 }

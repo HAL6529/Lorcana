@@ -22,5 +22,6 @@ public class CardInfo_036_JA_07 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【戦術的優位】このキャラクターをプレイしたとき、カードを１枚選んで捨てることで対戦相手のキャラクター１体を選び、あなたの次のターンの始めまで、-３(攻撃力)してもよい。";
     }
 }

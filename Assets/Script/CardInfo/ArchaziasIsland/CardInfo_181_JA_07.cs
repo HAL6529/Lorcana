@@ -22,5 +22,6 @@ public class CardInfo_181_JA_07 : CardInfo
         this.title = EnumController.Title.Bolt;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【私を怒らせるつもりなのか】このキャラクターは１ダメージも受けていない間、耐久+２を得る。（耐久+２を持つキャラクターに与えられるダメージは２減る。）";
     }
 }

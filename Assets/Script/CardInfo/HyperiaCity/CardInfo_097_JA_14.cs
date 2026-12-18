@@ -22,5 +22,6 @@ public class CardInfo_097_JA_14 : CardInfo
         this.title = EnumController.Title.TaleSpin;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "対戦相手１人を選び、そのプレイヤーは以下から１つを選ぶ。\r\n • その対戦相手は手札を公開し、あなたが選んだカード１枚を捨てる。その対戦相手はインク・ドロップを２つ得る。（インク・ドロップを１つ取り除いて１(インク)を支払える。）\r\n • あなたはカードを１枚引き、インク・ドロップを２つ得る。";
     }
 }

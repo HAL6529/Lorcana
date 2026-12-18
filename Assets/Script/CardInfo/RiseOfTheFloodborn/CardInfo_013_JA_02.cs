@@ -22,5 +22,6 @@ public class CardInfo_013_JA_02 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【よく来てくれたね！】このキャラクターがクエストするたび、このターン、あなたが次にキャラクターをプレイするコストの支払いは３(インク)減る。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_121_JA_05 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "暴勇（このキャラクターはクエストできず、可能ならチャレンジする。）";
     }
 }

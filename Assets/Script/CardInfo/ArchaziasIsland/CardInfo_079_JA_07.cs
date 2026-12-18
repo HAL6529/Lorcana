@@ -22,5 +22,6 @@ public class CardInfo_079_JA_07 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身５（５(インク)を支払うことであなたの《ムファサ》の上にこのカードをプレイしてもよい。）\r\n 回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 耐久 +１（このキャラクターに与えられるダメージは１減る。）";
     }
 }

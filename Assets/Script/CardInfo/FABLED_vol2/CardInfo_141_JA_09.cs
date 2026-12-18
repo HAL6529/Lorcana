@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_141_JA_09 : CardInfo
         this.cardNo = "141_JA_09";
         this.inkCost = 4;
         this.availableInk = true;
-        this.cardName1 = "ã‚¢ãƒªã‚¹";
-        this.cardName2 = "æµã•ã‚Œã¡ã‚ƒã£ãŸ";
+        this.cardName1 = "ƒAƒŠƒX";
+        this.cardName2 = "—¬‚³‚ê‚¿‚á‚Á‚½";
         this.power = 2;
         this.toughness = 3;
         this.lore = 2;
@@ -22,5 +22,6 @@ public class CardInfo_141_JA_09 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "y”g‚É‚³‚ç‚í‚ê‚¿‚á‚Á‚½z‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒvƒŒƒC‚µ‚½‚Æ‚«AƒAƒCƒeƒ€‚P‚Â‚ğ‘I‚ÑA‚»‚ê‚ÌƒvƒŒƒCƒ„[‚ÌƒCƒ“ƒNƒEƒFƒ‹‚ÉƒGƒOƒU[ƒg‚©‚Â— Œü‚«‚Å’u‚¢‚Ä‚à‚æ‚¢B\r\n y”g•——§‚Ä‚¿‚á‚Á‚½z‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ªƒNƒGƒXƒg‚·‚é‚½‚ÑA‘Îí‘Šè‚ÌƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ğ‘I‚ÑA‚±‚Ìƒ^[ƒ“A-‚Q(UŒ‚—Í)‚·‚éB";
     }
 }

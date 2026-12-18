@@ -22,5 +22,6 @@ public class CardInfo_057_JA_05 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【女王のごきげん取り】(エグザード)：エグザートしているキャラクター１体を選び、そのキャラクターはそれのプレイヤーの次のターンの始めにレディしない。";
     }
 }

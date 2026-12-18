@@ -22,5 +22,6 @@ public class CardInfo_081_JA_05 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【暴れゲスト】ダメージを受けているキャラクターはこのキャラクターにチャレンジできない。";
     }
 }

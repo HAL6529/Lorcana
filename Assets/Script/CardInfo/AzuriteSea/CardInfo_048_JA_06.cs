@@ -22,5 +22,6 @@ public class CardInfo_048_JA_06 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身５（５(インク)を支払うことであなたの《ティンカー・ベル》の上にこのカードをプレイしてもよい。）\r\n 回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【キラキラなお手本】このキャラクターがクエストするたび、あなたの他の妖精・キャラクター全員はこのターン、+１(ロア値)される。";
     }
 }

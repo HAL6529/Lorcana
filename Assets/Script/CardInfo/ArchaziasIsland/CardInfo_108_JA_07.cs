@@ -22,5 +22,6 @@ public class CardInfo_108_JA_07 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【禽断の裏ワザ】あなたの各ターンに一度、あなたのインクウェルにカード１枚が置かれるたび、対戦相手１人を選び、そのプレイヤーは自分のキャラクター１体を選び、手札に戻す。";
     }
 }

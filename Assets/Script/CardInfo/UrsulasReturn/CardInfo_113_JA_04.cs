@@ -22,5 +22,6 @@ public class CardInfo_113_JA_04 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "y”M•Ùz‚ ‚È‚½‚Ì‘¼‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í+‚P(UŒ‚—Í)‚³‚ê‚éB";
     }
 }

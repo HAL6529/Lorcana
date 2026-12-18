@@ -22,5 +22,6 @@ public class CardInfo_123_JA_04 : CardInfo
         this.title = EnumController.Title.RayaAndTheLastDragon;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【燃え上がろうぜ！】このキャラクターをプレイしたとき、対戦相手の１(攻撃力)以下のキャラクター１体を選び、退場させる。";
     }
 }

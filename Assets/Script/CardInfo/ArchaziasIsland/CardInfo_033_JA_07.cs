@@ -22,5 +22,6 @@ public class CardInfo_033_JA_07 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【閑静な隠れ場所】このキャラクターはチャレンジされない。";
     }
 }

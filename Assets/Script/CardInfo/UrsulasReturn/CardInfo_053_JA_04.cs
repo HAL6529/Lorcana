@@ -22,5 +22,6 @@ public class CardInfo_053_JA_04 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【もうすぐ雨が】このキャラクターをプレイしたとき、対戦相手のキャラクター１体を選び、エグザートしてもよい。そのキャラクターはそれのプレイヤーの次のターンの始めに、それがロケーションにいないかぎりレディしない。";
     }
 }

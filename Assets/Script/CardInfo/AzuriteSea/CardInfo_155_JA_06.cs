@@ -22,5 +22,6 @@ public class CardInfo_155_JA_06 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【誰かが助けに行かないと】対戦相手のターンの間、このキャラクターが退場したとき、あなたのデッキの一番上のカードをインクウェルに裏向きで置いてもよい。その後、このカードをインクウェルに裏向きで置く。";
     }
 }

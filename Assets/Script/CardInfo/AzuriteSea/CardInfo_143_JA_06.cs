@@ -22,5 +22,6 @@ public class CardInfo_143_JA_06 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【バージョンアップの時間だ】このキャラクターがクエストするたび、「あなたのアイテム１つを手札に戻すことでこのターン、あなたが次にアイテムをプレイするコストの支払いは２(インク)減る。」をしてもよい。";
     }
 }

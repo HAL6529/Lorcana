@@ -22,5 +22,6 @@ public class CardInfo_084_JA_07 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "あやかしのテンタクル あなたのターンの間、あなたのインクウェルにカード１枚が置かれるたび、キャラクター１体を選び、そのキャラクターからダメージ・カウンター１つを、選んだ対戦相手のキャラクター１体に移動してもよい。";
     }
 }

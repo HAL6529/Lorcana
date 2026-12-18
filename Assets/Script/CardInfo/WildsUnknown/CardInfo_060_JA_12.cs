@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_060_JA_12 : CardInfo
         this.cardNo = "060_JA_12";
         this.inkCost = 5;
         this.availableInk = true;
-        this.cardName1 = "ãƒ«ã‚¤ãƒ¼ã‚µãƒ»ãƒãƒ‰ãƒªã‚¬ãƒ«";
-        this.cardName2 = "è‡ªä¿¡å®¶ã®ç™»å±±å®¶";
+        this.cardName1 = "ƒ‹ƒC[ƒTEƒ}ƒhƒŠƒKƒ‹";
+        this.cardName2 = "©M‰Æ‚Ì“oR‰Æ";
         this.power = 6;
         this.toughness = 4;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_060_JA_12 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "•Ïg‚Ri‚R(ƒCƒ“ƒN)‚ğx•¥‚¤‚±‚Æ‚Å‚ ‚È‚½‚Ìsƒ‹ƒC[ƒTEƒ}ƒhƒŠƒKƒ‹t‚Ìã‚É‚±‚ÌƒJ[ƒh‚ğƒvƒŒƒC‚µ‚Ä‚à‚æ‚¢Bj\r\n y„‚É”C‚¹‚Èz‚P(ƒCƒ“ƒN)F‚ ‚È‚½‚ÌƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ğ‘I‚ÑA‚»‚ÌƒLƒƒƒ‰ƒNƒ^[‚©‚çƒ_ƒ[ƒW‚ğ‚P‚Â‚Ü‚ÅA‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ÉˆÚ“®‚·‚éB‚»‚ÌŒãA‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ª‚Rƒ_ƒ[ƒWˆÈãó‚¯‚Ä‚¢‚é‚È‚çA‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚©‚ç‚·‚×‚Ä‚Ìƒ_ƒ[ƒW‚ğA‘I‚ñ‚¾‘Îí‘Šè‚ÌƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ÉˆÚ“®‚·‚éB";
     }
 }

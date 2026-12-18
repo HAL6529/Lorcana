@@ -22,5 +22,6 @@ public class CardInfo_078_JA_02 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【驚きのめざめ】あなたがアクションをプレイするたび、このキャラクターはこのターン、+２(攻撃力)される。";
     }
 }

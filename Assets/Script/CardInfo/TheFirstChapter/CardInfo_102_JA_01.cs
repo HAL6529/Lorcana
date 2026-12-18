@@ -22,5 +22,6 @@ public class CardInfo_102_JA_01 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【真剣】(エグザード)：キャラクター１体を選び、このターン、+１(攻撃力)する。《アラジン》という名前のキャラクターが選ばれたなら、代わりに+２(攻撃力)する。";
     }
 }

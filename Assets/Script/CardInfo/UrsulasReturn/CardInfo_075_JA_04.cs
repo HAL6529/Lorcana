@@ -22,5 +22,6 @@ public class CardInfo_075_JA_04 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【たっぷり食って太れよ】このキャラクターをプレイしたとき、いずれかの対戦相手のインクウェルにあるカードがあなたより多いなら、あなたのデッキの一番上のカードをインクウェルにエグザートかつ裏向きで置いてもよい。";
     }
 }

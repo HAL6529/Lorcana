@@ -22,5 +22,6 @@ public class CardInfo_038_JA_07 : CardInfo
         this.title = EnumController.Title.Bolt;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "（コスト２以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n カードを１枚引く。キャラクター１体を選び、そのキャラクターはあなたの次のターンの始めまで、護衛を得る。（あなたのキャラクターにチャレンジする対戦相手のキャラクターは、可能なら護衛を持つキャラクターを選ぶ。）";
     }
 }

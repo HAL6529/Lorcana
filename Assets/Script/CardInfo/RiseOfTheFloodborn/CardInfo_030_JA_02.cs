@@ -10,7 +10,7 @@ public class CardInfo_030_JA_02 : CardInfo
         this.inkCost = 2;
         this.availableInk = true;
         this.cardName1 = "PAINTING THE ROSES RED";
-        this.cardName2 = "";
+        this.cardName2 = "バラの花を赤く塗ろうよ";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_030_JA_02 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "（コスト２以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n キャラクターを２体まで選び、このターン、それぞれを -１(攻撃力)する。カードを１枚引く。";
     }
 }

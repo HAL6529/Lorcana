@@ -22,5 +22,6 @@ public class CardInfo_007_JA_06 : CardInfo
         this.title = EnumController.Title.Chipmunk;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【チップの相棒】あなたの場に《チップ》という名前のキャラクターがいないかぎり、このキャラクターはエグザートで場に出る。";
     }
 }

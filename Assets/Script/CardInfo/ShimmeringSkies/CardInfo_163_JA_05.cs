@@ -22,5 +22,6 @@ public class CardInfo_163_JA_05 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "アイテム１つかロケーション１つを選び、それのプレイヤーのインクウェルにエグザートかつ裏向きで置く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_178_JA_05 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "果敢+１（このキャラクターはチャレンジしている間、+１(攻撃力)される。）";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_101_JA_06 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【波間の迷子】ここにいるキャラクター１体がチャレンジされるたび、各対戦相手はカードを１枚選んで捨てる。";
     }
 }

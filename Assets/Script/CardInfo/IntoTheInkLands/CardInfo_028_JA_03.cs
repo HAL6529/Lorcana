@@ -22,5 +22,6 @@ public class CardInfo_028_JA_03 : CardInfo
         this.title = EnumController.Title.TheJungleBook;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "（コスト２以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n 対戦相手１人を選び、そのプレイヤーは手札を公開し、キャラクターではないあなたが選んだカード１枚を捨てる。";
     }
 }

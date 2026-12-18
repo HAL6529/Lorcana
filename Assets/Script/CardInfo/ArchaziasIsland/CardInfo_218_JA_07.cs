@@ -22,5 +22,6 @@ public class CardInfo_218_JA_07 : CardInfo
         this.title = EnumController.Title.TheRescuers;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【パワーの対価】(エグザード)：このターンにあなたのキャラクターがダメージを受けていたなら、ロアを１つ得る。";
     }
 }

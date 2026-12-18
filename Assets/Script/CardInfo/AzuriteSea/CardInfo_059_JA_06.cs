@@ -22,5 +22,6 @@ public class CardInfo_059_JA_06 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【よく調べないとな】このキャラクターがクエストするたび、プレイヤー１人を選び、そのプレイヤーのデッキの一番上のカードを見てもよい。それをデッキの一番上か捨て札に置く。";
     }
 }

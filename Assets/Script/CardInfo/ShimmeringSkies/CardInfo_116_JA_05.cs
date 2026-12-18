@@ -22,5 +22,6 @@ public class CardInfo_116_JA_05 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【どいてろ！】このキャラクターをプレイしたとき、あなたの場に他の《ピート》という名前のキャラクターがいるなら、対戦相手のキャラクター１体を選び、退場させてもよい。";
     }
 }

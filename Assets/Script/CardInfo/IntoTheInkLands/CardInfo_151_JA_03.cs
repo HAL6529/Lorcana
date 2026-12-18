@@ -22,5 +22,6 @@ public class CardInfo_151_JA_03 : CardInfo
         this.title = EnumController.Title.ThePrincessAndTheFrog;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【こりゃいいね】あなたが歌をプレイするたび、あなたのデッキの一番上のカードをインクウェルにエグザートかつ裏向きで置いてもよい。";
     }
 }

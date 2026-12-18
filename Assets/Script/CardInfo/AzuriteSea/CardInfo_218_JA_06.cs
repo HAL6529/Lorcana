@@ -22,5 +22,6 @@ public class CardInfo_218_JA_06 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【バッテリー満タン】あなたの場に発明家・キャラクターがいるなら、このキャラクターをプレイするコストの支払いは１(インク)減る。\r\n 【どうしましたか？】２(インク)：他のキャラクター１体を選び、１ダメージまで取り除く。";
     }
 }

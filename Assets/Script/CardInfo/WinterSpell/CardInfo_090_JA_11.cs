@@ -22,5 +22,6 @@ public class CardInfo_090_JA_11 : CardInfo
         this.title = EnumController.Title.TheFoxAndTheHound;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【ねえ、これ見てよ！】このキャラクターがクエストするたび、以下から１つを選ぶ。\r\n • ロアを１つ得る。\r\n • あなたのキャラクター１体を選び、そのキャラクターはあなたの次のターンの始めまで、回避を得る。（回避を持つキャラクターには回避を持つキャラクターのみがチャレンジできる。）";
     }
 }

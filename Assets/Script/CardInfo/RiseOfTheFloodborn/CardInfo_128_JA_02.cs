@@ -22,5 +22,6 @@ public class CardInfo_128_JA_02 : CardInfo
         this.title = EnumController.Title.RayaAndTheLastDragon;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "暴勇（このキャラクターはクエストできず、可能ならチャレンジする。）";
     }
 }

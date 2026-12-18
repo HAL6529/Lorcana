@@ -22,5 +22,6 @@ public class CardInfo_131_JA_02 : CardInfo
         this.title = EnumController.Title.TheGreatMouseDetective;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "（コスト３以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n あなたのヴィランズ・キャラクター１体を選び、退場させることでキャラクター１体を選び、退場させる。";
     }
 }

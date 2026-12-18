@@ -22,5 +22,6 @@ public class CardInfo_046_JA_02 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【ウサギ追いし】このキャラクターをプレイしたとき、あなたの他のキャラクター１体を選び、手札に戻さないかぎり、これを退場させる。\r\n 突進（このキャラクターはプレイされたターンにチャレンジできる。）";
     }
 }

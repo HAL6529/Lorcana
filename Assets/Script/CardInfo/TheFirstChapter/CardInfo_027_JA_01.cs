@@ -10,7 +10,7 @@ public class CardInfo_027_JA_01 : CardInfo
         this.inkCost = 4;
         this.availableInk = true;
         this.cardName1 = "HAKUNA MATATA";
-        this.cardName2 = "";
+        this.cardName2 = "ハクナ・マタタ";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_027_JA_01 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "（コスト４以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n　あなたの各キャラクターからそれぞれ３ダメージまで取り除く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_120_JA_02 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身２（２（インク）を支払うことでこのカードをあなたの《ハートの女王》の上にプレイしてもよい。）\r\n 【ゲーム開始！】あなたのキャラクター１体が他のキャラクター１体にチャレンジするたび、カードを１枚引いてもよい。";
     }
 }

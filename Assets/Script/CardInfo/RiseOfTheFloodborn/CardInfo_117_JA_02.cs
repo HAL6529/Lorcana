@@ -22,5 +22,6 @@ public class CardInfo_117_JA_02 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "突進（このキャラクターはプレイされたターンにチャレンジできる。）";
     }
 }

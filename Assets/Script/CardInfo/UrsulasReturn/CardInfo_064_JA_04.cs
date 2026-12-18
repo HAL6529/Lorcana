@@ -22,5 +22,6 @@ public class CardInfo_064_JA_04 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【カラミティからの解放】このアイテムを退場させる ： 《野獣》という名前のキャラクター１体を選び、このターン、+２(ロア値)する。あなたの場に《ベル》という名前のキャラクターがいるなら、キャラクター１体を選び、そのキャラクターからダメージ・カウンターを３つまで、選んだ対戦相手のキャラクター１体に移動する。";
     }
 }

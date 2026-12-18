@@ -22,5 +22,6 @@ public class CardInfo_194_JA_03 : CardInfo
         this.title = EnumController.Title.TaleSpin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【私の歯はもっと鋭いぞ】このキャラクターがロケーションにいる間、これがクエストするたび、キャラクター１体を選び、１ダメージを与えてもよい。";
     }
 }

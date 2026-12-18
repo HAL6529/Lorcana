@@ -22,5 +22,6 @@ public class CardInfo_175_JA_03 : CardInfo
         this.title = EnumController.Title.AtlantisTheLostEmpire;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "果敢+２（このキャラクターはチャレンジしている間、+２(攻撃力)される。）";
     }
 }

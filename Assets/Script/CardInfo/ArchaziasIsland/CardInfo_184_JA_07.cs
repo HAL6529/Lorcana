@@ -22,5 +22,6 @@ public class CardInfo_184_JA_07 : CardInfo
         this.title = EnumController.Title.Bolt;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【引き返すことはできない】このキャラクターがクエストするたび、これが１ダメージも受けていないなら、「カードを１枚引き、その後カードを１枚選んで捨てる。」をしてもよい。";
     }
 }

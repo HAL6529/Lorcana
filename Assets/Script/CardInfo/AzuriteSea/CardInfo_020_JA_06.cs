@@ -22,5 +22,6 @@ public class CardInfo_020_JA_06 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《シンバ》の上にこのカードをプレイしてもよい。）\r\n 【釣り合いの理解】あなたのターン終了時、このキャラクターがエグザートしているなら、あなたの他のキャラクター全員をレディしてもよい。";
     }
 }

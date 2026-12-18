@@ -22,5 +22,6 @@ public class CardInfo_137_JA_07 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【恐ろしそう？迫力ある？】あなたのキャラクター１体がチャレンジするたび、そのキャラクターはそのチャレンジの間、耐久+２を得る。（耐久+２を持つキャラクターに与えられるダメージは２減る。）\r\n 【一族の守り神】あなたのターンの間、あなたのキャラクター１体がチャレンジ中に他のキャラクター１体を退場させるたび、ロアを２つ得る。";
     }
 }

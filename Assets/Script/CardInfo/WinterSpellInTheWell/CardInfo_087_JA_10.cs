@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_087_JA_10 : CardInfo
         this.cardNo = "087_JA_10";
         this.inkCost = 3;
         this.availableInk = true;
-        this.cardName1 = "ã‚´ãƒ¼ãƒ«ãƒ‡ã‚£ãƒ»ã‚ªã‚®ãƒ«ãƒˆ";
-        this.cardName2 = "æŠœã‘ç›®ãªã„æ¢é‰±è€…";
+        this.cardName1 = "ƒS[ƒ‹ƒfƒBEƒIƒMƒ‹ƒg";
+        this.cardName2 = "”²‚¯–Ú‚È‚¢’TzÒ";
         this.power = 3;
         this.toughness = 4;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_087_JA_10 : CardInfo
         this.title = EnumController.Title.DuckTales;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "y’n}‚Í‚à‚ç‚Á‚½‚íIz‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒvƒŒƒC‚µ‚½‚Æ‚«A‘Îí‘Šè‚Pl‚ğ‘I‚ÑA‚»‚ÌƒvƒŒƒCƒ„[‚ÍèD‚ğŒöŠJ‚µA‚ ‚È‚½‚ª‘I‚ñ‚¾ƒƒP[ƒVƒ‡ƒ“EƒJ[ƒh‚P–‡‚ğÌ‚Ä‚éB\r\n y‹à‚ğŒ@‚è“–‚Ä‚½‚íIz‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ªƒNƒGƒXƒg‚·‚é‚½‚ÑAƒvƒŒƒCƒ„[‚Pl‚ğ‘I‚ÑA‚»‚ÌƒvƒŒƒCƒ„[‚ÌÌ‚ÄD‚©‚çƒƒP[ƒVƒ‡ƒ“EƒJ[ƒh‚P–‡‚ğƒfƒbƒL‚Ìˆê”Ô‰º‚É’u‚­‚±‚Æ‚ÅƒƒA‚ğ‚P‚Â“¾‚Ä‚à‚æ‚¢B";
     }
 }

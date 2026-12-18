@@ -22,5 +22,6 @@ public class CardInfo_082_JA_07 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "各プレイヤーはカードを３枚引く。";
     }
 }

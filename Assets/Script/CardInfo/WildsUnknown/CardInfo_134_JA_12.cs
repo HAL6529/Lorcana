@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,7 +9,7 @@ public class CardInfo_134_JA_12 : CardInfo
         this.cardNo = "134_JA_12";
         this.inkCost = 2;
         this.availableInk = false;
-        this.cardName1 = "ã‚¢ãƒã‚ºã®ã‚¤ãƒ³ã‚¯ã‚­ãƒ£ã‚¹ã‚¿ãƒ¼";
+        this.cardName1 = "ƒAƒ}ƒY‚ÌƒCƒ“ƒNƒLƒƒƒXƒ^[";
         this.cardName2 = "";
         this.power = -1;
         this.toughness = -1;
@@ -22,5 +22,6 @@ public class CardInfo_134_JA_12 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "y–`Œ¯‚Ì’›‚µz(ƒGƒOƒU[ƒh)C‚P(ƒCƒ“ƒN)F‚ ‚È‚½‚ÌƒfƒbƒL‚Ìã‚©‚çƒJ[ƒh‚ğ‚S–‡Œ©‚éBƒƒP[ƒVƒ‡ƒ“EƒJ[ƒh‚ğ‚P–‡ŒöŠJ‚µèD‚É‰Á‚¦‚Ä‚à‚æ‚¢Bc‚è‚ğD‚«‚È‡”Ô‚ÅƒfƒbƒL‚Ìˆê”Ô‰º‚É’u‚­B";
     }
 }

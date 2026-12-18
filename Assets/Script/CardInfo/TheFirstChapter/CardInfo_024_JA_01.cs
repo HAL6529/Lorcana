@@ -22,5 +22,6 @@ public class CardInfo_024_JA_01 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【こりゃチキンの味だぜ】このキャラクターをプレイしたとき、キャラクター１体を選び、１ダメージまで取り除いてもよい。";
     }
 }

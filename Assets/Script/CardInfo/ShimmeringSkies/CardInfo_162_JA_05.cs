@@ -22,5 +22,6 @@ public class CardInfo_162_JA_05 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "（コスト２以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n キャラクターを好きな数選び、それらのキャラクターからそれぞれ２ダメージまで取り除く。";
     }
 }

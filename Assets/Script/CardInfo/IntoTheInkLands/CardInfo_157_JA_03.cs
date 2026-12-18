@@ -22,5 +22,6 @@ public class CardInfo_157_JA_03 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【私なら使えるわ】あなたのアイテム１つが退場するたび、そのカードをあなたのインクウェルにエグザートかつ裏向きで置いてもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_164_JA_01 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "（コスト２以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n あなたのデッキの一番上のカードをインクウェルにエグザートかつ裏向きで置く。";
     }
 }

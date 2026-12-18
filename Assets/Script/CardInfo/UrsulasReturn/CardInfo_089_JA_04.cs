@@ -22,5 +22,6 @@ public class CardInfo_089_JA_04 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【すべてお見通しだよ】このキャラクターをプレイしたとき、各対戦相手のデッキの一番上のカードを見る。";
     }
 }

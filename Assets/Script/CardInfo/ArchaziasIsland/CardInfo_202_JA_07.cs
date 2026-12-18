@@ -22,5 +22,6 @@ public class CardInfo_202_JA_07 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "キャラクターを２体まで選び、それぞれに１ダメージを与える。";
     }
 }

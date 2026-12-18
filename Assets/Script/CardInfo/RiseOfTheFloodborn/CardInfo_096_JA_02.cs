@@ -10,7 +10,7 @@ public class CardInfo_096_JA_02 : CardInfo
         this.inkCost = 3;
         this.availableInk = false;
         this.cardName1 = "BIBBIDI BOBBIDI BOO";
-        this.cardName2 = "";
+        this.cardName2 = "ビビディ・バビディ・ブー";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_096_JA_02 : CardInfo
         this.title = EnumController.Title.Cinderella;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "（コスト３以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n あなたのキャラクター１体を選び、手札に戻すことでそのキャラクター以下のコストのキャラクター１枚をコストを支払わずにプレイする。";
     }
 }

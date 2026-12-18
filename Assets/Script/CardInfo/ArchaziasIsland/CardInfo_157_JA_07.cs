@@ -22,5 +22,6 @@ public class CardInfo_157_JA_07 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【お迎えにあがりました...】このキャラクターがクエストするたび、あなたのアイテム１つを選び、退場させることでカードを１枚引いてもよい。";
     }
 }

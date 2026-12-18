@@ -22,5 +22,6 @@ public class CardInfo_014_JA_01 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【直しましょ】このキャラクターがクエストするたび、あなたの他のプリンセス・キャラクター全員をレディしてもよい。それらのキャラクターはこのターン、クエストできない。";
     }
 }

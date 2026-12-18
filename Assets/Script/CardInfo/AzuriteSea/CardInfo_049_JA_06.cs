@@ -22,5 +22,6 @@ public class CardInfo_049_JA_06 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【飛んでお行き！】このキャラクターが退場したとき、カードを１枚引いてもよい。";
     }
 }

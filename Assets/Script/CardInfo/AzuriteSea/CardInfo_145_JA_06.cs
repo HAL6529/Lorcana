@@ -22,5 +22,6 @@ public class CardInfo_145_JA_06 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【面白い発明】(エグザード)，２(インク)：あなたのデッキからアイテム・カード１枚かロボット・キャラクター・カード１枚を探してプレイヤー全員に公開する。デッキをシャッフルしてそのカードを一番上に置く。";
     }
 }

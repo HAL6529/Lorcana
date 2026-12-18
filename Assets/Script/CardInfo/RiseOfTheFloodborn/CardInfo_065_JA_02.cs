@@ -22,5 +22,6 @@ public class CardInfo_065_JA_02 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【永遠に従います】(エグザード)，あなたのキャラクター１体を(エグザード)する ： キャラクター１体を選び、エグザートする。";
     }
 }

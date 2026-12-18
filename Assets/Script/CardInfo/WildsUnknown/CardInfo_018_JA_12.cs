@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_018_JA_12 : CardInfo
         this.cardNo = "018_JA_12";
         this.inkCost = 4;
         this.availableInk = true;
-        this.cardName1 = "ã‚¢ãƒªã‚¨ãƒ«";
-        this.cardName2 = "å¥½å¥‡ãªæ—…äºº";
+        this.cardName1 = "ƒAƒŠƒGƒ‹";
+        this.cardName2 = "DŠï‚È—·l";
         this.power = 3;
         this.toughness = 3;
         this.lore = 2;
@@ -22,5 +22,6 @@ public class CardInfo_018_JA_12 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "y‚È‚¶‚İ‚ÌêŠz‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ªƒNƒGƒXƒg‚·‚é‚½‚ÑA‚±‚Ìƒ^[ƒ“‚É‚ ‚È‚½‚ª‘¼‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒvƒŒƒC‚µ‚Ä‚¢‚½‚È‚çA‘Îí‘Šè‚ÌƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ğ‘I‚ÑA‚»‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í‚»‚ê‚ÌƒvƒŒƒCƒ„[‚ÌŸ‚Ìƒ^[ƒ“‚ÌŠÔAƒ`ƒƒƒŒƒ“ƒW‚Å‚«‚¸A‰Â”\‚È‚çƒNƒGƒXƒg‚·‚éB";
     }
 }

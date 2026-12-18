@@ -22,5 +22,6 @@ public class CardInfo_215_JA_01 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "果敢+４（このキャラクターはチャレンジしている間、+４(攻撃力)される。）\r\n 【飛び掛かり】あなたのターンの間、このキャラクターは回避を得る。（このキャラクターは回避を持つキャラクターにチャレンジできる。）";
     }
 }

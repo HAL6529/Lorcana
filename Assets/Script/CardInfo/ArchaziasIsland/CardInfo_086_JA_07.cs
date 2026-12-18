@@ -22,5 +22,6 @@ public class CardInfo_086_JA_07 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【速射】このキャラクターがクエストするたび、このターン、あなたが次にアクションをプレイするコストの支払いは１(インク)減る。";
     }
 }

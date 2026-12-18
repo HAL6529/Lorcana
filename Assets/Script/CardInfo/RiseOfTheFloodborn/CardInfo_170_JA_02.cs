@@ -22,5 +22,6 @@ public class CardInfo_170_JA_02 : CardInfo
         this.title = EnumController.Title.TheRescuers;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【旅客席】エグザートしているあなたのキャラクターは魔除を得る。（対戦相手はチャレンジ以外で魔除を持つあなたのキャラクターを選べない。）";
     }
 }

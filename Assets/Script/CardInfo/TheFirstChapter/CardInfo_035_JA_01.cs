@@ -22,5 +22,6 @@ public class CardInfo_035_JA_01 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【愛する心】このキャラクターをプレイしたとき、あなたの場に《エルサ》という名前のキャラクターがいるなら、対戦相手のキャラクター１体を選ぶ。そのキャラクターはそれのプレイヤーの次のターンの始めにレディしない。";
     }
 }

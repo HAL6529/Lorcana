@@ -22,5 +22,6 @@ public class CardInfo_049_JA_01 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【これが私の呪文！】このキャラクターをプレイしたとき、カードを１枚引いてもよい。";
     }
 }

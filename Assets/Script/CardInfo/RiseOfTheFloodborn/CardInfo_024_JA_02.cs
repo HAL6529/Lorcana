@@ -22,5 +22,6 @@ public class CardInfo_024_JA_02 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【どうぞよろしく】あなたが７人のこびと・キャラクターをプレイするコストの支払いは１(インク)減る。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_001_JA_03 : CardInfo
         this.title = EnumController.Title.TheJungleBook;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "護衛（このキャラクターをエグザートで場に出してもよい。あなたのキャラクターにチャレンジする対戦相手のキャラクターは、可能なら護衛を持つキャラクターを選ぶ。）\r\n 【逃げるが勝ち】このキャラクターが退場したとき、ロアを２つ得る。";
     }
 }

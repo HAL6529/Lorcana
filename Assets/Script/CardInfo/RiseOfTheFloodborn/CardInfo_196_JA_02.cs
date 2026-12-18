@@ -22,5 +22,6 @@ public class CardInfo_196_JA_02 : CardInfo
         this.title = EnumController.Title.ThePrincessAndTheFrog;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "耐久+２（このキャラクターに与えられるダメージは２減る。）\r\n 【努力が大事】このキャラクターがエグザートしていてあなたの手札が０枚である間、対戦相手はアクションをプレイできない。";
     }
 }

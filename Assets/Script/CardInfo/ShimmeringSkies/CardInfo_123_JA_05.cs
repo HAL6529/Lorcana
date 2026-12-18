@@ -22,5 +22,6 @@ public class CardInfo_123_JA_05 : CardInfo
         this.title = EnumController.Title.TheGreatMouseDetective;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身４（４(インク)を支払うことであなたの《ラティガン》の上にこのカードをプレイしてもよい。）\r\n 回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【幸せいっぱいの悪だくみ】ダメージを受けているあなたのキャラクターは+２(攻撃力)される。";
     }
 }

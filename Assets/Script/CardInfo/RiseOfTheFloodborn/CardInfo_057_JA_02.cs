@@ -22,5 +22,6 @@ public class CardInfo_057_JA_02 : CardInfo
         this.title = EnumController.Title.Pinocchio;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身３（３(インク)を支払うことでこのカードをあなたの《ピノキオ》の上にプレイしてもよい。）\r\n 【良心に泣きつくさ】このキャラクターをプレイしたとき、コスト３以下の、キャラクター１体かアイテム１つを選び、それのプレイヤーの手札に戻してもよい。";
     }
 }

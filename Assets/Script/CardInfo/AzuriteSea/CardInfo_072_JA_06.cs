@@ -22,5 +22,6 @@ public class CardInfo_072_JA_06 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《スティッチ》の上にこのカードをプレイしてもよい。）\r\n 【ジュンビ・バッチリ！】このキャラクターをプレイしたとき、それに変身を使ったなら、あなたの捨て札からアクション・カード１枚をデッキの一番上に置いてもよい。";
     }
 }

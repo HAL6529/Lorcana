@@ -22,5 +22,6 @@ public class CardInfo_121_JA_02 : CardInfo
         this.title = EnumController.Title.TheGreatMouseDetective;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【我が王国なるぞ！】このキャラクターをプレイしたとき、対戦相手の３(攻撃力)以下のキャラクター１体を選び、エグザートする。あなたのキャラクター１体を選び、レディする。そのキャラクターはこのターン、クエストできない。";
     }
 }

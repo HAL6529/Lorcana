@@ -22,5 +22,6 @@ public class CardInfo_060_JA_02 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身４（４(インク)を支払うことでこのカードをあなたの《イズマ》の上にプレイしてもよい。）\r\n 【倍返し】このキャラクターをプレイしたとき、他のキャラクター１体を選び、そのキャラクターのプレイヤーのデッキに加えてシャッフルしてもよい。そのプレイヤーはカードを２枚引く。";
     }
 }

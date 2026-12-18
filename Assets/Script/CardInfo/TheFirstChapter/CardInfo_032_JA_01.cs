@@ -22,5 +22,6 @@ public class CardInfo_032_JA_01 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【朝シャンのセット用】(エグザード)：キャラクター１体を選び、１ダメージまで取り除く。";
     }
 }

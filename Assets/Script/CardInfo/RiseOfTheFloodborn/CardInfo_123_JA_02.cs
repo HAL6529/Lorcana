@@ -22,5 +22,6 @@ public class CardInfo_123_JA_02 : CardInfo
         this.title = EnumController.Title.RayaAndTheLastDragon;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身４（４(インク)を支払うことでこのカードをあなたの《ラーヤ》の上にプレイしてもよい。）\r\n 【クマンドラの勇者】このキャラクターがダメージを受けているキャラクター１体にチャレンジするたび、これはそのチャレンジによってダメージを受けない。";
     }
 }

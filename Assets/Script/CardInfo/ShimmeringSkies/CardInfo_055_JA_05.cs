@@ -22,5 +22,6 @@ public class CardInfo_055_JA_05 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "突進（このキャラクターはプレイされたターンにチャレンジできる。）\r\n 【驚きの腕前】このキャラクターをプレイしたとき、これはこのターン、果敢 +４を得る。（果敢 +４を持つキャラクターはチャレンジしている間、+４(攻撃力)される。）";
     }
 }

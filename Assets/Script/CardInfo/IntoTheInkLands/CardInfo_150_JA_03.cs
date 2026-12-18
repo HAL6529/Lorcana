@@ -22,5 +22,6 @@ public class CardInfo_150_JA_03 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【高貴なお姫様】このキャラクターをプレイしたとき、キャラクター１体を選び、このターン、-２(攻撃力)する。";
     }
 }

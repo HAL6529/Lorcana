@@ -10,7 +10,7 @@ public class CardInfo_030_JA_01 : CardInfo
         this.inkCost = 3;
         this.availableInk = false;
         this.cardName1 = "PART OF YOUR WORLD";
-        this.cardName2 = "";
+        this.cardName2 = "パート・オブ・ユア・ワールド";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_030_JA_01 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "（コスト３以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n　あなたの捨て札からキャラクター・カード１枚を手札に戻す。";
     }
 }

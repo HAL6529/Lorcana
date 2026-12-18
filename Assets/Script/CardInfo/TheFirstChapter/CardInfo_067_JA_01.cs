@@ -22,5 +22,6 @@ public class CardInfo_067_JA_01 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【深淵を覗き込む】(エグザード)：あなたのデッキの上からカードを２枚見る。そのうち１枚をあなたのデッキの一番上に、もう１枚を一番下に置く。";
     }
 }

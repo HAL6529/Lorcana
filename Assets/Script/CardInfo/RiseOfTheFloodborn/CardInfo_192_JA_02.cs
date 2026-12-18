@@ -22,5 +22,6 @@ public class CardInfo_192_JA_02 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【首をはねよ！】対戦相手のキャラクター１体が退場するたび、このキャラクターをレディしてもよい。";
     }
 }

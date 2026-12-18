@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_139_JA_08 : CardInfo
         this.cardNo = "139_JA_08";
         this.inkCost = 5;
         this.availableInk = true;
-        this.cardName1 = "ãƒ«ãƒŸã‚¨ãƒ¼ãƒ«";
-        this.cardName2 = "äºŒè‰²ã«ç‡ƒãˆãƒ¼ã‚‹";
+        this.cardName1 = "ƒ‹ƒ~ƒG[ƒ‹";
+        this.cardName2 = "“ñF‚É”R‚¦[‚é";
         this.power = 4;
         this.toughness = 3;
         this.lore = 2;
@@ -22,5 +22,6 @@ public class CardInfo_139_JA_08 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "•Ïg‚Ri‚R(ƒCƒ“ƒN)‚ğx•¥‚¤‚±‚Æ‚Å‚ ‚È‚½‚Ìsƒ‹ƒ~ƒG[ƒ‹t‚Ìã‚É‚±‚ÌƒJ[ƒh‚ğƒvƒŒƒC‚µ‚Ä‚à‚æ‚¢Bj\r\n ‰ñ”ği‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚É‚Í‰ñ”ğ‚ğ‚ÂƒLƒƒƒ‰ƒNƒ^[‚¾‚¯‚ªƒ`ƒƒƒŒƒ“ƒW‚Å‚«‚éBj\r\n y‚È‚ñ‚Ä‚±‚Æ‚¾Iz‚ ‚È‚½‚ÌƒAƒCƒeƒ€‚P‚Â‚ª‘Şê‚·‚é‚½‚ÑA‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í‚±‚Ìƒ^[ƒ“A+‚P(ƒƒA’l)‚³‚ê‚éB";
     }
 }

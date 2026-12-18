@@ -22,5 +22,6 @@ public class CardInfo_147_JA_03 : CardInfo
         this.title = EnumController.Title.TaleSpin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《キット・クラウドキッカー》の上にこのカードをプレイしてもよい。）\r\n 魔除（対戦相手はチャレンジ以外でこのキャラクターを選べない。）";
     }
 }

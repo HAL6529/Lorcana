@@ -22,5 +22,6 @@ public class CardInfo_157_JA_06 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【ケアの効果です】このキャラクターをプレイしたとき、またはこれがクエストするたび、あなたの他のキャラクター１体を選び、２ダメージまで取り除いてもよい。この方法で取り除いたダメージと同じ数のロアを得る。";
     }
 }

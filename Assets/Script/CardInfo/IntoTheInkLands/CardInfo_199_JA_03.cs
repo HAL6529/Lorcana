@@ -22,5 +22,6 @@ public class CardInfo_199_JA_03 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【早いとこ刻んじまえ！】あなたのターンの間、あなたのキャラクター１体がチャレンジ中に他のキャラクター１体を退場させるたび、１(インク)を支払うことでカードを１枚引いてもよい。\r\n 【堂々と戦え！】あなたの《フック船長》という名前のキャラクターは果敢 +１を得る。（果敢 +１を持つキャラクターはチャレンジしている間、+１(攻撃力)される。）";
     }
 }

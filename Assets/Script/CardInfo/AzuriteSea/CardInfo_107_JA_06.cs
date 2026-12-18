@@ -22,5 +22,6 @@ public class CardInfo_107_JA_06 : CardInfo
         this.title = EnumController.Title.RayaAndTheLastDragon;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【さあ、一緒にやろう】あなたの各ターンに一度、あなたのインクウェルにカード１枚が置かれるたび、あなたの他のキャラクター１体を選び、レディしてもよい。そのキャラクターはこのターン、クエストできない。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_098_JA_05 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【まるで王様みたい！】あなたの場に《プリンス・ジョン》という名前のキャラクターがいるなら、このアイテムをプレイするコストの支払いは１(インク)減る。\r\n 【吾輩の力、権力じゃ！】各対戦相手のターン終了時、そのプレイヤーの手札が３枚より多いなら、そのプレイヤーは手札が３枚になるまでカードを捨てる。";
     }
 }

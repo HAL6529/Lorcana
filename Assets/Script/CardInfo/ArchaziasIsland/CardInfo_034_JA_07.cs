@@ -22,5 +22,6 @@ public class CardInfo_034_JA_07 : CardInfo
         this.title = EnumController.Title.BrotherBear;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "";
     }
 }

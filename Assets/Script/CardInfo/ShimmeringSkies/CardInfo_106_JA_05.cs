@@ -22,5 +22,6 @@ public class CardInfo_106_JA_05 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "突進（このキャラクターはプレイされたターンにチャレンジできる。）\r\n 【ゲームジャンプ】このキャラクターは変身する際に《キャンディ大王》という名前のキャラクターとしても扱う。";
     }
 }

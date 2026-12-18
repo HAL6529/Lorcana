@@ -22,5 +22,6 @@ public class CardInfo_162_JA_03 : CardInfo
         this.title = EnumController.Title.AtlantisTheLostEmpire;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "あなたのロケーション１つかキャラクター１体を選び、３ダメージまで取り除く。";
     }
 }

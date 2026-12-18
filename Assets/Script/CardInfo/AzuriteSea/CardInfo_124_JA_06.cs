@@ -22,5 +22,6 @@ public class CardInfo_124_JA_06 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【チイィィーフウゥゥー！】このキャラクターが他のキャラクター１体にチャレンジするたび、あなたの捨て札からアクション・カード１枚を手札に戻してもよい。\r\n 【伝統鮫海術】あなたがアクションをプレイするたび、ロアを１つ得る。";
     }
 }

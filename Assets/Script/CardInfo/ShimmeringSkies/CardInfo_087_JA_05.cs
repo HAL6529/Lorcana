@@ -22,5 +22,6 @@ public class CardInfo_087_JA_05 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【さあ子ネコちゃん、こっちおいで】このキャラクターをプレイしたとき、ダメージを受けているキャラクター１体を選び、エグザートしてもよい。";
     }
 }

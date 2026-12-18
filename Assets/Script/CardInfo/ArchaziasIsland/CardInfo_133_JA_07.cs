@@ -22,5 +22,6 @@ public class CardInfo_133_JA_07 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【有言実行】このキャラクターはレディしているキャラクターにチャレンジできる。【責任重大】このキャラクターはダメージを受けている間、+２(攻撃力)される。";
     }
 }

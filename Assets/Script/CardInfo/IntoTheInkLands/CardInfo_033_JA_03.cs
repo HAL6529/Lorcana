@@ -22,5 +22,6 @@ public class CardInfo_033_JA_03 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【命あるものはつながっているんだ】ここにいるキャラクターは+２(意志力)される。\r\n 【ライオンの王国】ここにあなたのプリンス/ 王様・キャラクターがいるなら、あなたがキャラクターをプレイするコストの支払いは１(インク)減る。";
     }
 }

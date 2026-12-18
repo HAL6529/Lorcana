@@ -22,5 +22,6 @@ public class CardInfo_063_JA_02 : CardInfo
         this.title = EnumController.Title.WinnieThePooh;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "エグザートしているキャラクター１体を選び、そのキャラクターはそれのプレイヤーの次のターンの始めにレディしない。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_056_JA_07 : CardInfo
         this.title = EnumController.Title.TheRescuers;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【荒っぽくやろうか】このキャラクターがクエストするたび、対戦相手のキャラクター１体を選び、エグザートする。";
     }
 }

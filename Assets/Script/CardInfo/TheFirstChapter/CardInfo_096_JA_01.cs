@@ -22,5 +22,6 @@ public class CardInfo_096_JA_01 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "ダメージを受けているキャラクター１体を選び、２ダメージを与える。";
     }
 }

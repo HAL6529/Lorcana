@@ -22,5 +22,6 @@ public class CardInfo_042_JA_01 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "変身６（６(インク)を支払うことでこのカードをあなたの《エルサ》の上にプレイしてもよい。）\r\n【瞬間凍結】このキャラクターをプレイしたとき、キャラクターを２体まで選び、エグザートする。それらのキャラクターはそれらのプレイヤーの次のターンの始めにレディしない。";
     }
 }

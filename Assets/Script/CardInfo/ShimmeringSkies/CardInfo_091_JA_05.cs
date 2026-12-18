@@ -22,5 +22,6 @@ public class CardInfo_091_JA_05 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【夕食の時間までいてもらうよ】このキャラクターはあなたの場の他のハイエナ・キャラクターと同じ数だけ+１(攻撃力)される。\r\n 【この連中は何さ？】あなたのハイエナ・キャラクター１体がダメージを受けているキャラクター１体にチャレンジするたび、ロアを２つ得る。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_136_JA_06 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【なじみの場所】ここにいるキャラクターは+１(攻撃力)される。\r\n 【安全な隠れ家】あなたのターン開始時、ここにあなたの海賊・キャラクターがいるなら、ロアを１つ得る。";
     }
 }

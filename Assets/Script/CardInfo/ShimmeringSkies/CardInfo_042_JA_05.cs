@@ -22,5 +22,6 @@ public class CardInfo_042_JA_05 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【廻り来る旋風】このキャラクターがチャレンジ中に退場したとき、このカードをあなたの手札に戻す。";
     }
 }

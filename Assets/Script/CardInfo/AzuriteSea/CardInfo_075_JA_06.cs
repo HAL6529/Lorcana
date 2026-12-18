@@ -22,5 +22,6 @@ public class CardInfo_075_JA_06 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【超クールだと思わない？】このキャラクターがチャレンジされるたび、ロアを２つ得る。";
     }
 }

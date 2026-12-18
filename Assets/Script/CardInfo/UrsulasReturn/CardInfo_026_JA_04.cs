@@ -22,5 +22,6 @@ public class CardInfo_026_JA_04 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "あなたの捨て札からキャラクター・カード１枚を手札に戻す。その後キャラクター１体を選び、２ダメージまで取り除く。";
     }
 }

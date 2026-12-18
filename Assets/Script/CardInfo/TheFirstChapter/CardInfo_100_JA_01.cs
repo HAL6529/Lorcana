@@ -22,5 +22,6 @@ public class CardInfo_100_JA_01 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "キャラクター１体を選び、このターン、+２(攻撃力)する。ヴィランズ・キャラクターが選ばれたなら、代わりに+３(攻撃力)する。";
     }
 }

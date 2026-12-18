@@ -22,5 +22,6 @@ public class CardInfo_204_JA_02 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【トレーニング】 あなたが４(攻撃力)以上のキャラクターをプレイするたび、１(インク)を支払うことでカードを１枚引いてもよい。";
     }
 }

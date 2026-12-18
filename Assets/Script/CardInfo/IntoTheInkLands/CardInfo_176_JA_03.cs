@@ -22,5 +22,6 @@ public class CardInfo_176_JA_03 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【自分で針路を決めろ】このキャラクターはあなたの場のロケーションと同じ数だけ、耐久+１を得て+１(ロア値)される。（耐久+１を持つキャラクターに与えられるダメージは１減る。）";
     }
 }

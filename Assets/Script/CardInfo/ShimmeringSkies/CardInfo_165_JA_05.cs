@@ -22,5 +22,6 @@ public class CardInfo_165_JA_05 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【おめでとう、よくやった】(エグザード)，２(インク)，このアイテムを退場させる ： あなたのキャラクター１体を選び、このターン、+２(ロア値)する。";
     }
 }

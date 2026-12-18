@@ -22,5 +22,6 @@ public class CardInfo_171_JA_02 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【ここに来てはならん！】このキャラクターをプレイしたとき、キャラクター１体を選び、１ダメージを与えてもよい。";
     }
 }

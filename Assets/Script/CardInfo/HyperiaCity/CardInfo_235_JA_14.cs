@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_235_JA_14 : CardInfo
         this.cardNo = "235_JA_14";
         this.inkCost = 2;
         this.availableInk = true;
-        this.cardName1 = "ãƒˆãƒ¼ãƒã‚¹ãƒ»ã‚ªãƒãƒªãƒ¼";
-        this.cardName2 = "æŠœã‘ç›®ãªã„æ”¾æµªè€…";
+        this.cardName1 = "ƒg[ƒ}ƒXEƒIƒ}ƒŠ[";
+        this.cardName2 = "”²‚¯–Ú‚È‚¢•ú˜QÒ";
         this.power = 2;
         this.toughness = 3;
         this.lore = 2;
@@ -22,5 +22,6 @@ public class CardInfo_235_JA_14 : CardInfo
         this.title = EnumController.Title.TheAristocats;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "y‰ï‚¦‚½‚¾‚¯‚ÅK‚¹‚³z‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ªƒNƒGƒXƒg‚·‚é‚½‚ÑAŠeƒvƒŒƒCƒ„[‚Í©•ª‚ÌƒfƒbƒL‚Ìˆê”Ôã‚ÌƒJ[ƒh‚ğŒöŠJ‚·‚éB‚±‚Ì•û–@‚ÅŒöŠJ‚³‚ê‚½AƒRƒXƒg‚ªÅ‚à‘å‚«‚¢ŠeƒJ[ƒh‚ğ‚»‚ê‚ç‚ÌƒvƒŒƒCƒ„[‚ÌèD‚É‰Á‚¦‚éBc‚è‚ğƒfƒbƒL‚Ìˆê”Ô‰º‚É’u‚­B";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_193_JA_03 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【王者の風格】あなたのターンの間、このキャラクターがチャレンジ中に他のキャラクター１体を退場させるたび、対戦相手のキャラクター１体を選び、そのキャラクターはそれのプレイヤーの次のターンの間、チャレンジできない。";
     }
 }

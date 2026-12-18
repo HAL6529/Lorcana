@@ -22,5 +22,6 @@ public class CardInfo_008_JA_01 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【おべっか使い】あなたの場に《ガストン》という名前のキャラクターがいるなら、このキャラクターをプレイするコストの支払いは１(インク)減る。";
     }
 }

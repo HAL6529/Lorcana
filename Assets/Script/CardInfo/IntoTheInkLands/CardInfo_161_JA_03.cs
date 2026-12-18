@@ -10,7 +10,7 @@ public class CardInfo_161_JA_03 : CardInfo
         this.inkCost = 4;
         this.availableInk = false;
         this.cardName1 = "How Far I'll Go";
-        this.cardName2 = "";
+        this.cardName2 = "どこまでも";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_161_JA_03 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "（コスト４以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n あなたのデッキの上からカードを２枚見る。そのうち１枚を手札に、もう１枚をインクウェルにエグザートかつ裏向きで置く。";
     }
 }

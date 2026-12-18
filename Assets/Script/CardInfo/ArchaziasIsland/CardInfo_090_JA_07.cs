@@ -22,5 +22,6 @@ public class CardInfo_090_JA_07 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【僕たちの伝説】あなたがこのカードの上にフラッドボーン・キャラクターをプレイしたとき、カードを１枚引く。";
     }
 }

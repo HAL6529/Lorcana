@@ -22,5 +22,6 @@ public class CardInfo_222_JA_06 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【秘められた兵器】あなたのターン開始時、キャラクター１体かロケーション１つを選び、ここにいるキャラクターと同じ数のダメージを与える。";
     }
 }

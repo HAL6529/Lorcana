@@ -11,8 +11,6 @@ public class InfiniteScrollForViewMode : UIBehaviour
 
     [SerializeField] private RectTransform ContentRectTransform;
 
-    [SerializeField] private EditCardPanelManager m_EditCardPanelManager;
-
     [SerializeField] private ViewMode m_ViewMode;
 
     private float magnification_y;
@@ -174,13 +172,16 @@ public class InfiniteScrollForViewMode : UIBehaviour
 
         }
 
-        float size_Y = itemScale * c_size;
+        float sizeYTemp = 248 * magnification_y * c_size;
+        //float size_Y = itemScale * c_size;
         Vector2 vector2 = ContentRectTransform.sizeDelta;
-        ContentRectTransform.sizeDelta = new Vector2(vector2.x , size_Y);
+        //ContentRectTransform.sizeDelta = new Vector2(vector2.x , size_Y);
+        ContentRectTransform.sizeDelta = new Vector2(vector2.x, sizeYTemp);
 
         foreach (var item in itemList)
         {
-            var pos = itemScale * cnt;
+            //var pos = itemScale * cnt;
+            var pos = 248 * magnification_y * cnt;
             item.anchoredPosition = (direction == Direction.Vertical) ? new Vector2(0, -pos) : new Vector2(pos, 0);
             onUpdateItem.Invoke(cnt, item.gameObject);
             cnt++;

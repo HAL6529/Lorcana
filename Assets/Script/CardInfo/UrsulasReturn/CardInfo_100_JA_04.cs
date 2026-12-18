@@ -22,5 +22,6 @@ public class CardInfo_100_JA_04 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【明かされた危機】あなたのターン開始時、対戦相手のいずれかのキャラクターがダメージを受けているなら、ロアを１つ得る。\r\n 【袋のネズミ！】ダメージ・カウンターは取り除かれない。";
     }
 }

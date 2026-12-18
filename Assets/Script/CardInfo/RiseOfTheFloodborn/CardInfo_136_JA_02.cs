@@ -22,5 +22,6 @@ public class CardInfo_136_JA_02 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "(エグザード)，２(インク)： キャラクター１体を選び、このターン、そのキャラクターが受けているダメージと同じ数だけ+１(攻撃力)する。";
     }
 }

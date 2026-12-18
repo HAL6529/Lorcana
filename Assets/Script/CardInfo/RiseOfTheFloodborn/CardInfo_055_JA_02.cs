@@ -22,5 +22,6 @@ public class CardInfo_055_JA_02 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 突進（このキャラクターはプレイされたターンにチャレンジできる。）\r\n 【抜き足差し足】突進を持つあなたの他のキャラクターは回避を得る。";
     }
 }

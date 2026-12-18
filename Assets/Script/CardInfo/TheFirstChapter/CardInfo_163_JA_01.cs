@@ -22,5 +22,6 @@ public class CardInfo_163_JA_01 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "（コスト５以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n キャラクター１体を選び、そのキャラクターのプレイヤーのインクウェルにエグザートかつ裏向きで置く。";
     }
 }

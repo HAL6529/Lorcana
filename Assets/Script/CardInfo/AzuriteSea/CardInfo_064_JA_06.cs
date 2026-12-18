@@ -22,5 +22,6 @@ public class CardInfo_064_JA_06 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "このアクションをプレイするコストの支払いはあなたの場の魔法使い・キャラクターと同じ数だけ１(インク)減る。\r\n カードを２枚引く。";
     }
 }

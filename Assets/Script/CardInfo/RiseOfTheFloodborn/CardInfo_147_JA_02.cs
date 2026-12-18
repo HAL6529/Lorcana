@@ -22,5 +22,6 @@ public class CardInfo_147_JA_02 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身４（４(インク)を支払うことでこのカードをあなたの《ガストン》の上にプレイしてもよい。）\r\n　【鍛えられた頭脳】このキャラクターをプレイしたとき、あなたのデッキの上からカードを３枚見る。そのうち１枚を手札に加えてもよい。残りを好きな順番でデッキの一番下に置く。";
     }
 }

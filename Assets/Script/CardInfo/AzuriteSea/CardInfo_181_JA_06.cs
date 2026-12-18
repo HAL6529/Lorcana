@@ -22,5 +22,6 @@ public class CardInfo_181_JA_06 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【ハードウェアの塊】このキャラクターをプレイしたとき、キャラクター１体を選び、そのキャラクターはそれのプレイヤーの次のターンの間、チャレンジできない。";
     }
 }

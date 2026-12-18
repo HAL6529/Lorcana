@@ -22,5 +22,6 @@ public class CardInfo_209_JA_02 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "魔除（対戦相手はチャレンジ以外でこのキャラクターを選べない。）\r\n 【くらえ！】あなたがアクションをプレイするたび、このキャラクターはこのターン、+２(攻撃力)される。\r\n 【つぎはだれかな？】このキャラクターは７(攻撃力)以上である間、+２(ロア値)される。";
     }
 }

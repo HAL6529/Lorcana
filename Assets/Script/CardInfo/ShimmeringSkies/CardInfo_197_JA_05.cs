@@ -22,5 +22,6 @@ public class CardInfo_197_JA_05 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "（コスト３以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n キャラクター１体を選び、そのキャラクターはそれのプレイヤーの次のターンの間、チャレンジできない。カードを１枚引く。";
     }
 }

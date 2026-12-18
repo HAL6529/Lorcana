@@ -22,5 +22,6 @@ public class CardInfo_080_JA_02 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【真の姿】このキャラクターはチャレンジされている間、+２(攻撃力)される。";
     }
 }

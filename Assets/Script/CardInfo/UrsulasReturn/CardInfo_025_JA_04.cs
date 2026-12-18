@@ -22,5 +22,6 @@ public class CardInfo_025_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "歌声４（このキャラクターは歌を歌う際にコスト４として扱う。）";
     }
 }

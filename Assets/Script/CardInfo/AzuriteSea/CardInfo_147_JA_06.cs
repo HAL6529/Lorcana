@@ -22,5 +22,6 @@ public class CardInfo_147_JA_06 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【マズイ態度】このキャラクターをプレイしたとき、対戦相手のキャラクター１体を選び、このターン、-２(攻撃力)する。";
     }
 }

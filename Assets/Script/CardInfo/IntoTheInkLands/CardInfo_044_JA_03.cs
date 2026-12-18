@@ -22,5 +22,6 @@ public class CardInfo_044_JA_03 : CardInfo
         this.title = EnumController.Title.Fantasia;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【パワフル清掃】このキャラクターをプレイしたとき、あなたの場に魔法使い・キャラクターがいるなら、対戦相手のキャラクター１体を選び、エグザートしてもよい。そのキャラクターはそれのプレイヤーの次のターンの始めにレディしない。";
     }
 }

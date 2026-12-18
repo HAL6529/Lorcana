@@ -22,5 +22,6 @@ public class CardInfo_068_JA_02 : CardInfo
         this.title = EnumController.Title.Fantasia;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【知識】(エグザード)，１(インク)： ロアを１つ得る。";
     }
 }

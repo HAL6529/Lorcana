@@ -22,5 +22,6 @@ public class CardInfo_061_JA_05 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "（コスト３以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n あなたの捨て札からカード１枚を選び、デッキに加えてシャッフルする。あなたのデッキの一番上のカードを公開する。それが選ばれたカードと同じ名前なら、コストを支払わずにプレイしてもよい。公開したカードがプレイされていないなら、手札に加える。";
     }
 }

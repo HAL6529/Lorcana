@@ -22,5 +22,6 @@ public class CardInfo_023_JA_02 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【怖がることないわ】このキャラクターをプレイしたとき、キャラクター１体を選び、２ダメージまで取り除いてもよい。";
     }
 }

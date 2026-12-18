@@ -22,5 +22,6 @@ public class CardInfo_130_JA_04 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "２(攻撃力)以下のキャラクター１体を選び、退場させる。";
     }
 }

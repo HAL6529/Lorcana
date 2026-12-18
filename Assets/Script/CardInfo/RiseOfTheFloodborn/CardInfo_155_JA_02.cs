@@ -22,5 +22,6 @@ public class CardInfo_155_JA_02 : CardInfo
         this.title = EnumController.Title.RayaAndTheLastDragon;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【かくれんぼ】あなたの場にアイテムがある間、このキャラクターは耐久+１と魔除を得る。（このキャラクターに与えられるダメージは１減る。対戦相手はチャレンジ以外でこのキャラクターを選べない。）";
     }
 }

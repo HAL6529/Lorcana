@@ -22,5 +22,6 @@ public class CardInfo_043_JA_01 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "突進（このキャラクターはプレイされたターンにチャレンジできる。）\r\n【追い込みの右ヒレ】あなたの《ジェットサム》という名前のキャラクターは突進を得る。";
     }
 }

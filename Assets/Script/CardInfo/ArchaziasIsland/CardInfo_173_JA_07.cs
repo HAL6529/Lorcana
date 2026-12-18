@@ -22,5 +22,6 @@ public class CardInfo_173_JA_07 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【底上げの助力】このキャラクターがクエストするたび、あなたの手札が０枚なら、あなたの場の仲間・キャラクターと同じ数のカードを引く。";
     }
 }

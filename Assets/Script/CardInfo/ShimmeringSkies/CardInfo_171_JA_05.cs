@@ -22,5 +22,6 @@ public class CardInfo_171_JA_05 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【オーエス！】このキャラクターをプレイしたとき、キャラクター１体を選び、２ダメージを与えてもよい。";
     }
 }

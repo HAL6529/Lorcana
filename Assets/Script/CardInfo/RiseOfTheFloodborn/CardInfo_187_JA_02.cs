@@ -22,5 +22,6 @@ public class CardInfo_187_JA_02 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【弓術教練】このキャラクターがクエストするたび、あなたのキャラクター全員はこのターン、回避を得る。（回避を持つキャラクターは回避を持つキャラクターにチャレンジできる。）";
     }
 }

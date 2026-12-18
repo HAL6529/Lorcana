@@ -22,5 +22,6 @@ public class CardInfo_049_JA_07 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 霧消（対戦相手がアクションでこのキャラクターを選んだとき、これを退場させる。）";
     }
 }

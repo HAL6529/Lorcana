@@ -22,5 +22,6 @@ public class CardInfo_060_JA_06 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "（コスト１以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n 各対戦相手は自分のデッキの上からカードを２枚捨て札に置く。";
     }
 }

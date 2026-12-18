@@ -22,5 +22,6 @@ public class CardInfo_033_JA_05 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【あなたを守るためなのよ】ここにいるキャラクターは+３(意志力)される。";
     }
 }

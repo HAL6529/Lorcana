@@ -22,5 +22,6 @@ public class CardInfo_131_JA_05 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "あなたのキャラクター全員はこのターン、+２(攻撃力)される。\r\n このターン、暴勇を持つあなたのキャラクター１体が他のキャラクター１体にチャレンジするたび、ロアを２つ得る。";
     }
 }

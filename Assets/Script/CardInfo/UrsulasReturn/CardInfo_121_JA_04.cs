@@ -22,5 +22,6 @@ public class CardInfo_121_JA_04 : CardInfo
         this.title = EnumController.Title.RayaAndTheLastDragon;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【私を怒らせないで】このキャラクターが他のキャラクター１体にチャレンジするたび、あなたの場の、ダメージを受けている他のキャラクターと同じ数のロアを得る。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_149_JA_04 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身 ： アイテム・カードを１枚捨てる（アイテム・カードを１枚捨てることであなたの《オラフ》の上にこのカードをプレイしてもよい。）\r\n 【ニンジンざんまい！】このキャラクターがクエストするたび、あなたの他の各キャラクターはこのターン、このキャラクターの(攻撃力)と同じ数だけ +１(攻撃力)される。";
     }
 }

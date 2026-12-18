@@ -22,5 +22,6 @@ public class CardInfo_070_JA_01 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "突進（このキャラクターはプレイされたターンにチャレンジできる。）\r\n【咆哮】このキャラクターをプレイしたとき、ダメージを受けている対戦相手のキャラクター全員をエグザートする。";
     }
 }

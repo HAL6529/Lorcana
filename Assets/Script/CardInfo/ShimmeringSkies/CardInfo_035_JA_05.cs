@@ -22,5 +22,6 @@ public class CardInfo_035_JA_05 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身６（６(インク)を支払うことであなたの《マレフィセント》の上にこのカードをプレイしてもよい。）\r\n 【よく聞くがいい、皆の者】このキャラクターをプレイしたとき、「対戦相手のコスト３以下の、キャラクター、アイテム、またはロケーション」を合計であなたの場の《マレフィセント》という名前のキャラクターと同じ数選び、それらのプレイヤーの手札に戻す。";
     }
 }

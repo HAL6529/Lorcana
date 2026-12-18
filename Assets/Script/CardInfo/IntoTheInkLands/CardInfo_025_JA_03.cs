@@ -22,5 +22,6 @@ public class CardInfo_025_JA_03 : CardInfo
         this.title = EnumController.Title.TheRescuers;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "キャラクター１体を選び、そのキャラクターはこのターン、支援を得る。（支援を持つキャラクターがクエストするたび、他のキャラクター１体を選び、このターン、それの(攻撃力)を選んだキャラクターの(攻撃力)に加えてもよい。）";
     }
 }

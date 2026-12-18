@@ -22,5 +22,6 @@ public class CardInfo_060_JA_05 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "カードを３枚引く。";
     }
 }

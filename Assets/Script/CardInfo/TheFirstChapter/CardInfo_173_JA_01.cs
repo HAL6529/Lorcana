@@ -22,5 +22,6 @@ public class CardInfo_173_JA_01 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【火薬を倍に！】このキャラクターをプレイしたとき、あなたの捨て札から《大砲発射！》という名前のアクション・カード１枚を手札に戻してもよい。";
     }
 }

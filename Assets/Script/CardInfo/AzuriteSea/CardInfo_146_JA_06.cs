@@ -22,5 +22,6 @@ public class CardInfo_146_JA_06 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【なんでもパクッ！】このキャラクターをプレイしたとき、対戦相手のアイテム１つを選び、エグザートする。そのアイテムはそれのプレイヤーの次のターンの始めにレディしない。\r\n 【ランチタイム】あなたのターンの間、このキャラクターは回避を得る。（このキャラクターは回避を持つキャラクターにチャレンジできる。）";
     }
 }

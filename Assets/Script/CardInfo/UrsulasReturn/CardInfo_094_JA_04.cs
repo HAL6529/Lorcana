@@ -22,5 +22,6 @@ public class CardInfo_094_JA_04 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "以下から１つを選ぶ。\r\n ・アイテム１つを選び、退場させる。\r\n ・ダメージを受けているキャラクター１体を選び、２ダメージを与える。";
     }
 }

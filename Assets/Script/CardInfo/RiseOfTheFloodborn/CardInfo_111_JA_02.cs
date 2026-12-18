@@ -22,5 +22,6 @@ public class CardInfo_111_JA_02 : CardInfo
         this.title = EnumController.Title.Cinderella;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【あなたには任せません】このキャラクターをプレイしたとき、あなたより多くのロアを持つ各対戦相手はロアを１つ失う。";
     }
 }

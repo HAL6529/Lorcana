@@ -22,5 +22,6 @@ public class CardInfo_109_JA_07 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【荒事のお誘い】このターンに対戦相手のキャラクターがダメージを受けていたなら、このキャラクターをプレイするコストの支払いは２(インク)減る。\r\n 耐久 +１（このキャラクターに与えられるダメージは１減る。）\r\n 【俺ァ甘くなったわけじゃねェ！】あなたが歌ではないアクションをプレイするたび、キャラクター１体を選び、１ダメージを与えてもよい。";
     }
 }

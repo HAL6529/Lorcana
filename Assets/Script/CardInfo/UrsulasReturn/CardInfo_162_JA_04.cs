@@ -22,5 +22,6 @@ public class CardInfo_162_JA_04 : CardInfo
         this.title = EnumController.Title.ThePrincessAndTheFrog;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "合唱８（あなたやあなたのチームメイトのキャラクターをコストの合計が８以上になるように好きな数(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n あなたのデッキの上からカードを７枚見る。そのうち２枚を手札に加える。残りを好きな順番でデッキの一番下に置く。";
     }
 }

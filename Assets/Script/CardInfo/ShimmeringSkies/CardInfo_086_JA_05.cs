@@ -22,5 +22,6 @@ public class CardInfo_086_JA_05 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【モーったいない！】このキャラクターをプレイしたとき、２(インク)を支払うことでアイテム１つを選び、退場させてもよい。";
     }
 }

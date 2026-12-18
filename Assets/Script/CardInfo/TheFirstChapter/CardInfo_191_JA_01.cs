@@ -22,5 +22,6 @@ public class CardInfo_191_JA_01 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【アイアイ、船長！】あなたの場にキャプテン・キャラクターがいる間、このキャラクターは+１(ロア値)される。";
     }
 }

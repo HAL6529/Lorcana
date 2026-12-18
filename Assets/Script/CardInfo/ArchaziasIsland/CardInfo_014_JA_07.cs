@@ -22,5 +22,6 @@ public class CardInfo_014_JA_07 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "歌声５（このキャラクターは歌を歌う際にコスト５として扱う。）\r\n 【すてきな夢】あなたがキャラクター１体から１ダメージ以上取り除くたび、このキャラクターをレディする。これはこのターン、クエストとチャレンジができない。";
     }
 }

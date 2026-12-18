@@ -22,5 +22,6 @@ public class CardInfo_124_JA_07 : CardInfo
         this.title = EnumController.Title.BrotherBear;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "暴勇（このキャラクターはクエストできず、可能ならチャレンジする。）\r\n 耐久 +２（このキャラクターに与えられるダメージは２減る。）";
     }
 }

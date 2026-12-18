@@ -22,5 +22,6 @@ public class CardInfo_193_JA_04 : CardInfo
         this.title = EnumController.Title.RayaAndTheLastDragon;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "果敢+２（このキャラクターはチャレンジしている間、+２(攻撃力)される。）\r\n 耐久 +２（このキャラクターに与えられるダメージは２減る。）\r\n 【頑張ってたよ】あなたのターンの間、このキャラクターがチャレンジ中に他のキャラクター１体を退場させるたび、カードを１枚引いてもよい。";
     }
 }

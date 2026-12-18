@@ -22,5 +22,6 @@ public class CardInfo_159_JA_05 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "変身５（５(インク)を支払うことであなたの《マーリン》の上にこのカードをプレイしてもよい。）\r\n 【磨き抜かれた頭脳】このキャラクターをプレイしたとき、それに変身を使ったなら、「あなたのデッキからカード１枚を探して手札に加え、その後デッキをシャッフルする。」をしてもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_068_JA_05 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【本に夢中】ここにいるキャラクター１体が退場するたび、カードを１枚引いてもよい。";
     }
 }

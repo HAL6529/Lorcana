@@ -22,5 +22,6 @@ public class CardInfo_168_JA_01 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【サインして！】(エグザード)：あなたの手札１枚をインクウェルに裏向きで置く。（インクウェル・シンボルは必要とされない。）";
     }
 }

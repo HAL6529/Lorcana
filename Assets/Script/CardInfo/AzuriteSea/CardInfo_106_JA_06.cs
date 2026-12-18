@@ -22,5 +22,6 @@ public class CardInfo_106_JA_06 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【ちょっとくらいいいでしょ？】このキャラクターがクエストするたび、各対戦相手はロアを１つ失う。";
     }
 }

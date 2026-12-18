@@ -22,5 +22,6 @@ public class CardInfo_013_JA_04 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【得意料理】このキャラクターをプレイしたとき、キャラクター１体を選び、２ダメージまで取り除いてもよい。この方法でダメージを取り除いたなら、カードを１枚引いてもよい。";
     }
 }

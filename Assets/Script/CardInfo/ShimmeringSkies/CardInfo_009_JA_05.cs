@@ -22,5 +22,6 @@ public class CardInfo_009_JA_05 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【走るにはカネがいる】このキャラクターがクエストするたび、対戦相手のキャラクター１体を選び、あなたの次のターンの始めまで、-１(攻撃力)する。";
     }
 }

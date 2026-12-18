@@ -22,5 +22,6 @@ public class CardInfo_136_JA_04 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【強健なる精神】 １(インク)： ここにいるキャラクター１体を選び、このターン、+１(攻撃力)する。";
     }
 }

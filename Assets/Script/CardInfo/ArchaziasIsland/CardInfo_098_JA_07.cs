@@ -22,5 +22,6 @@ public class CardInfo_098_JA_07 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【手に汗アヒルアクション】このキャラクターがチャレンジされるたび、あなたの捨て札から歌・カードではないアクション・カード１枚を手札に戻してもよい。";
     }
 }

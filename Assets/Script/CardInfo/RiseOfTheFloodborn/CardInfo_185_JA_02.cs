@@ -22,5 +22,6 @@ public class CardInfo_185_JA_02 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "耐久+１（このキャラクターに与えられるダメージは１減る。）\r\n 【スカウトリーダー】あなたのターンの間、このキャラクターがチャレンジ中に他のキャラクター１体を退場させるたび、キャラクター１体を選び、２ダメージを与えてもよい。";
     }
 }

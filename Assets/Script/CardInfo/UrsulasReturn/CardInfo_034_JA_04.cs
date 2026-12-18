@@ -22,5 +22,6 @@ public class CardInfo_034_JA_04 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【魂の救出】ここにいるキャラクター１体がクエストするたび、３を支払うことであなたの捨て札からキャラクター・カード１枚を手札に戻してもよい。";
     }
 }

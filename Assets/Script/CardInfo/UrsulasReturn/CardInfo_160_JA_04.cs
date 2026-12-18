@@ -22,5 +22,6 @@ public class CardInfo_160_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【海の若大将】あなたのターンの間、このキャラクターは回避を得る。（このキャラクターは回避を持つキャラクターにチャレンジできる。）\r\n 【アトランティカの守護者】あなたのロケーション１つが退場するたび、そのカードをあなたのインクウェルにエグザートかつ裏向きで置いてもよい。";
     }
 }

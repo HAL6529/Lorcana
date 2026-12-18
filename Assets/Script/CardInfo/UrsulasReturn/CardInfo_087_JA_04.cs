@@ -22,5 +22,6 @@ public class CardInfo_087_JA_04 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身６（６(インク)を支払うことであなたの《フィリップ王子》の上にこのカードをプレイしてもよい。）\r\n 回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【真実の剣よ空を宙べ】このキャラクターをプレイしたとき、ダメージを受けている対戦相手のキャラクター全員を退場させる。";
     }
 }

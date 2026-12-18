@@ -22,5 +22,6 @@ public class CardInfo_216_JA_05 : CardInfo
         this.title = EnumController.Title.TheGreatMouseDetective;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【はみ出し者のどんちゃん騒ぎ】ここにダメージを受けているキャラクターがいる間、このロケーションは+２(ロア値)される。";
     }
 }

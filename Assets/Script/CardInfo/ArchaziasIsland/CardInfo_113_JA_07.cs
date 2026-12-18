@@ -22,5 +22,6 @@ public class CardInfo_113_JA_07 : CardInfo
         this.title = EnumController.Title.Cinderella;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【何よこれ！】このキャラクターがチャレンジされるたび、チャレンジしたプレイヤーはカードを１枚選んで捨てる。";
     }
 }

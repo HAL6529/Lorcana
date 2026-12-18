@@ -22,5 +22,6 @@ public class CardInfo_058_JA_03 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【我が眠りを妨げるものは誰だ？】このキャラクターはロケーションにいないかぎり、チャレンジとクエストができない。";
     }
 }

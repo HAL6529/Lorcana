@@ -10,7 +10,7 @@ public class CardInfo_025_JA_01 : CardInfo
         this.inkCost = 2;
         this.availableInk = true;
         this.cardName1 = "BE OUR GUEST";
-        this.cardName2 = "";
+        this.cardName2 = "ビー・アワー・ゲスト";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_025_JA_01 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "（コスト２以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n　あなたのデッキの上からカードを４枚見る。キャラクター・カードを１枚公開し手札に加えてもよい。残りを好きな順番でデッキの一番下に置く。";
     }
 }

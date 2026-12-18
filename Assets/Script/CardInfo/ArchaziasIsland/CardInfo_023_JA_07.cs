@@ -22,5 +22,6 @@ public class CardInfo_023_JA_07 : CardInfo
         this.title = EnumController.Title.Bolt;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "子犬変身３（３(インク)を支払うことであなたの子犬・キャラクターの上にこのカードをプレイしてもよい。）\r\n 護衛（このキャラクターをエグザートで場に出してもよい。あなたのキャラクターにチャレンジする対戦相手のキャラクターは、可能なら護衛を持つキャラクターを選ぶ。）";
     }
 }

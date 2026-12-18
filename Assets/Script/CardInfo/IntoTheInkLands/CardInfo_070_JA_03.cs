@@ -22,5 +22,6 @@ public class CardInfo_070_JA_03 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【不幸せな魂】このキャラクターがチャレンジされるたび、各対戦相手はカードを１枚選んで捨てる。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_085_JA_06 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【何食わぬ顔】このキャラクターはエグザートで場に出る。\r\n 【ジョーダンも通じないのかい？】このキャラクターがエグザートしている間、各対戦相手はこのターンに自分のキャラクターがチャレンジしていないかぎり、ロアを得られない。";
     }
 }

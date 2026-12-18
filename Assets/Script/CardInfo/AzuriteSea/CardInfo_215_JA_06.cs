@@ -22,5 +22,6 @@ public class CardInfo_215_JA_06 : CardInfo
         this.title = EnumController.Title.WinnieThePooh;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【船長サマが話すぞ！】あなたがアクションをプレイするたび、このキャラクターはこのターン、+１(攻撃力)と +１(ロア値)される。";
     }
 }

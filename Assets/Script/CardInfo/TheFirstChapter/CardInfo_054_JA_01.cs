@@ -22,5 +22,6 @@ public class CardInfo_054_JA_01 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "突進（このキャラクターはプレイされたターンにチャレンジできる。）";
     }
 }

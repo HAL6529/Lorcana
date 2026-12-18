@@ -22,5 +22,6 @@ public class CardInfo_047_JA_01 : CardInfo
         this.title = EnumController.Title.Fantasia;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【おそうじ】このキャラクターをプレイしたとき、いずれかの捨て札からカード１枚をそのプレイヤーのデッキに加えてシャッフルしてもよい。";
     }
 }

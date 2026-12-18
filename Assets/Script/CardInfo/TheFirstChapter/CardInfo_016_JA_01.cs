@@ -22,5 +22,6 @@ public class CardInfo_016_JA_01 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【英雄の心】このキャラクターがチャレンジしてこれが退場したとき、チャレンジされたキャラクターを退場させてもよい。";
     }
 }

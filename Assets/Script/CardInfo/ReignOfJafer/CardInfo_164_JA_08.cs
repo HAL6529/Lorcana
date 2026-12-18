@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_164_JA_08 : CardInfo
         this.cardNo = "164_JA_08";
         this.inkCost = 2;
         this.availableInk = true;
-        this.cardName1 = "ã‚¢ãƒ‡ãƒ¬ãƒ¼ãƒ‰ãƒ»ãƒœãƒ³ãƒ•ã‚¡ãƒŸãƒ¼ãƒ¦";
-        this.cardName2 = "èŠ¸è¡“ã®å¾Œæ´è€…";
+        this.cardName1 = "ƒAƒfƒŒ[ƒhEƒ{ƒ“ƒtƒ@ƒ~[ƒ†";
+        this.cardName2 = "Œ|p‚ÌŒã‰‡Ò";
         this.power = 2;
         this.toughness = 3;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_164_JA_08 : CardInfo
         this.title = EnumController.Title.TheAristocats;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "";
     }
 }

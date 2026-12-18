@@ -22,5 +22,6 @@ public class CardInfo_050_JA_07 : CardInfo
         this.title = EnumController.Title.Fantasia;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【真夜中の宴】このキャラクターをプレイしたとき、各対戦相手はレディしている自分のキャラクター１体を選び、エグザートする。それらのキャラクターはそれらのプレイヤーの次のターンの始めにレディしない。";
     }
 }

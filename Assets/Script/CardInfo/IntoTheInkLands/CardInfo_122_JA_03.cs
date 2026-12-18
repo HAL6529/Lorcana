@@ -22,5 +22,6 @@ public class CardInfo_122_JA_03 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【狂暴】このキャラクターはダメージを受けている間、+３(攻撃力)される。";
     }
 }

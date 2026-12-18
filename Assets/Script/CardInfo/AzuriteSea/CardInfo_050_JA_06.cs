@@ -22,5 +22,6 @@ public class CardInfo_050_JA_06 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "突進（このキャラクターはプレイされたターンにチャレンジできる。）";
     }
 }

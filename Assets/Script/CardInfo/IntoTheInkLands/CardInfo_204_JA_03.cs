@@ -22,5 +22,6 @@ public class CardInfo_204_JA_03 : CardInfo
         this.title = EnumController.Title.ThePrincessAndTheFrog;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【案内するよ君らのため】ここにいるキャラクター１体がクエストするたび、「カードを１枚引き、その後カードを１枚選んで捨てる。」をしてもよい。";
     }
 }

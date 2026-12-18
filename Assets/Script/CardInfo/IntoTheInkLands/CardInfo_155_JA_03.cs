@@ -22,5 +22,6 @@ public class CardInfo_155_JA_03 : CardInfo
         this.title = EnumController.Title.DuckTales;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【宝探し名人】このキャラクターがクエストするたび、このターン、あなたが次にアイテムをプレイするコストの支払いは１(インク)減る。";
     }
 }

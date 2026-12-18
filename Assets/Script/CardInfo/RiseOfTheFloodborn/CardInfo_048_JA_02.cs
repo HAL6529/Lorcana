@@ -22,5 +22,6 @@ public class CardInfo_048_JA_02 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身３（３(インク)を支払うことでこのカードをあなたの《マダム・ミム》の上にプレイしてもよい。）\r\n 【怖いこと、私は好き】（エグザード）： コスト４以下のキャラクター１枚をコストを支払わずにプレイする。そのキャラクターは突進を得る。このターン終了時、それを退場させる。（突進を持つキャラクターはプレイされたターンにチャレンジできる。）";
     }
 }

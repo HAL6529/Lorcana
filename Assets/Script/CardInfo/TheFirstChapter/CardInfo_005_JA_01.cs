@@ -22,5 +22,7 @@ public class CardInfo_005_JA_01 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身６（６(インク)を支払うことでこのカードをあなたの《ハデス》の上にプレイしてもよい。）\r\n【腹黒い陰謀】 このキャラクターはあなたの場の他のヴィランズ・キャラクターと同じ数だけ+１(ロア値)される。";
+
     }
 }

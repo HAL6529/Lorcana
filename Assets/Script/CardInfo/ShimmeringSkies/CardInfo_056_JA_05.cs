@@ -22,5 +22,6 @@ public class CardInfo_056_JA_05 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【増大する力】このキャラクターをプレイしたとき、各対戦相手はレディしている自分のキャラクター１体を選び、エグザートする。";
     }
 }

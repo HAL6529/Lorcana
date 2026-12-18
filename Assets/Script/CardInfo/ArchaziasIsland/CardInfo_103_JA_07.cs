@@ -22,5 +22,6 @@ public class CardInfo_103_JA_07 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【もう一つ聞いてきなよ】このキャラクターがクエストするたび、ダメージを受けているキャラクター１体を選び、そのキャラクターのプレイヤーの手札に戻してもよい。";
     }
 }

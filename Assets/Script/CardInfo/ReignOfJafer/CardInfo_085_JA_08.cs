@@ -1,4 +1,4 @@
-Ôªøusing System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_085_JA_08 : CardInfo
         this.cardNo = "085_JA_08";
         this.inkCost = 3;
         this.availableInk = true;
-        this.cardName1 = "„Éü„Çª„Çπ„Éª„Éë„ÉÉ„Ç´„Éº„Éâ";
-        this.cardName2 = "ÈÄö‰ø°Â£´";
+        this.cardName1 = "É~ÉZÉXÅEÉpÉbÉJÅ[Éh";
+        this.cardName2 = "í êMém";
         this.power = 3;
         this.toughness = 4;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_085_JA_08 : CardInfo
         this.title = EnumController.Title.AtlantisTheLostEmpire;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "";
     }
 }

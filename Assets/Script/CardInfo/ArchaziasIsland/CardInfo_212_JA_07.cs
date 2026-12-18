@@ -22,5 +22,6 @@ public class CardInfo_212_JA_07 : CardInfo
         this.title = EnumController.Title.LadyAndTheTramp;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【どうした、お嬢ちゃん？】あなたの場に《レディ》という名前のキャラクターがいるなら、このキャラクターをプレイするコストの支払いは１(インク)減る。\r\n 【冗談言ってる時じゃないぞ】このキャラクターをプレイしたとき、あなたのキャラクター１体を選び、このターン、あなたの場の他のキャラクターと同じ数だけ +１(インク)する。";
     }
 }

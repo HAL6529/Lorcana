@@ -22,5 +22,6 @@ public class CardInfo_186_JA_07 : CardInfo
         this.title = EnumController.Title.RayaAndTheLastDragon;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【大いなる目的】あなたのターンの間、あなたのインクウェルにカード１枚が置かれるたび、このキャラクターはあなたの次のターンの始めまで、耐久+１を得る。（耐久+１を持つキャラクターに与えられるダメージは１減る。）";
     }
 }

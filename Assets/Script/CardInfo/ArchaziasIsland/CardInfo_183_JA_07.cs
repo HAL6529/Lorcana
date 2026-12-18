@@ -22,5 +22,6 @@ public class CardInfo_183_JA_07 : CardInfo
         this.title = EnumController.Title.AtlantisTheLostEmpire;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "果敢+３（このキャラクターはチャレンジしている間、+３(攻撃力)される。）\r\n 【高速の超反応】あなたのターンの間、このキャラクターは回避を得る。（このキャラクターは回避を持つキャラクターにチャレンジできる。）";
     }
 }

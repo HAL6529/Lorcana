@@ -22,5 +22,6 @@ public class CardInfo_134_JA_05 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【ルビーの光】(エグザード)：キャラクター１体を選び、このターン、+１(攻撃力)する。";
     }
 }

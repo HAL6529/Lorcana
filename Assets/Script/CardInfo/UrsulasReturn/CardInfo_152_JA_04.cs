@@ -22,5 +22,6 @@ public class CardInfo_152_JA_04 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "支援（このキャラクターがクエストするたび、他のキャラクター１体を選び、このターン、これの(攻撃力)をそれの(攻撃力)に加えてもよい。）\r\n 【最大の防御】あなたのキャラクター１体が支援で選ばれるたび、そのキャラクターはこのターン、耐久 +１を得る。（耐久 +１を持つキャラクターに与えられるダメージは１減る。）";
     }
 }

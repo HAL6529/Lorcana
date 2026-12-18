@@ -22,5 +22,6 @@ public class CardInfo_136_JA_03 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【これが我々の船】ここにいるキャラクターは回避を得る。（回避を持つキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【せっせと働けよ】ここにあなたのキャラクターがいるなら、あなたがあなたのキャラクターをここに移動させるコストの支払いは２(インク)減る。";
     }
 }

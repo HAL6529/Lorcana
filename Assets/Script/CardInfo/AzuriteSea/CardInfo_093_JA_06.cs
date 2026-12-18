@@ -22,5 +22,6 @@ public class CardInfo_093_JA_06 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "Še‘Îí‘Šè‚ÍèD‚ğ‚·‚×‚ÄÌ‚Ä‚éB";
     }
 }

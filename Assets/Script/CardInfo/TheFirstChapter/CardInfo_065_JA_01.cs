@@ -10,7 +10,7 @@ public class CardInfo_065_JA_01 : CardInfo
         this.inkCost = 1;
         this.availableInk = true;
         this.cardName1 = "REFLECTION";
-        this.cardName2 = "";
+        this.cardName2 = "リフレクション";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_065_JA_01 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "（コスト１以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n　あなたのデッキの上からカードを３枚見る。それらを好きな順番でデッキの一番上に置く。";
     }
 }

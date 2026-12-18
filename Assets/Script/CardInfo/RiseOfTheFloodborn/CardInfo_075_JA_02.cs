@@ -22,5 +22,6 @@ public class CardInfo_075_JA_02 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身５（５(インク)を支払うことでこのカードをあなたの《チェシャ猫》の上にプレイしてもよい。）\r\n 回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【ヤバヤバなニヤニヤ】(エグザード)： ダメージを受けているキャラクター１体を選び、退場させる。";
     }
 }

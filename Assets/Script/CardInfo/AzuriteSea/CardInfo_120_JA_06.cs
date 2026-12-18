@@ -22,5 +22,6 @@ public class CardInfo_120_JA_06 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【島が見えたわ！】あなたの各ターンに一度、あなたのインクウェルにカード１枚が置かれるたび、あなたの捨て札からロケーション・カード１枚を手札に戻してもよい。";
     }
 }

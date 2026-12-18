@@ -22,5 +22,6 @@ public class CardInfo_149_JA_05 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【お払い箱】このキャラクターをプレイしたとき、アイテム１つかロケーション１つを選び、それのプレイヤーのインクウェルにエグザートかつ裏向きで置いてもよい。\r\n 【招待客のみ】４(インク)：あなたの他のキャラクター全員はあなたの次のターンの始めまで、耐久 +１を得る。（耐久 +１を持つキャラクターに与えられるダメージは１減る。）";
     }
 }

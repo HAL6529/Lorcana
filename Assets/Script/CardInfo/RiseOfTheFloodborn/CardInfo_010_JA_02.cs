@@ -22,5 +22,6 @@ public class CardInfo_010_JA_02 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【悪いことが起こるぞ】あなたの他の７人のこびと・キャラクターは+１(攻撃力)される。";
     }
 }

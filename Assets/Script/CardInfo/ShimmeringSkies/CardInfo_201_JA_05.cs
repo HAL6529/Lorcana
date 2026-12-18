@@ -22,5 +22,6 @@ public class CardInfo_201_JA_05 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【精巧な造り】(エグザード)：キャラクター１体を選び、そのキャラクターはあなたの次のターンの始めまで、耐久+２を得る。（耐久+２を持つキャラクターに与えられるダメージは２減る。）";
     }
 }

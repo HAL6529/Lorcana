@@ -22,5 +22,6 @@ public class CardInfo_116_JA_02 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【なんてことしてくれたの！】このキャラクターは３ダメージを負って場に出る。";
     }
 }

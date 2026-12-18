@@ -22,5 +22,6 @@ public class CardInfo_012_JA_02 : CardInfo
         this.title = EnumController.Title.TheJungleBook;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【腹を割って話すとしよう】他のキャラクター１体が退場するたび、このキャラクターから２ダメージまで取り除いてもよい。";
     }
 }

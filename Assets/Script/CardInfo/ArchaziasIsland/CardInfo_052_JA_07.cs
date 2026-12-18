@@ -22,5 +22,6 @@ public class CardInfo_052_JA_07 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【ちょおっと苦いぞ】このキャラクターをプレイしたとき、あなたの他のキャラクター１体を選び、２ダメージを与えることでコスト３以下のキャラクター１体を選び、退場させてもよい。";
     }
 }

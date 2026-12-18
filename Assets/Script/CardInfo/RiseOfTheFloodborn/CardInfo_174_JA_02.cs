@@ -22,5 +22,6 @@ public class CardInfo_174_JA_02 : CardInfo
         this.title = EnumController.Title.RayaAndTheLastDragon;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【道は二つだ】このキャラクターをプレイしたとき、アイテム１つを選び、退場させてもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_109_JA_05 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【王よ、永遠に幸あれ】このキャラクターをプレイしたとき、《ムファサ》という名前のキャラクター１体を選び、退場させてもよい。";
     }
 }

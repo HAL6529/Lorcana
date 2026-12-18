@@ -22,5 +22,6 @@ public class CardInfo_107_JA_03 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【考えなしにうろうろ】各ターンに一度、このキャラクターがロケーションに移動したとき、各対戦相手はロアを１つ失う。";
     }
 }

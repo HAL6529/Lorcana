@@ -22,5 +22,6 @@ public class CardInfo_015_JA_03 : CardInfo
         this.title = EnumController.Title.OneHundredAndOneDalmatians;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【おいで、子どもたち】このキャラクターをプレイしたとき、またはこれがクエストするたび、あなたの捨て札からコスト２以下のキャラクター１枚をコストを支払わずにプレイしてもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_206_JA_02 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "変身４（４(インク)を支払うことでこのカードをあなたの《白雪姫》の上にプレイしてもよい。）\r\n 【願いは叶うはず】このキャラクターがクエストするたび、あなたの捨て札からキャラクター・カード１枚を手札に戻してもよい。";
     }
 }

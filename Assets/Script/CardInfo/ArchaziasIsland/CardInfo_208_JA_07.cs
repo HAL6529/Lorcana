@@ -22,5 +22,6 @@ public class CardInfo_208_JA_07 : CardInfo
         this.title = EnumController.Title.Cinderella;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【完璧な一足】《ガラスの靴》はデッキに２枚までしか入れられない。\r\n 【国中の娘に試させよ】このアイテムを退場させる，あなたのプリンス・キャラクター１体を(エグザード)する ： あなたのデッキからプリンセス・キャラクター・カード１枚を探してプレイヤー全員に公開する。それを手札に加え、デッキをシャッフルする。";
     }
 }

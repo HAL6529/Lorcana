@@ -22,5 +22,6 @@ public class CardInfo_013_JA_07 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 歌声５（このキャラクターは歌を歌う際にコスト５として扱う。）";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_076_JA_07 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【さらなる学び】対戦相手がアクションか能力でこのキャラクターを選ぶたび、あなたはカードを１枚引いてもよい。";
     }
 }

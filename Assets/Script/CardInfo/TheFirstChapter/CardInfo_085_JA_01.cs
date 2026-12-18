@@ -22,5 +22,6 @@ public class CardInfo_085_JA_01 : CardInfo
         this.title = EnumController.Title.Cinderella;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【またやるのよ！】このキャラクターをプレイしたとき、あなたの捨て札からアクション・カード１枚を手札に戻してもよい。";
     }
 }

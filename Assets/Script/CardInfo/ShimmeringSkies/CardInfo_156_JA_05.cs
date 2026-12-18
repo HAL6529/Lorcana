@@ -22,5 +22,6 @@ public class CardInfo_156_JA_05 : CardInfo
         this.title = EnumController.Title.BrotherBear;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【弟たちを導いておやり】このキャラクターをプレイしたとき、キャラクター１体かロケーション１つを選び、１ダメージまで取り除いてもよい。";
     }
 }

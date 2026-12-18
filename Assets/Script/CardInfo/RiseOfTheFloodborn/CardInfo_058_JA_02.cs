@@ -22,5 +22,6 @@ public class CardInfo_058_JA_02 : CardInfo
         this.title = EnumController.Title.Pinocchio;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【嘘つき】このキャラクターをプレイしたとき、対戦相手のキャラクター１体を選び、エグザートしてもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_102_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【希望を捨てよ】ここにエグザートしているキャラクターがいる間、対戦相手のキャラクターは-１(ロア値)される。";
     }
 }

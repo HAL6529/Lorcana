@@ -22,5 +22,6 @@ public class CardInfo_071_JA_01 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【落とし物かニャ？】このキャラクターがチャレンジされて退場したとき、チャレンジしたキャラクターを退場させる。";
     }
 }

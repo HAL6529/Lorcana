@@ -22,5 +22,6 @@ public class CardInfo_019_JA_02 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身３（３(インク)を支払うことでこのカードをあなたの《ラプンツェル》の上にプレイしてもよい。）\r\n 【黄金に輝く花】あなたが自分のキャラクター１体から１ダメージ以上取り除くたび、カードを１枚引いてもよい。";
     }
 }

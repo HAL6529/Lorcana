@@ -22,5 +22,6 @@ public class CardInfo_122_JA_14 : CardInfo
         this.title = EnumController.Title.LadyAndTheTramp;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【追っ駆け】このキャラクターをプレイしたとき、以下から１つを選ぶ。\r\n • １(攻撃力)以下のキャラクター１体を選び、エグザートする。\r\n • このキャラクターはこのターン、突進を得る。（突進を持つキャラクターはプレイされたターンにチャレンジできる。）";
     }
 }

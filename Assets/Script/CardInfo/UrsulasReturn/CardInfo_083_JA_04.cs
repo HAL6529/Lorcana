@@ -22,5 +22,6 @@ public class CardInfo_083_JA_04 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《ペガサス》の上にこのカードをプレイしてもよい。）\r\n 回避（回避を持つキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【乗って！】このキャラクターをプレイしたとき、それに変身を使ったなら、あなたのキャラクター全員はあなたの次のターンの始めまで、回避を得る。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_053_JA_05 : CardInfo
         this.title = EnumController.Title.DuckTales;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【槍たい放題】対戦相手のターンの間、効果によってあなたが自分の手札からカードを１枚以上捨てるなら、あなたはカードを捨てない。";
     }
 }

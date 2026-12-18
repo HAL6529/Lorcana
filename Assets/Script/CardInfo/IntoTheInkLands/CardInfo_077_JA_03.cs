@@ -22,5 +22,6 @@ public class CardInfo_077_JA_03 : CardInfo
         this.title = EnumController.Title.TaleSpin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【スカイサーフィン】このキャラクターをプレイしたとき、対戦相手の２(攻撃力)以下のキャラクター１体を選び、そのキャラクターのプレイヤーの手札に戻してもよい。";
     }
 }

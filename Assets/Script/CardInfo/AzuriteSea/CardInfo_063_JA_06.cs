@@ -22,5 +22,6 @@ public class CardInfo_063_JA_06 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "キャラクター１体を選び、エグザートする。その後、カードを１枚選んで捨ててもよい。そうしたなら、そのキャラクターはそれのプレイヤーの次のターンの始めにレディしない。";
     }
 }

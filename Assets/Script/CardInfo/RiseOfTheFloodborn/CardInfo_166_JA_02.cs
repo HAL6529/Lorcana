@@ -22,5 +22,6 @@ public class CardInfo_166_JA_02 : CardInfo
         this.title = EnumController.Title.RayaAndTheLastDragon;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【慎重な狙い】(エグザード)，２(インク)： キャラクター１体を選び、このターン、-２(攻撃力)する。\r\n 【下がってて！】(エグザード) ，このアイテムを退場させる ： ドラゴン・キャラクター１体を選び、退場させる。";
     }
 }

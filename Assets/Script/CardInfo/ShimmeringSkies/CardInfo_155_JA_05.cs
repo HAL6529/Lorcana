@@ -22,5 +22,6 @@ public class CardInfo_155_JA_05 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【不可解な謎】このキャラクターをプレイしたとき、あなたのデッキの一番上のカードをインクウェルにエグザートかつ裏向きで置いてもよい。";
     }
 }

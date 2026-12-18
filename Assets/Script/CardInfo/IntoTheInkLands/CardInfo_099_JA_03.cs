@@ -22,5 +22,6 @@ public class CardInfo_099_JA_03 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【効率的エネルギー】(エグザード)： このターン、あなたが次にアクションをプレイするコストの支払いは２(インク)減る。\r\n　【開封】２(インク)，このアイテムを退場させる ： カードを２枚引き、その後カードを１枚選んで捨てる。";
     }
 }

@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -10,7 +10,7 @@ public class CardInfo_222_JA_09 : CardInfo
         this.inkCost = 3;
         this.availableInk = false;
         this.cardName1 = "One Last Hope";
-        this.cardName2 = "æœ€å¾Œã®å¤¢";
+        this.cardName2 = "ÅŒã‚Ì–²";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_222_JA_09 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Epic;
+        this.cardText = "iƒRƒXƒg‚RˆÈã‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í(ƒGƒOƒU[ƒh)‚·‚é‚±‚Æ‚Å‚±‚Ì‰Ì‚ğƒRƒXƒg‚ğx•¥‚í‚¸‚É‰Ì‚¦‚éBj\r\n ƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ğ‘I‚ÑA‚»‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í‚ ‚È‚½‚ÌŸ‚Ìƒ^[ƒ“‚Ìn‚ß‚Ü‚ÅA‘Ï‹v +‚Q‚ğ“¾‚éBƒq[ƒ[EƒLƒƒƒ‰ƒNƒ^[‚ª‘I‚Î‚ê‚½‚È‚çA‚»‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í‚±‚Ìƒ^[ƒ“AƒŒƒfƒB‚µ‚Ä‚¢‚éƒLƒƒƒ‰ƒNƒ^[‚Éƒ`ƒƒƒŒƒ“ƒW‚Å‚«‚éBi‘Ï‹v +‚Q‚ğ‚ÂƒLƒƒƒ‰ƒNƒ^[‚É—^‚¦‚ç‚ê‚éƒ_ƒ[ƒW‚Í‚QŒ¸‚éBj";
     }
 }

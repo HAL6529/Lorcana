@@ -22,5 +22,6 @@ public class CardInfo_011_JA_06 : CardInfo
         this.title = EnumController.Title.Zootopia;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【お前もガゼルが好きなのか？】あなたの場に《ガゼル》という名前のキャラクターがいる間、このキャラクターは歌声６を得る。（このキャラクターは歌を歌う際にコスト６として扱う。）";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_119_JA_06 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身２（２(インク)を支払うことであなたの《アラジン》の上にこのカードをプレイしてもよい。）\r\n 【みんな、訓練を思い出せ！】このキャラクターをプレイしたとき、あなたのキャラクター全員はこのターン、+２(攻撃力)される。";
     }
 }

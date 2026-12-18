@@ -22,5 +22,6 @@ public class CardInfo_215_JA_05 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【これこそ吾輩の晴れの舞台】このキャラクターがクエストするたび、あなたのデッキの上からカードを４枚見る。コスト６以下のアクション・カードを１枚公開しコストを支払わずにプレイしてもよい。残りを捨て札に置く。";
     }
 }

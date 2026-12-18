@@ -22,5 +22,6 @@ public class CardInfo_097_JA_07 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【革新】あなたがキャラクターを変身を使ってプレイするコストの支払いは１(インク)減る。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_112_JA_01 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【そそっかしいそそのかし】このキャラクターをプレイしたとき、キャラクター１体を選び、レディする。そのキャラクターはこのターン、クエストできない。";
     }
 }

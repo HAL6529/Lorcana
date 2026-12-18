@@ -22,5 +22,6 @@ public class CardInfo_097_JA_02 : CardInfo
         this.title = EnumController.Title.WinnieThePooh;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "あなたのキャラクター１体を選び、手札に戻すことで他のキャラクター１体を選び、そのキャラクターのプレイヤーの手札に戻す。";
     }
 }

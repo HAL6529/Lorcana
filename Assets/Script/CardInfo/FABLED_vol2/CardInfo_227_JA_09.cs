@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_227_JA_09 : CardInfo
         this.cardNo = "227_JA_09";
         this.inkCost = 5;
         this.availableInk = true;
-        this.cardName1 = "ãã¾ã®ãƒ—ãƒ¼ã•ã‚“";
-        this.cardName2 = "ã¯ã¡ã¿ã¤ã®é­”æ³•ä½¿ã„";
+        this.cardName1 = "‚­‚Ü‚Ìƒv[‚³‚ñ";
+        this.cardName2 = "‚Í‚¿‚İ‚Â‚Ì–‚–@g‚¢";
         this.power = 5;
         this.toughness = 5;
         this.lore = 2;
@@ -22,5 +22,6 @@ public class CardInfo_227_JA_09 : CardInfo
         this.title = EnumController.Title.WinnieThePooh;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "";
     }
 }

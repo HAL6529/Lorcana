@@ -22,5 +22,6 @@ public class CardInfo_100_JA_07 : CardInfo
         this.title = EnumController.Title.LadyAndTheTramp;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【犬の生きかた】あなたの場に《トランプ》という名前のキャラクターがいる間、このキャラクターは+１(ロア値)される。";
     }
 }

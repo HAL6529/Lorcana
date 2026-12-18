@@ -22,5 +22,6 @@ public class CardInfo_063_JA_03 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "（コスト３以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n あなたのデッキの上からカードを５枚見る。そのうち好きな枚数を好きな順番でデッキの一番上に、残りを好きな順番で一番下に置く。ロアを１つ得る。";
     }
 }

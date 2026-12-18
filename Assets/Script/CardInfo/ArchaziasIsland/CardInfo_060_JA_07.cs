@@ -22,5 +22,6 @@ public class CardInfo_060_JA_07 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【ドバァン！】このキャラクターがチャレンジ中に退場したとき、カードを１枚引いてもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_037_JA_03 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【オーロラを探せ】あなたが《マレフィセント》という名前のキャラクターをプレイするたび、あなたのデッキの一番上のカードを見てもよい。それをデッキの一番上か一番下に置く。";
     }
 }

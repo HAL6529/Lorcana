@@ -22,5 +22,6 @@ public class CardInfo_064_JA_03 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【善か悪か】このアイテムを退場させる ： あなたの場に《ジャファー》という名前のキャラクターがいるなら、カードを２枚引く。あなたの場に《ジーニー》という名前のキャラクターがいるなら、コスト４以下のキャラクター１体を選び、そのキャラクターのプレイヤーの手札に戻す。";
     }
 }

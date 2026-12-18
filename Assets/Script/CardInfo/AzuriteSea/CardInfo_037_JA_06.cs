@@ -9,7 +9,7 @@ public class CardInfo_037_JA_06 : CardInfo
         this.cardNo = "037_JA_06";
         this.inkCost = 2;
         this.availableInk = true;
-        this.cardName1 = "+";
+        this.cardName1 = "マダム・ミム";
         this.cardName2 = "小さくもなれる魔女";
         this.power = 0;
         this.toughness = 3;
@@ -22,5 +22,6 @@ public class CardInfo_037_JA_06 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "果敢+１（果敢+１を持つキャラクターはチャレンジしている間、+１(攻撃力)される。）\r\n 【ジム・ザバリム・ビンム！】あなたの他のキャラクターは果敢 +１を得る。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_023_JA_06 : CardInfo
         this.title = EnumController.Title.WinnieThePooh;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【ぼくも海賊だよ！】このキャラクターをプレイしたとき、キャラクター１体を選び、あなたの次のターンの始めまで、-２(攻撃力)してもよい。";
     }
 }

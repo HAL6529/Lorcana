@@ -22,5 +22,6 @@ public class CardInfo_067_JA_03 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【鏡よ鏡】あなたのターン開始時、ここにいるあなたのキャラクターと同じ数のカードを引いてもよい。";
     }
 }

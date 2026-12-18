@@ -22,5 +22,6 @@ public class CardInfo_183_JA_03 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【ドキドキ洞窟探検】このキャラクターはロケーションにいる間、+２(攻撃力)される。";
     }
 }

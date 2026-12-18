@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_057_JA_13 : CardInfo
         this.cardNo = "057_JA_13";
         this.inkCost = 2;
         this.availableInk = true;
-        this.cardName1 = "ãƒ¢ãƒ¼ãƒ•";
-        this.cardName2 = "ãƒ¢ãƒãƒãƒã“ãã†";
+        this.cardName1 = "ƒ‚[ƒt";
+        this.cardName2 = "ƒ‚ƒmƒ}ƒl‚±‚¼‚¤";
         this.power = 1;
         this.toughness = 2;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_057_JA_13 : CardInfo
         this.title = EnumController.Title.TreasurePlanet;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "y‚·‚²‚¢‹[‘Ô”\—Íz‚ ‚È‚½‚Í‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚Ìã‚É‚Ç‚ÌƒLƒƒƒ‰ƒNƒ^[‚Å‚à•Ïg‚³‚¹‚é‚±‚Æ‚ª‚Å‚«‚éBi‚±‚ê‚É‚Í‚ ‚ç‚ä‚éí—Ş‚Ì•Ïg‚ªŠÜ‚Ü‚ê‚éBj";
     }
 }

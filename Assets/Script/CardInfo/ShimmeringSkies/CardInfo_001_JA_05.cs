@@ -22,5 +22,6 @@ public class CardInfo_001_JA_05 : CardInfo
         this.title = EnumController.Title.BrotherBear;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【僕は旅をしてる】対戦相手のターンの間、あなたはロアを失わない。";
     }
 }

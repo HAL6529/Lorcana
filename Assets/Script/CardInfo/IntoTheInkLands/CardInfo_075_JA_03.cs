@@ -22,5 +22,6 @@ public class CardInfo_075_JA_03 : CardInfo
         this.title = EnumController.Title.AtlantisTheLostEmpire;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【悪く思わないで】このキャラクターがチャレンジされて退場したとき、チャレンジしたキャラクターを退場させる。";
     }
 }

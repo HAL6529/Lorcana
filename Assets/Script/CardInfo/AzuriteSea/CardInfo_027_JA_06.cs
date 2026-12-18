@@ -22,5 +22,6 @@ public class CardInfo_027_JA_06 : CardInfo
         this.title = EnumController.Title.Zootopia;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "キャラクター１体を選び、このターン、+１(ロア値)する。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_110_JA_06 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【いつでもオッケーだよ？】あなたのターン開始時、このキャラクターがロケーションにいるなら、カードを１枚引き、ロアを１つ得る。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_111_JA_03 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【略奪】このキャラクターをプレイしたとき、各対戦相手はロアを１つ失う。";
     }
 }

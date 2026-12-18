@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_091_JA_13 : CardInfo
         this.cardNo = "091_JA_13";
         this.inkCost = 7;
         this.availableInk = true;
-        this.cardName1 = "ãƒãƒ¼ã‚¸ãƒ¼";
-        this.cardName2 = "ãƒ´ã‚¡ãƒ³ãƒ‘ã‚¤ãƒ¢";
+        this.cardName1 = "ƒ|[ƒW[";
+        this.cardName2 = "ƒ”ƒ@ƒ“ƒpƒCƒ‚";
         this.power = 7;
         this.toughness = 8;
         this.lore = 2;
@@ -22,5 +22,6 @@ public class CardInfo_091_JA_13 : CardInfo
         this.title = EnumController.Title.DarkwingDuck;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "ƒ|ƒeƒg•Ïg‚Ti‚T(ƒCƒ“ƒN)‚ğx•¥‚¤‚±‚Æ‚Å‚ ‚È‚½‚Ìsƒ|ƒeƒgt‚Æ‚¢‚¤–¼‘O‚ÌƒAƒCƒeƒ€‚Ìã‚É‚±‚ÌƒJ[ƒh‚ğƒvƒŒƒC‚µ‚Ä‚à‚æ‚¢Bj";
     }
 }

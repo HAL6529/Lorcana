@@ -22,5 +22,6 @@ public class CardInfo_077_JA_02 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身３（３(インク)を支払うことでこのカードをあなたの《ドナルドダック》の上にプレイしてもよい。）\r\n 【僕にお任せ】あなたのターン開始時、各プレイヤーはカードを１枚引いてもよい。";
     }
 }

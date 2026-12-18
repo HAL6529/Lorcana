@@ -22,5 +22,6 @@ public class CardInfo_206_JA_03 : CardInfo
         this.title = EnumController.Title.AtlantisTheLostEmpire;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《キーダ》の上にこのカードをプレイしてもよい。）\r\n 【未来への希望が生まれるのです】このキャラクターをプレイしたとき、キャラクター全員はあなたの次のターンの始めまで、-３(攻撃力)される。";
     }
 }

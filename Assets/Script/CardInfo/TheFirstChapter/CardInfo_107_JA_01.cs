@@ -22,5 +22,6 @@ public class CardInfo_107_JA_01 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "突進（このキャラクターはプレイされたターンにチャレンジできる。）\r\n 【腰抜けめ！】このキャラクターがエグザートである間、回避を持つ対戦相手のキャラクターは暴勇を得る。（暴勇を持つキャラクターはクエストできず、可能ならチャレンジする。）";
     }
 }

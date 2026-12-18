@@ -22,5 +22,6 @@ public class CardInfo_125_JA_06 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【で、お前はどうしたいの？】(エグザード)，３(インク)，あなたのキャラクター１体を退場させる ： キャラクター１体を選び、退場させる。";
     }
 }

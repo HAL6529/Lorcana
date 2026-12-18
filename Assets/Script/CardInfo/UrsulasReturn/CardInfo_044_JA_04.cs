@@ -22,5 +22,6 @@ public class CardInfo_044_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身 ： カードを２枚捨てる（カードを２枚捨てることであなたの《フロットサム》か《ジェットサム》の上にこのカードをプレイしてもよい。）\r\n （このキャラクターの名前は《フロットサム》でも《ジェットサム》でもある。）";
     }
 }

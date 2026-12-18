@@ -22,5 +22,6 @@ public class CardInfo_121_JA_01 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【からみつき】このキャラクターをプレイしたとき、各対戦相手はロアを１つ失う。";
     }
 }

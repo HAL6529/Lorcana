@@ -22,5 +22,6 @@ public class CardInfo_195_JA_01 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "（コスト５以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n 各プレイヤーは手札をすべて捨て、カードを７枚引く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_063_JA_07 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "魔除（対戦相手はチャレンジ以外でこのキャラクターを選べない。）\r\n 【俺、こういうの大好き】効果によってあなたがカードを１枚以上捨てるなら、あなたはカードを捨てない。";
     }
 }

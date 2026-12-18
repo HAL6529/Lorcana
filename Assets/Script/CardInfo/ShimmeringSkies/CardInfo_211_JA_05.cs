@@ -22,5 +22,6 @@ public class CardInfo_211_JA_05 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "変身５（５(インク)を支払うことであなたの《クララベル》の上にこのカードをプレイしてもよい。）\r\n 【ステップを合わせて！】あなたのターン終了時、対戦相手１人を選び、そのプレイヤーの手札があなたより多いなら、あなたの手札が同じ数になるまでカードを引いてもよい。";
     }
 }

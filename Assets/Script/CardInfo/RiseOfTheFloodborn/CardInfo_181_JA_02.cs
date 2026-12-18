@@ -22,5 +22,6 @@ public class CardInfo_181_JA_02 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身４（４(インク)を支払うことでこのカードをあなたの《ヘラクレス》の上にプレイしてもよい。）\r\n 耐久 +２（このキャラクターに与えられるダメージは２減る。）";
     }
 }

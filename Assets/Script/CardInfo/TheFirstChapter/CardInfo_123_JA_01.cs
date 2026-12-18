@@ -22,5 +22,6 @@ public class CardInfo_123_JA_01 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身６（６を支払うことでこのカードをあなたの《スカー》の上にプレイしてもよい。）\r\n 【扇動の演説】 このキャラクターをプレイしたとき、あなたのコスト３以下のキャラクター全員をレディする。それらのキャラクターはこのターン、クエストできない。";
     }
 }

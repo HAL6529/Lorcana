@@ -22,5 +22,6 @@ public class CardInfo_141_JA_07 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身５（５(インク)を支払うことであなたの《ムーラン》の上にこのカードをプレイしてもよい。）\r\n 回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【卓越した指揮官】このキャラクターが他のキャラクター１体にチャレンジするたび、あなたの他のキャラクター全員はこのターン、「このキャラクターはレディしているキャラクターにチャレンジできる。」を得る。";
     }
 }

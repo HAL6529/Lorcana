@@ -22,5 +22,6 @@ public class CardInfo_139_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "魔除（対戦相手はチャレンジ以外でこのキャラクターを選べない。）\r\n 【何でも持ってる】私はすべて あなたの場のアイテムが各対戦相手より多い間、このキャラクターは +２(ロア値)される。";
     }
 }

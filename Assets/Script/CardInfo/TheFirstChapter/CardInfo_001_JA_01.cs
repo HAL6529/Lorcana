@@ -22,5 +22,6 @@ public class CardInfo_001_JA_01 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【失われた歌声】このキャラクターは歌を歌うために(エグザード)できない。";
     }
 }

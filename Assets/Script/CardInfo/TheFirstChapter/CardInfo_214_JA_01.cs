@@ -22,5 +22,6 @@ public class CardInfo_214_JA_01 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【読書家】あなたのターンの間、あなたは追加で手札を１枚インクウェルに裏向きで置いてもよい。（インクウェル・シンボルを見せる。）\r\n 【特にすきなのは！】あなたのインクウェルにカードが１０枚以上ある間、このキャラクターは +４(ロア値)される。";
     }
 }

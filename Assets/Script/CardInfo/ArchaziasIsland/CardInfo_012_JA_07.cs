@@ -22,5 +22,6 @@ public class CardInfo_012_JA_07 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【海賊の遺産】あなたの他のキャラクター１体が退場するたび、キャラクター１体を選び、すべてのダメージを取り除いてもよい。";
     }
 }

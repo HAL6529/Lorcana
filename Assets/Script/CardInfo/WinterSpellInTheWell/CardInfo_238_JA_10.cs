@@ -22,5 +22,6 @@ public class CardInfo_238_JA_10 : CardInfo
         this.title = EnumController.Title.Gargoyles;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【日暮れから夜明けまで】各プレイヤーのターン終了時、そのプレイヤーの手札が２枚より多いなら、そのプレイヤーは手札が２枚になるまでカードを選んで捨てる。そのプレイヤーの手札が２枚より少ないなら、そのプレイヤーは手札が２枚になるまでカードを引く。\r\n 【昼は石像】あなたの手札が３枚以上あるなら、このキャラクターはレディしない。";
     }
 }

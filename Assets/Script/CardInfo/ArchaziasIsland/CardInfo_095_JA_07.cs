@@ -22,5 +22,6 @@ public class CardInfo_095_JA_07 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《ハートの女王》の上にこのカードをプレイしてもよい。）\r\n 【私を怒らせたら…】他のキャラクターがプレイされるたび、そのキャラクターにダメージ・カウンターを１つ置く。";
     }
 }

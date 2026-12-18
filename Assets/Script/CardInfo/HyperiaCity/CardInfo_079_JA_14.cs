@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_079_JA_14 : CardInfo
         this.cardNo = "079_JA_14";
         this.inkCost = 1;
         this.availableInk = false;
-        this.cardName1 = "ãƒ¬ãƒ‡ã‚£";
-        this.cardName2 = "ã‚†ã£ãŸã‚Šã‚†ã£ãã‚Š";
+        this.cardName1 = "ƒŒƒfƒB";
+        this.cardName2 = "‚ä‚Á‚½‚è‚ä‚Á‚­‚è";
         this.power = 3;
         this.toughness = 1;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_079_JA_14 : CardInfo
         this.title = EnumController.Title.LadyAndTheTramp;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "–‚œi‘Îí‘Šè‚Íƒ`ƒƒƒŒƒ“ƒWˆÈŠO‚Å‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğ‘I‚×‚È‚¢Bj";
     }
 }

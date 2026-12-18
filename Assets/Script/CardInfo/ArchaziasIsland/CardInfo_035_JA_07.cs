@@ -22,5 +22,6 @@ public class CardInfo_035_JA_07 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身４（４(インク)を支払うことであなたの《ミラベル・マドリガル》の上にこのカードをプレイしてもよい。）\r\n 【私の特別なギフト】このキャラクターがクエストするたび、あなたの捨て札からコスト３以下の歌・カード１枚を手札に戻してもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_003_JA_06 : CardInfo
         this.title = EnumController.Title.WinnieThePooh;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "支援（このキャラクターがクエストするたび、他のキャラクター１体を選び、このターン、これの(攻撃力)をそれの(攻撃力)に加えてもよい。）\r\n 【ぼくたち海賊なんだ】このキャラクターがクエストするたび、このターン、あなたが次に海賊・キャラクターをプレイするコストの支払いは１(インク)減る。";
     }
 }

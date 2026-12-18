@@ -22,5 +22,6 @@ public class CardInfo_099_JA_02 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "キャラクター１体を選び、このターン、+１(攻撃力)する。カードを１枚引く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_192_JA_07 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【乗りカカった船】あなたの場に他の海賊・キャラクターがいる間、このキャラクターは果敢+３を得る。（果敢+３を持つキャラクターはチャレンジしている間、+３(攻撃力)される。）";
     }
 }

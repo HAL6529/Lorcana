@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_224_JA_09 : CardInfo
         this.cardNo = "224_JA_09";
         this.inkCost = 5;
         this.availableInk = true;
-        this.cardName1 = "é‡ç£";
-        this.cardName2 = "ç¤¼ç¯€ã‚ã‚‹ç‹å­";
+        this.cardName1 = "–ìb";
+        this.cardName2 = "—çß‚ ‚é‰¤q";
         this.power = 5;
         this.toughness = 4;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_224_JA_09 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "y‘f“G‚ÈƒGƒXƒR[ƒgz‚ ‚È‚½‚ÌƒvƒŠƒ“ƒZƒXEƒLƒƒƒ‰ƒNƒ^[‚Í+‚P(UŒ‚—Í)‚Æ+‚P(ˆÓu—Í)‚³‚ê‚éB";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_199_JA_02 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "（コスト３以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n キャラクター１体を選び、２ダメージを与える。カードを１枚引く。";
     }
 }

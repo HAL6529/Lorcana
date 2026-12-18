@@ -22,5 +22,6 @@ public class CardInfo_200_JA_03 : CardInfo
         this.title = EnumController.Title.DuckTales;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【サイバーアーマー】このアイテムを退場させる ： キャラクター１体を選び、そのキャラクターはあなたの次のターンの始めまで、耐久+２を得る。（耐久+２を持つキャラクターに与えられるダメージは２減る。）";
     }
 }

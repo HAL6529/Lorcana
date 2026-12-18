@@ -22,5 +22,6 @@ public class CardInfo_187_JA_05 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【リ・ピート】(エグザード)：あなたのデッキの一番上のカードを公開する。それが《ピート》という名前のキャラクター・カードなら、コストを支払わずにプレイしてもよい。";
     }
 }

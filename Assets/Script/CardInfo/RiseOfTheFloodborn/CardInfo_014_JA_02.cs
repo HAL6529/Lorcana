@@ -22,5 +22,6 @@ public class CardInfo_014_JA_02 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【時代の沈む時】このキャラクターが退場したとき、あなたのデッキの一番上のカードを公開してもよい。それがキャラクター・カードなら、「そのキャラクターをコストを支払わずにプレイする。それはエグザートで場に出る。」をしてもよい。公開したカードがプレイされていないなら、デッキの一番上に置く。";
     }
 }

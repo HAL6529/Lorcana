@@ -22,5 +22,6 @@ public class CardInfo_028_JA_04 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "合唱７（あなたやあなたのチームメイトのキャラクターをコストの合計が７以上になるように好きな数(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n あなたのデッキの上からカードを５枚見る。キャラクター・カードを２枚まで公開し手札に加えてもよい。残りを好きな順番でデッキの一番下に置く。";
     }
 }

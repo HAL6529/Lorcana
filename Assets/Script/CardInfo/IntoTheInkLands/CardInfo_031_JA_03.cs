@@ -22,5 +22,6 @@ public class CardInfo_031_JA_03 : CardInfo
         this.title = EnumController.Title.TheJungleBook;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【修繕工事】(エグザード)： ロケーション１つを選び、２ダメージまで取り除く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_016_JA_03 : CardInfo
         this.title = EnumController.Title.WinnieThePooh;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【船長はぼくだよ！】あなたの場に他のキャラクターが２体以上いる間、このキャラクターは+２(ロア値)される。";
     }
 }

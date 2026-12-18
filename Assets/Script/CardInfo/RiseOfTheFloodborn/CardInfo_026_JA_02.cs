@@ -22,5 +22,6 @@ public class CardInfo_026_JA_02 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身２（２(インク)を支払うことでこのカードをあなたの《女王》の上にプレイしてもよい。）\r\n 【この世で最高に美しい女は？】このキャラクターがクエストするたび、対戦相手のキャラクター１体を選び、このターン -４(攻撃力)し、キャラクター１体を選び、このターン +４(攻撃力)する。";
     }
 }

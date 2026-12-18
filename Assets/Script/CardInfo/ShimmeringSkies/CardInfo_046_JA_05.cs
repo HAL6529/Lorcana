@@ -22,5 +22,6 @@ public class CardInfo_046_JA_05 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身４（４(インク)を支払うことであなたの《アナ》の上にこのカードをプレイしてもよい。）\r\n 【超越的な力】このキャラクターをプレイしたとき、対戦相手のキャラクター全員をエグザートする。";
     }
 }

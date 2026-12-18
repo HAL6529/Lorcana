@@ -22,5 +22,6 @@ public class CardInfo_184_JA_05 : CardInfo
         this.title = EnumController.Title.TheEmperorsNewGroove;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【言っておくけどね！】あなたのターンの間、あなたのキャラクター１体がチャレンジ中に他のキャラクター１体を退場させるたび、キャラクター１体を選び、１ダメージを与えてもよい。";
     }
 }

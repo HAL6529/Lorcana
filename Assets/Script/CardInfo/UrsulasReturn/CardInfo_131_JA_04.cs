@@ -22,5 +22,6 @@ public class CardInfo_131_JA_04 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【召集令】あなたのキャラクター１体が他のキャラクター１体にチャレンジするたび、このターン、あなたが次にキャラクターをプレイするコストの支払いは１(インク)減る。";
     }
 }

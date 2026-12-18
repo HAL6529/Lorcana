@@ -22,5 +22,6 @@ public class CardInfo_014_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【おいで！】あなたの場に《エリック王子》という名前のキャラクターがいるなら、このキャラクターをプレイするコストの支払いは１(インク)減る。";
     }
 }

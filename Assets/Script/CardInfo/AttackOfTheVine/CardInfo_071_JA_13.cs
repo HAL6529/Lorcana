@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,7 +9,7 @@ public class CardInfo_071_JA_13 : CardInfo
         this.cardNo = "071_JA_13";
         this.inkCost = 1;
         this.availableInk = true;
-        this.cardName1 = "é­”æ³•ã®ã¯ã¡ã¿ã¤ã®æ–";
+        this.cardName1 = "–‚–@‚Ì‚Í‚¿‚İ‚Â‚Ìñ";
         this.cardName2 = "";
         this.power = -1;
         this.toughness = -1;
@@ -22,5 +22,6 @@ public class CardInfo_071_JA_13 : CardInfo
         this.title = EnumController.Title.WinnieThePooh;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "y‚Í‚¿‚Ì‘ƒ‚©‚ç‚Ì‚¨‚­‚è‚à‚Ìz‚ ‚È‚½‚ÌŠeƒ^[ƒ“‚Éˆê“xA‚P(ƒCƒ“ƒN)‚ğx•¥‚¤‚±‚Æ‚Å‚ ‚È‚½‚ÌƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ğ‘I‚ÑA‚»‚ÌƒLƒƒƒ‰ƒNƒ^[‚É‚ ‚È‚½‚ÌŸ‚Ìƒ^[ƒ“‚Ìn‚ß‚Ü‚ÅAƒnƒj[EƒNƒ‰ƒX‚ğ“¾‚³‚¹‚Ä‚à‚æ‚¢B\r\n y‚·‚Î‚â‚³‚Ì–‚–@z(ƒGƒOƒU[ƒh)C‚Q(ƒCƒ“ƒN)F‚ ‚È‚½‚Ìƒnƒj[EƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ğ‘I‚ÑA‚»‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í‚ ‚È‚½‚ÌŸ‚Ìƒ^[ƒ“‚Ìn‚ß‚Ü‚ÅA‰ñ”ğ‚ğ“¾‚éBi‰ñ”ğ‚ğ‚ÂƒLƒƒƒ‰ƒNƒ^[‚É‚Í‰ñ”ğ‚ğ‚ÂƒLƒƒƒ‰ƒNƒ^[‚Ì‚İ‚ªƒ`ƒƒƒŒƒ“ƒW‚Å‚«‚éBj";
     }
 }

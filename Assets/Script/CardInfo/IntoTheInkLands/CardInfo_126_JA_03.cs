@@ -22,5 +22,6 @@ public class CardInfo_126_JA_03 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【バッチリこん】あなたの《とんま》という名前のキャラクターは+１(ロア値)される。";
     }
 }

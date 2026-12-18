@@ -22,5 +22,6 @@ public class CardInfo_044_JA_01 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【隠された驚異】このキャラクターはあなたの手札にあるカードと同じ数だけ+１(攻撃力)される。";
     }
 }

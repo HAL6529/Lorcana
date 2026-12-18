@@ -75,6 +75,7 @@ public class SearchClass : MonoBehaviour
     public Image b_Musketeer;
     public Image b_Knight;
     public Image b_Sorcerer;
+    public Image b_HyperiaCityClass;
 
     public Image b_TheFirstChapter;
     public Image b_RiseOfTheFloodBorn;
@@ -174,6 +175,7 @@ public class SearchClass : MonoBehaviour
     public bool isToy;
     public bool isVillain;
     public bool isVineling;
+    public bool isHyperiaCityClass;
 
     public bool isTheFirstChapter;
     public bool isRiseOfTheFloodBorn;
@@ -212,6 +214,11 @@ public class SearchClass : MonoBehaviour
     public RectTransform space1;
     public RectTransform r_ScrollView;
     public RectTransform r_ScrollView_content;
+    public RectTransform WordExplanation_Header;
+    public RectTransform WordExplanation_Header_text1;
+    public RectTransform WordExplanation_Header_text2;
+    public RectTransform Word;
+    public RectTransform Word_inputField;
     public RectTransform InkwellExplanation_Header;
     public RectTransform InkwellExplanation_Header_text;
     public RectTransform Inkwell_Header;
@@ -346,6 +353,9 @@ public class SearchClass : MonoBehaviour
     public RectTransform class_Header_line14_button1;
     public RectTransform class_Header_line14_button2;
     public RectTransform class_Header_line14_button3;
+    public RectTransform class_Header_space15;
+    public RectTransform class_Header_line15;
+    public RectTransform class_Header_line15_button1;
     public RectTransform space3_2;
     public RectTransform expantionExplanation_Header;
     public RectTransform expantionExplanation_Header_text1;
@@ -520,6 +530,7 @@ public class SearchClass : MonoBehaviour
     public Dropdown m_TitleDropdown;
 
     public Text t_TitleDropdown;
+    public InputField m_InputField;
 
     public ExtendUtil m_ExtendUtil = new ExtendUtil();
 
@@ -591,6 +602,9 @@ public class SearchClass : MonoBehaviour
                                                m_ExtendUtil.ConvertToStringFromTitle(EnumController.Title.WinnieThePooh),
                                                m_ExtendUtil.ConvertToStringFromTitle(EnumController.Title.WreckItRalph),
                                                m_ExtendUtil.ConvertToStringFromTitle(EnumController.Title.Zootopia)};
+
+        m_InputField.text = "";
+
         isInkAvailable = true;
         isInkDisavailable = true;
 
@@ -632,6 +646,7 @@ public class SearchClass : MonoBehaviour
         isHero = true;
         isHunny = true;
         isHyena = true;
+        isHyperiaCityClass = true;
         isIllusion = true;
         isInventor = true;
         isKing = true;
@@ -731,6 +746,7 @@ public class SearchClass : MonoBehaviour
             isHero = false;
             isHunny = false;
             isHyena = false;
+            isHyperiaCityClass = false;
             isIllusion = false;
             isInventor = false;
             isKing = false;
@@ -800,6 +816,7 @@ public class SearchClass : MonoBehaviour
             b_Musketeer.color = new(1, 1, 1, 50f / 255f);
             b_Knight.color = new(1, 1, 1, 50f / 255f);
             b_Sorcerer.color = new(1, 1, 1, 50f / 255f);
+            b_HyperiaCityClass.color = new(1, 1, 1, 50f / 255f);
         }
 
         switch (paramater)
@@ -994,6 +1011,18 @@ public class SearchClass : MonoBehaviour
                 {
                     isHyena = true;
                     b_Hyena.color = new(1, 1, 1, 1);
+                }
+                break;
+            case "HyperiaCity":
+                if (isHyperiaCityClass)
+                {
+                    isHyperiaCityClass = false;
+                    b_HyperiaCityClass.color = new(1, 1, 1, 50f / 255f);
+                }
+                else
+                {
+                    isHyperiaCityClass = true;
+                    b_HyperiaCityClass.color = new(1, 1, 1, 1);
                 }
                 break;
             case "Illusion":
@@ -2005,6 +2034,8 @@ public class SearchClass : MonoBehaviour
     public void onSearchBtn()
     {
         SearchFilterClass m_SearchFilterClass = new SearchFilterClass();
+        m_SearchFilterClass.wordSearchText = m_InputField.text;
+
         m_SearchFilterClass.isInkAvailable = isInkAvailable;
         m_SearchFilterClass.isInkDisavailable = isInkDisavailable;
 
@@ -2046,6 +2077,7 @@ public class SearchClass : MonoBehaviour
         m_SearchFilterClass.isHero = isHero;
         m_SearchFilterClass.isHunny = isHunny;
         m_SearchFilterClass.isHyena = isHyena;
+        m_SearchFilterClass.isHyperiaCityClass = isHyperiaCityClass;
         m_SearchFilterClass.isIllusion = isIllusion;
         m_SearchFilterClass.isInventor = isInventor;
         m_SearchFilterClass.isKing = isKing;
@@ -2257,6 +2289,8 @@ public class SearchClass : MonoBehaviour
 
     public void onResetBtn()
     {
+        m_InputField.text = "";
+
         isInkAvailable = true;
         InkAvailableBtn.color = new(1, 1, 1, 1);
         isInkDisavailable = true;
@@ -2319,6 +2353,7 @@ public class SearchClass : MonoBehaviour
         isHero = true;
         isHunny = true;
         isHyena = true;
+        isHyperiaCityClass = true;
         isIllusion = true;
         isInventor = true;
         isKing = true;
@@ -2388,6 +2423,7 @@ public class SearchClass : MonoBehaviour
         b_Musketeer.color = new(1, 1, 1, 1);
         b_Knight.color = new(1, 1, 1, 1);
         b_Sorcerer.color = new(1, 1, 1, 1);
+        b_HyperiaCityClass.color = new(1, 1, 1, 1);
 
         isTheFirstChapter = true;
         isRiseOfTheFloodBorn = true;
@@ -2469,6 +2505,13 @@ public class SearchClass : MonoBehaviour
         space1.sizeDelta = new Vector2(space1.sizeDelta.x * magnification_x, space1.sizeDelta.y * magnification_y);
         r_ScrollView.sizeDelta = new Vector2(r_ScrollView.sizeDelta.x * magnification_x, r_ScrollView.sizeDelta.y * magnification_y);
         r_ScrollView_content.sizeDelta = new Vector2(r_ScrollView_content.sizeDelta.x * magnification_x, r_ScrollView_content.sizeDelta.y * magnification_y);
+
+        WordExplanation_Header.sizeDelta = new Vector2(WordExplanation_Header.sizeDelta.x * magnification_x, WordExplanation_Header.sizeDelta.y * magnification_y);
+        WordExplanation_Header_text1.sizeDelta = new Vector2(WordExplanation_Header_text1.sizeDelta.x * magnification_x, WordExplanation_Header_text1.sizeDelta.y * magnification_y);
+        WordExplanation_Header_text2.sizeDelta = new Vector2(WordExplanation_Header_text2.sizeDelta.x * magnification_x, WordExplanation_Header_text2.sizeDelta.y * magnification_y);
+        Word.sizeDelta = new Vector2(Word.sizeDelta.x * magnification_x, Word.sizeDelta.y * magnification_y);
+        Word_inputField.sizeDelta = new Vector2(Word_inputField.sizeDelta.x * magnification_x, Word_inputField.sizeDelta.y * magnification_y);
+
         InkwellExplanation_Header.sizeDelta = new Vector2(InkwellExplanation_Header.sizeDelta.x * magnification_x, InkwellExplanation_Header.sizeDelta.y * magnification_y);
         InkwellExplanation_Header_text.sizeDelta = new Vector2(InkwellExplanation_Header_text.sizeDelta.x * magnification_x, InkwellExplanation_Header_text.sizeDelta.y * magnification_y);
         Inkwell_Header.sizeDelta = new Vector2(Inkwell_Header.sizeDelta.x * magnification_x, Inkwell_Header.sizeDelta.y * magnification_y);
@@ -2604,6 +2647,9 @@ public class SearchClass : MonoBehaviour
         class_Header_line14_button1.sizeDelta = new Vector2(class_Header_line14_button1.sizeDelta.x * magnification_x, class_Header_line14_button1.sizeDelta.y * magnification_y);
         class_Header_line14_button2.sizeDelta = new Vector2(class_Header_line14_button2.sizeDelta.x * magnification_x, class_Header_line14_button2.sizeDelta.y * magnification_y);
         class_Header_line14_button3.sizeDelta = new Vector2(class_Header_line14_button3.sizeDelta.x * magnification_x, class_Header_line14_button3.sizeDelta.y * magnification_y);
+        class_Header_space15.sizeDelta = new Vector2(class_Header_space15.sizeDelta.x * magnification_x, class_Header_space15.sizeDelta.y * magnification_y);
+        class_Header_line15.sizeDelta = new Vector2(class_Header_line15.sizeDelta.x * magnification_x, class_Header_line15.sizeDelta.y * magnification_y);
+        class_Header_line15_button1.sizeDelta = new Vector2(class_Header_line15_button1.sizeDelta.x * magnification_x, class_Header_line15_button1.sizeDelta.y * magnification_y);
         space3_2.sizeDelta = new Vector2(space3_2.sizeDelta.x * magnification_x, space3_2.sizeDelta.y * magnification_y);
 
         expantionExplanation_Header.sizeDelta = new Vector2(expantionExplanation_Header.sizeDelta.x * magnification_x, expantionExplanation_Header.sizeDelta.y * magnification_y);

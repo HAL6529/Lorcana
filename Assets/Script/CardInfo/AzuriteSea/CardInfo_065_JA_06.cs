@@ -22,5 +22,6 @@ public class CardInfo_065_JA_06 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【下がれ愚か者めが！】対戦相手の、キャラクター１体、アイテム１つまたはロケーション１つが場からそのプレイヤーの手札に戻るたび、ロアを１つ得る。";
     }
 }

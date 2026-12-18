@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_064_JA_08 : CardInfo
         this.cardNo = "064_JA_08";
         this.inkCost = 8;
         this.availableInk = true;
-        this.cardName1 = "ãƒ¢ãƒ³ã‚¹ãƒˆãƒ­";
-        this.cardName2 = "ææ€–ã®ã‚¯ã‚¸ãƒ©";
+        this.cardName1 = "ƒ‚ƒ“ƒXƒgƒ";
+        this.cardName2 = "‹°•|‚ÌƒNƒWƒ‰";
         this.power = 6;
         this.toughness = 8;
         this.lore = 2;
@@ -22,5 +22,6 @@ public class CardInfo_064_JA_08 : CardInfo
         this.title = EnumController.Title.Pinocchio;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "“Ëii‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ÍƒvƒŒƒC‚³‚ê‚½ƒ^[ƒ“‚Éƒ`ƒƒƒŒƒ“ƒW‚Å‚«‚éBj\r\n y‹‘åƒWƒƒƒ“ƒvzƒJ[ƒh‚ğ‚P–‡‘I‚ñ‚ÅÌ‚Ä‚éF‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒŒƒfƒB‚·‚éB‚±‚ê‚Í‚±‚Ìƒ^[ƒ“AƒNƒGƒXƒg‚Å‚«‚È‚¢B";
     }
 }

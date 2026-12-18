@@ -22,5 +22,6 @@ public class CardInfo_140_JA_04 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身２（２(インク)を支払うことであなたの《オーロラ》の上にこのカードをプレイしてもよい。）\r\n 【保管者】対戦相手は能力や効果であなたのアイテムを選べない。\r\n 【王家の目録】あなたのアイテム１つを(エグザード)する ： あなたのデッキの一番上のカードを見て、それをデッキの一番上か一番下に置く。";
     }
 }

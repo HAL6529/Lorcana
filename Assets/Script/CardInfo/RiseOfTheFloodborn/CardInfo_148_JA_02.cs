@@ -22,5 +22,6 @@ public class CardInfo_148_JA_02 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【太古の洞察】あなたが自分のキャラクター１体から１ダメージ以上取り除くたび、ロアを２つ得る。";
     }
 }

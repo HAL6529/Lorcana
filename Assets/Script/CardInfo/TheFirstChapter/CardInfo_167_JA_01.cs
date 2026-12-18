@@ -22,5 +22,6 @@ public class CardInfo_167_JA_01 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【未来視】（エグザード）：キャラクター１体を選び、このターン、+１(ロア値)する。";
     }
 }

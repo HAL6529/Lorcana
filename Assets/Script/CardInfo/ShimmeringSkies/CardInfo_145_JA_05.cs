@@ -22,5 +22,6 @@ public class CardInfo_145_JA_05 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【足しにはなるんでな】このキャラクターをプレイするコストの支払いはあなたの場のアイテムと同じ数だけ１(インク)減る。\r\n 支援（このキャラクターがクエストするたび、他のキャラクター１体を選び、このターン、これの(攻撃力)をそれの(攻撃力)に加えてもよい。）";
     }
 }

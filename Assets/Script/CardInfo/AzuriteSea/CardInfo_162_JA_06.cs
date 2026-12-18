@@ -22,5 +22,6 @@ public class CardInfo_162_JA_06 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "（コスト４以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n あなたの発明家・キャラクター全員はこのターン、耐久 +６を得る。その後、このカードをあなたのインクウェルにエグザートかつ裏向きで置く。（耐久 +６を持つキャラクターに与えられるダメージは６減る。）";
     }
 }

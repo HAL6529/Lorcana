@@ -22,5 +22,6 @@ public class CardInfo_149_JA_02 : CardInfo
         this.title = EnumController.Title.TheGreatMouseDetective;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【名工】このキャラクターをプレイしたとき、またはこれがクエストするたび、あなたのアイテム１つを退場させることでカードを２枚引いてもよい。";
     }
 }

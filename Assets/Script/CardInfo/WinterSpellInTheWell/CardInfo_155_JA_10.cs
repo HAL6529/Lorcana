@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_155_JA_10 : CardInfo
         this.cardNo = "155_JA_10";
         this.inkCost = 4;
         this.availableInk = false;
-        this.cardName1 = "ã‚·ãƒ³ãƒ‡ãƒ¬ãƒ©";
-        this.cardName2 = "å¤¢ã‚’ã‹ãªãˆãŸãƒ—ãƒªãƒ³ã‚»ã‚¹";
+        this.cardName1 = "ƒVƒ“ƒfƒŒƒ‰";
+        this.cardName2 = "–²‚ğ‚©‚È‚¦‚½ƒvƒŠƒ“ƒZƒX";
         this.power = 2;
         this.toughness = 3;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_155_JA_10 : CardInfo
         this.title = EnumController.Title.Cinderella;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "y‹F‚è‘±‚¯‚ê‚Îz‚ ‚È‚½‚Ìƒ^[ƒ“I—¹A‚±‚Ìƒ^[ƒ“‚É‚ ‚È‚½‚ªƒvƒŠƒ“ƒZƒXEƒLƒƒƒ‰ƒNƒ^[‚ğƒvƒŒƒC‚µ‚Ä‚¢‚½‚È‚çA‚ ‚È‚½‚ÌèD‚P–‡‚ğƒCƒ“ƒNƒEƒFƒ‹‚É— Œü‚«‚Å’u‚­‚±‚Æ‚ÅƒJ[ƒh‚ğ‚P–‡ˆø‚¢‚Ä‚à‚æ‚¢BiƒCƒ“ƒNƒEƒFƒ‹EƒVƒ“ƒ{ƒ‹‚Í•K—v‚Æ‚³‚ê‚È‚¢Bj";
     }
 }

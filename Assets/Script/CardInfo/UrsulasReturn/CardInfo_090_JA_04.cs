@@ -22,5 +22,6 @@ public class CardInfo_090_JA_04 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "魔除（対戦相手はチャレンジ以外でこのキャラクターを選べない。）\r\n 【ゴスペル・トゥルース】あなたが歌をプレイするたび、２(攻撃力)以下のキャラクター１体を選び、そのキャラクターのプレイヤーの手札に戻してもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_050_JA_03 : CardInfo
         this.title = EnumController.Title.DuckTales;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【テレキネシス】(エグザード)： このキャラクターの(攻撃力)以下のコストのアイテム１つを選び、そのアイテムのプレイヤーの手札に戻す。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_045_JA_03 : CardInfo
         this.title = EnumController.Title.Fantasia;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "突進（このキャラクターはプレイされたターンにチャレンジできる。）\r\n 【あれもきれいに、これもきれいに】このキャラクターをプレイしたとき、あなたの捨て札にあるすべてのほうき・カードをデッキに加えてシャッフルしてもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_150_JA_06 : CardInfo
         this.title = EnumController.Title.Zootopia;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "変身１（１(インク)を支払うことであなたの《ニック・ワイルド》の上にこのカードをプレイしてもよい。）\r\n 【あきらめな 俺はプロだ】あなたの場にアイテムがある間、このキャラクターはチャレンジされない。";
     }
 }

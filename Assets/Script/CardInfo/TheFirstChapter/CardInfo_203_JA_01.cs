@@ -22,5 +22,6 @@ public class CardInfo_203_JA_01 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【みんなは一人のため、一人はみんなのため】護衛を持つあなたのキャラクター１体が退場するたび、カードを１枚引いてもよい。";
     }
 }

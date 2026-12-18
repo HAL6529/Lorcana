@@ -22,5 +22,6 @@ public class CardInfo_112_JA_05 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【最高のパートナー】あなたの場に《ミニーマウス》という名前のキャラクターがいる間、このキャラクターは+２(攻撃力)される。";
     }
 }

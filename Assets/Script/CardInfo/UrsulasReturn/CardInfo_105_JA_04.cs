@@ -22,5 +22,6 @@ public class CardInfo_105_JA_04 : CardInfo
         this.title = EnumController.Title.Mulan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【戦の古傷】このキャラクターはチャレンジできない。【家長】(エグザード)： 《ムーラン》という名前のキャラクター１体を選び、レディする。そのキャラクターはこのターン、クエストできない。";
     }
 }

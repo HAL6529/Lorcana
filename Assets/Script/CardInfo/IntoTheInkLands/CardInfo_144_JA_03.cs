@@ -22,5 +22,6 @@ public class CardInfo_144_JA_03 : CardInfo
         this.title = EnumController.Title.DuckTales;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【私の頭脳について来て】(エグザード)： あなたの捨て札からアイテム・カード１枚をデッキの一番上に置く。";
     }
 }

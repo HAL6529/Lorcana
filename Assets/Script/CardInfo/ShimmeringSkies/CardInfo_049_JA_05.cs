@@ -22,5 +22,6 @@ public class CardInfo_049_JA_05 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【驚異のショーマン】このキャラクターがエグザートしている間、対戦相手のキャラクターはそれらのプレイヤーのターンの始めにレディしない。";
     }
 }

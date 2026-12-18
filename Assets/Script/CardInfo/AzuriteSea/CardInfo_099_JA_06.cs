@@ -22,5 +22,6 @@ public class CardInfo_099_JA_06 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【リソース配分】１(インク)，このアイテムを退場させる ： ２(攻撃力)以下のキャラクター１体を選び、そのキャラクターのプレイヤーの手札に戻す。";
     }
 }

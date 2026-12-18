@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -10,7 +10,7 @@ public class CardInfo_177_JA_08 : CardInfo
         this.inkCost = 6;
         this.availableInk = false;
         this.cardName1 = "DOWN IN NEW ORLEANS";
-        this.cardName2 = "ãã‚ŒãŒãƒ‹ãƒ¥ãƒ¼ã‚ªãƒ¼ãƒªãƒ³ã‚º";
+        this.cardName2 = "‚»‚ê‚ªƒjƒ…[ƒI[ƒŠƒ“ƒY";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_177_JA_08 : CardInfo
         this.title = EnumController.Title.ThePrincessAndTheFrog;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "iƒRƒXƒg‚UˆÈã‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í(ƒGƒOƒU[ƒh)‚·‚é‚±‚Æ‚Å‚±‚Ì‰Ì‚ğƒRƒXƒg‚ğx•¥‚í‚¸‚É‰Ì‚¦‚éBj\r\n ‚ ‚È‚½‚ÌƒfƒbƒL‚Ìã‚©‚çƒJ[ƒh‚ğ‚R–‡Œ©‚éBƒRƒXƒg‚UˆÈ‰º‚ÌAƒLƒƒƒ‰ƒNƒ^[ / ƒAƒCƒeƒ€ / ƒƒP[ƒVƒ‡ƒ“EƒJ[ƒh‚ğ‚P–‡ŒöŠJ‚µƒRƒXƒg‚ğx•¥‚í‚¸‚ÉƒvƒŒƒC‚µ‚Ä‚à‚æ‚¢Bc‚è‚ğD‚«‚È‡”Ô‚ÅƒfƒbƒL‚Ìˆê”Ô‰º‚É’u‚­B";
     }
 }

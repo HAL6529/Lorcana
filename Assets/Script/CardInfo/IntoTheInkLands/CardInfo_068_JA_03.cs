@@ -22,5 +22,6 @@ public class CardInfo_068_JA_03 : CardInfo
         this.title = EnumController.Title.Fantasia;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【ほうき入れ】あなたの《魔法のほうき》という名前のキャラクターはコストを支払わずにここに移動できる。\r\n 【魔法の力】ここにいるキャラクターは+１(ロア値)される。";
     }
 }

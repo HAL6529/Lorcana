@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,7 +9,7 @@ public class CardInfo_039_JA_08 : CardInfo
         this.cardNo = "039_JA_08";
         this.inkCost = 2;
         this.availableInk = true;
-        this.cardName1 = "ã‚­ãƒ£ãƒ³ãƒ‡ã‚£ãƒ»ãƒ‰ãƒªãƒ•ãƒˆ";
+        this.cardName1 = "ƒLƒƒƒ“ƒfƒBEƒhƒŠƒtƒg";
         this.cardName2 = "";
         this.power = -1;
         this.toughness = -1;
@@ -22,5 +22,6 @@ public class CardInfo_039_JA_08 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "ƒJ[ƒh‚ğ‚P–‡ˆø‚­B‚ ‚È‚½‚ÌƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ğ‘I‚ÑA‚±‚Ìƒ^[ƒ“A+‚T(UŒ‚—Í)‚·‚éB‚ ‚È‚½‚Ìƒ^[ƒ“I—¹A‚»‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğ‘Şê‚³‚¹‚éB";
     }
 }

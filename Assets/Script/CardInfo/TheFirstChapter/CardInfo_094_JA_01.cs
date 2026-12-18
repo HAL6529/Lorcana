@@ -22,5 +22,6 @@ public class CardInfo_094_JA_01 : CardInfo
         this.title = EnumController.Title.Cinderella;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "あなたの捨て札からアクション・カード１枚を手札に戻す。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_129_JA_05 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "（コスト７以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n あなたのキャラクター全員をレディする。それらのキャラクターはこのターン、クエストできない。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_188_JA_03 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【こりゃ勇ましい】このキャラクターは１ダメージも受けていない間、+２(攻撃力)される。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_161_JA_01 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "あなたのデッキの上からカードを２枚見る。そのうち１枚を手札に、もう１枚をデッキの一番下に置く。";
     }
 }

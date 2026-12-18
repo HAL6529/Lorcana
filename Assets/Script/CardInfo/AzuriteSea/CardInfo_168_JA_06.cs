@@ -22,5 +22,6 @@ public class CardInfo_168_JA_06 : CardInfo
         this.title = EnumController.Title.Zootopia;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【ほら持て、落とすな】このアイテムを退場させる ： あなたの各キャラクターからそれぞれ２ダメージまで取り除く。カードを１枚引く。";
     }
 }

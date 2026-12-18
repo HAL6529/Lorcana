@@ -22,5 +22,6 @@ public class CardInfo_080_JA_06 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【船長が見てるぞ！】あなたの場にキャプテン・キャラクターがいる間、このキャラクターは+２(ロア値)される。";
     }
 }

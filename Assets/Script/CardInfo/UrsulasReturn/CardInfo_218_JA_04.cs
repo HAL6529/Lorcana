@@ -22,5 +22,6 @@ public class CardInfo_218_JA_04 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【呪文書の紐解き】(エグザード)：あなたのデッキの上からカードを４枚見る。アイテム・カードを１枚公開し手札に加えてもよい。そのアイテムがコスト３以下なら、代わりに「そのアイテムをコストを支払わずにプレイする。それはエグザートで場に出る。」をしてもよい。残りを好きな順番でデッキの一番下に置く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_213_JA_05 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "（コスト４以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n キャラクター１体、アイテム１つ、またはロケーション１つを選び、それのプレイヤーのデッキに加えてシャッフルする。そのプレイヤーはカードを２枚引く。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_128_JA_05 : CardInfo
         this.title = EnumController.Title.TheLionKing;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "あなたのキャラクター１体を選び、レディする。そのキャラクターはこのターン、クエストできない。ヴィランズ・キャラクターが選ばれたなら、ロアを１つ得る。";
     }
 }

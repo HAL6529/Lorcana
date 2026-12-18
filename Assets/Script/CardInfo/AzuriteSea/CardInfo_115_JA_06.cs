@@ -22,5 +22,6 @@ public class CardInfo_115_JA_06 : CardInfo
         this.title = EnumController.Title.MickeyMouse;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【上陸成功！】このキャラクターはロケーションにいる間、+２(攻撃力)される。";
     }
 }

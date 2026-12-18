@@ -22,5 +22,6 @@ public class CardInfo_165_JA_03 : CardInfo
         this.title = EnumController.Title.DuckTales;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【わしの宝物】(エグザード)，２(インク)： あなたのキャラクター１体を選び、そのキャラクターの(ロア値)と同じ数のロアを得る。";
     }
 }

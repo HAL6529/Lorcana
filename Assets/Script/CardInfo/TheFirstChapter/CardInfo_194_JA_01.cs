@@ -22,5 +22,6 @@ public class CardInfo_194_JA_01 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【この戦法で！】(エグザード)：カードを１枚引き、その後カードを１枚選んで捨てる。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_001_JA_07 : CardInfo
         this.title = EnumController.Title.Bolt;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【アンタのお呼びを待っていたぜぇ？】あなたの他のキャラクターは+２(意志力)される。";
     }
 }

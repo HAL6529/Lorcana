@@ -22,5 +22,6 @@ public class CardInfo_234_JA_10 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "あなたの場に５(攻撃力)以上のキャラクターがいるなら、このアクションをプレイするコストの支払いは２(インク)減る。\r\n キャラクター１体を選び、レディする。そのキャラクターはこのターン、クエストできない。このターン、次にそれが他のキャラクター１体にチャレンジしたとき、ロアを１つ得る。";
     }
 }

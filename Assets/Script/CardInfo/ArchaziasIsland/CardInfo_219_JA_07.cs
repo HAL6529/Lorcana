@@ -22,5 +22,6 @@ public class CardInfo_219_JA_07 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【最高の宝物だ】このキャラクターをプレイしたとき、あなたの捨て札からアイテム・カードを２枚まで手札に戻す。\r\n 【幸せだぜベイベー！】このキャラクターがクエストするたび、アイテム１枚をコストを支払わずにプレイしてもよい。";
     }
 }

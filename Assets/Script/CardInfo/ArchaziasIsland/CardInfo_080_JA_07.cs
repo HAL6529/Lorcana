@@ -22,5 +22,6 @@ public class CardInfo_080_JA_07 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "あなたのキャラクター１体を選び、手札に戻す。キャラクター１体を選び、エグザートする。";
     }
 }

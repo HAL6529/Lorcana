@@ -22,5 +22,6 @@ public class CardInfo_025_JA_07 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【完璧なんてうんざり】あなたのキャラクター１体が歌を歌うたび、このキャラクターはあなたの次のターンの始めまで、チャレンジされない。";
     }
 }

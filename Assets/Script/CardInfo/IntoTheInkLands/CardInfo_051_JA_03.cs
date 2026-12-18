@@ -22,5 +22,6 @@ public class CardInfo_051_JA_03 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【暗黒の知識】このキャラクターがクエストするたび、カードを１枚引いてもよい。\r\n 【私の占いは当たる】あなたのターンの間、あなたがカードを１枚引くたび、キャラクター１体を選び、そのキャラクターからダメージ・カウンター１つを、選んだ対戦相手のキャラクター１体に移動してもよい。";
     }
 }

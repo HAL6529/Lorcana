@@ -22,5 +22,6 @@ public class CardInfo_120_JA_03 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "変身４（４(インク)を支払うことであなたの《ピーター・パン》の上にこのカードをプレイしてもよい。）\r\n 回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【次はお前だ！】このキャラクターが海賊・キャラクター１体にチャレンジするたび、これはそのチャレンジによってダメージを受けない。";
     }
 }

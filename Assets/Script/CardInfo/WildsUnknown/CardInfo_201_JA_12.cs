@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,7 +9,7 @@ public class CardInfo_201_JA_12 : CardInfo
         this.cardNo = "201_JA_12";
         this.inkCost = 2;
         this.availableInk = false;
-        this.cardName1 = "ã‚·ãƒ³ãƒ‰ãƒ­ãƒ¼ãƒ ã®ãƒªãƒ¢ã‚³ãƒ³";
+        this.cardName1 = "ƒVƒ“ƒhƒ[ƒ€‚ÌƒŠƒ‚ƒRƒ“";
         this.cardName2 = "";
         this.power = -1;
         this.toughness = -1;
@@ -22,5 +22,6 @@ public class CardInfo_201_JA_12 : CardInfo
         this.title = EnumController.Title.TheIncredibles;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "yƒ[ƒEƒ|ƒCƒ“ƒgEƒGƒlƒ‹ƒM[z(ƒGƒOƒU[ƒh)C‚Q(ƒCƒ“ƒN)FƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ğ‘I‚ÑA‚»‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í‚»‚ê‚ÌƒvƒŒƒCƒ„[‚ÌŸ‚Ìƒ^[ƒ“‚ÌŠÔAƒ`ƒƒƒŒƒ“ƒW‚Å‚«‚È‚¢B\r\n y‹@ŠBŠwKzƒƒ{ƒbƒgEƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ª‘Şê‚·‚é‚½‚ÑA‚ ‚È‚½‚Í‚±‚ÌƒAƒCƒeƒ€‚ğ‘Şê‚³‚¹‚é‚±‚Æ‚ÅuèD‚ğ‚·‚×‚ÄÌ‚ÄAƒJ[ƒh‚ğ‚Q–‡ˆø‚­Bv‚ğ‚µ‚Ä‚à‚æ‚¢B";
     }
 }

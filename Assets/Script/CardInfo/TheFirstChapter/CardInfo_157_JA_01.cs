@@ -22,5 +22,6 @@ public class CardInfo_157_JA_01 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【義賊】このキャラクターをプレイしたとき、いずれかの対戦相手の手札があなたより多いなら、カードを１枚引く。\r\n　【百発百中】あなたのターンの間、このキャラクターは回避を得る。（このキャラクターは回避を持つキャラクターにチャレンジできる。）";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_009_JA_07 : CardInfo
         this.title = EnumController.Title.Bolt;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "護衛（このキャラクターをエグザートで場に出してもよい。あなたのキャラクターにチャレンジする対戦相手のキャラクターは、可能なら護衛を持つキャラクターを選ぶ。）\r\n 【お礼は結構よ】あなたの各ターンに一度、あなたのインクウェルにカード１枚が置かれるたび、護衛を持つあなたの他のキャラクター全員はこのターン、+１(ロア値)される。";
     }
 }

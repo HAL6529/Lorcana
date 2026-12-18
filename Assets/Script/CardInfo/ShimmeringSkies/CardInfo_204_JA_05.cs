@@ -22,5 +22,6 @@ public class CardInfo_204_JA_05 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【山の拠点】あなたの各ターンに一度、あなたがキャラクターをここに移動させたとき、キャラクター１体を選び、１ダメージを与えてもよい。移動したキャラクターが騎士なら、代わりに２ダメージを与える。";
     }
 }

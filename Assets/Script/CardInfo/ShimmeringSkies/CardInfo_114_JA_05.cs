@@ -22,5 +22,6 @@ public class CardInfo_114_JA_05 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【喝采ひとりじめ】このキャラクターをプレイしたとき、あなたの場にロケーションがあるなら、各対戦相手はロアを１つ失う。";
     }
 }

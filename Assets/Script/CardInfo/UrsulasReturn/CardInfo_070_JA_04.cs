@@ -22,5 +22,6 @@ public class CardInfo_070_JA_04 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "変身 ： アクション・カードを１枚捨てる（アクション・カードを１枚捨てることであなたの《ディアブロ》の上にこのカードをプレイしてもよい。）\r\n 回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【遠くまで飛んでお行き】このキャラクターがエグザートしている間、対戦相手のターンにそのプレイヤーがカードを１枚引くたび、カードを１枚引いてもよい。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_094_JA_07 : CardInfo
         this.title = EnumController.Title.AliceInWonderland;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【生まれなかった日のプレゼント】ダメージを受けているキャラクター１体がそのキャラクター以外のキャラクター１体にチャレンジするたび、あなたはカードを１枚引いてもよい。";
     }
 }

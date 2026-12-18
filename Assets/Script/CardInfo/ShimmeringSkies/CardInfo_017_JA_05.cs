@@ -22,5 +22,6 @@ public class CardInfo_017_JA_05 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【ステキな場所だね！】このキャラクターをプレイしたとき、あなたの場にロケーションがあるなら、カードを１枚引く。";
     }
 }

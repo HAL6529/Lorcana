@@ -22,5 +22,6 @@ public class CardInfo_036_JA_06 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【魂コレクター】対戦相手のターンの間、あなたの他のキャラクター１体が退場するたび、ロアを２つ得る。";
     }
 }

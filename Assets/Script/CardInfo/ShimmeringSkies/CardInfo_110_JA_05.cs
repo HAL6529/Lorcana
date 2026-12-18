@@ -22,5 +22,6 @@ public class CardInfo_110_JA_05 : CardInfo
         this.title = EnumController.Title.WreckItRalph;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "突進（このキャラクターはプレイされたターンにチャレンジできる。）";
     }
 }

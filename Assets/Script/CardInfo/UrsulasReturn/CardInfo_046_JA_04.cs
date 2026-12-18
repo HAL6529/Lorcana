@@ -22,5 +22,6 @@ public class CardInfo_046_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "果敢+２（果敢+２を持つキャラクターはチャレンジしている間、+２(攻撃力)される。）\r\n 【不吉なコンビ】あなたの《フロットサム》という名前のキャラクターは果敢 +２を得る。";
     }
 }

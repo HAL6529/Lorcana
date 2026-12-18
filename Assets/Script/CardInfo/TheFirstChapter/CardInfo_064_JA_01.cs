@@ -10,7 +10,7 @@ public class CardInfo_064_JA_01 : CardInfo
         this.inkCost = 3;
         this.availableInk = true;
         this.cardName1 = "FRIENDS ON THE OTHER SIDE";
-        this.cardName2 = "";
+        this.cardName2 = "ファシリエのたくらみ";
         this.power = -1;
         this.toughness = -1;
         this.lore = -1;
@@ -22,5 +22,6 @@ public class CardInfo_064_JA_01 : CardInfo
         this.title = EnumController.Title.ThePrincessAndTheFrog;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "（コスト３以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n　カードを２枚引く。";
     }
 }

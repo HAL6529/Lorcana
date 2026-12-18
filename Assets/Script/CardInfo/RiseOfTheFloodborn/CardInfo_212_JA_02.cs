@@ -22,5 +22,6 @@ public class CardInfo_212_JA_02 : CardInfo
         this.title = EnumController.Title.TheJungleBook;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "【私の知性をなめるな】あなたのキャラクター１体が他のキャラクター１体にチャレンジするたび、ロアを１つ得る";
     }
 }

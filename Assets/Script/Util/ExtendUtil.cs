@@ -394,6 +394,48 @@ public class ExtendUtil
         }
     }
 
+    public string EditClass(CardInfo m_CardInfo)
+    {
+        string temp = "";
+        List<EnumController.Class> paramater = m_CardInfo.GetClassList();
+
+        switch (m_CardInfo.GetType())
+        {
+            case EnumController.Type.Song:
+                temp = "アクション・歌";
+                return temp;
+            case EnumController.Type.Action:
+                temp = "アクション";
+                return temp;
+            case EnumController.Type.Item:
+                temp = "アイテム";
+                for (int i = 0; i < paramater.Count; i++)
+                {
+                    temp += ", ";
+                    temp += ConvertToStringFromClass(paramater[i]);
+                }
+                return temp;
+            case EnumController.Type.Location:
+                temp = "ロケーション";
+                for (int i = 0; i < paramater.Count; i++)
+                {
+                    temp += ", ";
+                    temp += ConvertToStringFromClass(paramater[i]);
+                }
+                return temp;
+            default:
+                for (int i = 0; i < paramater.Count; i++)
+                {
+                    if (i > 0)
+                    {
+                        temp += ", ";
+                    }
+                    temp += ConvertToStringFromClass(paramater[i]);
+                }
+                return temp;
+        }
+    }
+
     public string GetSecureDataPath()
     {
         try

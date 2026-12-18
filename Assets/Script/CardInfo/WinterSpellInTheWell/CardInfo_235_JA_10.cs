@@ -22,5 +22,6 @@ public class CardInfo_235_JA_10 : CardInfo
         this.title = EnumController.Title.Zootopia;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "変身４（４(インク)を支払うことであなたの《ジュディ・ホップス》の上にこのカードをプレイしてもよい。）\r\n 【多角的視点】あなたのターンの間、あなたの探偵・キャラクターは警戒と耐久 +２を得る。（警戒を持つキャラクターは回避を持つかのようにチャレンジできる。耐久 +２を持つキャラクターに与えられるダメージは２減る。）";
     }
 }

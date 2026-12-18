@@ -22,5 +22,6 @@ public class CardInfo_180_JA_03 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "耐久+２（耐久+２を持つキャラクターに与えられるダメージは２減る。）\r\n 【岩肌】(エグザード)： キャラクター１体を選び、そのキャラクターはこのターン、耐久 +２を得る。";
     }
 }

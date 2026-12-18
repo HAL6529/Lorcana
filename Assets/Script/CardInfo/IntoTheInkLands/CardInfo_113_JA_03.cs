@@ -22,5 +22,6 @@ public class CardInfo_113_JA_03 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "暴勇（このキャラクターはクエストできず、可能ならチャレンジする。）【腹に入れてやる】あなたの《ヘイヘイ》という名前のキャラクター１体がクエストするたび、このキャラクターはこのターン、+１(ロア値)され、暴勇を失う。";
     }
 }

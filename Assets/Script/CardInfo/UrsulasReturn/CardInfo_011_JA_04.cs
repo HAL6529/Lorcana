@@ -22,5 +22,6 @@ public class CardInfo_011_JA_04 : CardInfo
         this.title = EnumController.Title.PeterPan;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【奪い去られるさだめ】あなたのターン終了時、あなたがこのターンに歌をプレイしていなかったなら、このキャラクターを退場させる。";
     }
 }

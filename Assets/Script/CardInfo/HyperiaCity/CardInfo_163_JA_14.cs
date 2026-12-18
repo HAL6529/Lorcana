@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,7 +9,7 @@ public class CardInfo_163_JA_14 : CardInfo
         this.cardNo = "163_JA_14";
         this.inkCost = 3;
         this.availableInk = true;
-        this.cardName1 = "ã—ã³ã‚Œã¦å‚ã£ã¦ã‚‹ã‚ˆ";
+        this.cardName1 = "‚µ‚Ñ‚ê‚ÄQ‚Á‚Ä‚é‚æ";
         this.cardName2 = "";
         this.power = -1;
         this.toughness = -1;
@@ -22,5 +22,6 @@ public class CardInfo_163_JA_14 : CardInfo
         this.title = EnumController.Title.TheAristocats;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "iƒRƒXƒg‚RˆÈã‚ÌƒLƒƒƒ‰ƒNƒ^[‚Í(ƒGƒOƒU[ƒh)‚·‚é‚±‚Æ‚Å‚±‚Ì‰Ì‚ğƒRƒXƒg‚ğx•¥‚í‚¸‚É‰Ì‚¦‚éBj\r\n ‚ ‚È‚½‚ÌƒfƒbƒL‚Ìã‚©‚çƒJ[ƒh‚ğ‚R–‡Œ©‚éB‚»‚Ì‚¤‚¿‚P–‡‚ğƒGƒOƒU[ƒg‚©‚Â— Œü‚«‚ÅƒCƒ“ƒNƒEƒFƒ‹‚ÉA‚P–‡‚ğƒfƒbƒL‚Ìˆê”Ôã‚ÉA‚P–‡‚ğƒfƒbƒL‚Ìˆê”Ô‰º‚É’u‚­B";
     }
 }

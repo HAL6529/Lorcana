@@ -22,5 +22,6 @@ public class CardInfo_075_JA_07 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【怯える悲鳴】このキャラクターをプレイしたとき、キャラクター１体を選び、そのキャラクターからダメージ・カウンターを２つまで、選んだ対戦相手のキャラクター１体に移動してもよい。";
     }
 }

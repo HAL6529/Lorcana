@@ -22,5 +22,7 @@ public class CardInfo_003_JA_01 : CardInfo
         this.title = EnumController.Title.Cinderella;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "歌声５（このキャラクターは歌を歌う際にコスト５として扱う。）\r\n【すてきな夢】(エグザード)：プリンセス・キャラクター１体を選び、３ダメージまで取り除く。";
+
     }
 }

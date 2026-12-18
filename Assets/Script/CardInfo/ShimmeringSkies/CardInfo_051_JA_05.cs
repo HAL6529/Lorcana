@@ -22,5 +22,6 @@ public class CardInfo_051_JA_05 : CardInfo
         this.title = EnumController.Title.SleepingBeauty;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【では勝手に押し掛けたことに？】このキャラクターがクエストするたび、カードを１枚選んで捨てることでコスト３以下の、キャラクター１体、アイテム１つまたはロケーション１つを選び、それのプレイヤーの手札に戻してもよい。";
     }
 }

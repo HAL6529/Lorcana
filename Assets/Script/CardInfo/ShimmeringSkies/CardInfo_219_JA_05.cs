@@ -22,5 +22,6 @@ public class CardInfo_219_JA_05 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "あなたのアイテムを好きな数退場させ、その後この方法で退場させたアイテムと同じ数のカードを引く。";
     }
 }

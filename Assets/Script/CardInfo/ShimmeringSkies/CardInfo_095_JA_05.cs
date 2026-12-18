@@ -22,5 +22,6 @@ public class CardInfo_095_JA_05 : CardInfo
         this.title = EnumController.Title.Zootopia;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "カードを１枚引く。キャラクター１体を選び、そのキャラクターはそれのプレイヤーの次のターンの間、暴勇を得る。（暴勇を持つキャラクターはクエストできず、可能ならチャレンジする。）";
     }
 }

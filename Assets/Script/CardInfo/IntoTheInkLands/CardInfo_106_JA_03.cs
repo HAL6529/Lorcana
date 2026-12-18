@@ -22,5 +22,6 @@ public class CardInfo_106_JA_03 : CardInfo
         this.title = EnumController.Title.DuckTales;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "暴勇（このキャラクターはクエストできず、可能ならチャレンジする。）";
     }
 }

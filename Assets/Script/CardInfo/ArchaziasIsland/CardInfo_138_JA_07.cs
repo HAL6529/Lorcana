@@ -22,5 +22,6 @@ public class CardInfo_138_JA_07 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【ど～なっとる！？】このキャラクターをプレイしたとき、あなたのアイテム１つを選び、退場させることでカードを１枚引いてもよい。《モーリスの自動マキ割り機》という名前のアイテムが退場したなら、２(攻撃力)以下のキャラクター１体を選び、退場させてもよい。";
     }
 }

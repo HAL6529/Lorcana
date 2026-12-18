@@ -22,5 +22,6 @@ public class CardInfo_210_JA_07 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【まだ終わってはおらぬぞ】対戦相手のターンの間、あなたのイリュージョン・キャラクター１体が退場するたび、そのカードをあなたの手札に戻してもよい。";
     }
 }

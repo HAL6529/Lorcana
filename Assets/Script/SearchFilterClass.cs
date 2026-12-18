@@ -4,6 +4,8 @@ using UnityEngine;
 
 public class SearchFilterClass
 {
+    public string wordSearchText;
+
     public bool isInkAvailable;
     public bool isInkDisavailable;
 
@@ -54,6 +56,7 @@ public class SearchFilterClass
     public bool isHero;
     public bool isHunny;
     public bool isHyena;
+    public bool isHyperiaCityClass;
     public bool isIllusion;
     public bool isInventor;
     public bool isKing;
@@ -116,6 +119,8 @@ public class SearchFilterClass
 
     public SearchFilterClass()
     {
+        wordSearchText = "";
+
         isInkAvailable = true;
         isInkDisavailable = true;
 
@@ -166,6 +171,7 @@ public class SearchFilterClass
         isHero = true;
         isHunny = true;
         isHyena = true;
+        isHyperiaCityClass = true;
         isIllusion = true;
         isInventor = true;
         isKing = true;
@@ -229,6 +235,25 @@ public class SearchFilterClass
 
     public bool isSearchHit(CardInfo m_CardInfo)
     {
+        bool wordSerachJudge = false;
+        if(wordSearchText == "")
+        {
+            wordSerachJudge = true;
+        }
+        string cardName1 = m_CardInfo.GetCardName1();
+        string cardName2 = m_CardInfo.GetCardName2();
+        string cardText = m_CardInfo.GetCardText();
+
+        if (cardName1.Contains(wordSearchText) || cardName2.Contains(wordSearchText) || cardText.Contains(wordSearchText))
+        {
+            wordSerachJudge = true;
+        }
+
+        if (!wordSerachJudge)
+        {
+            return false;
+        }
+
         bool inkwell =m_CardInfo.GetAvailableInk();
         bool inkwellJudge = false;
 
@@ -509,6 +534,11 @@ public class SearchFilterClass
             classJudge = true;
         }
 
+        if (isHyperiaCityClass && classList.Contains(EnumController.Class.HyperiaCity))
+        {
+            classJudge = true;
+        }
+
         if (isIllusion && classList.Contains(EnumController.Class.Illusion))
         {
             classJudge = true;
@@ -640,7 +670,7 @@ public class SearchFilterClass
         }
 
         if (isAlly && isAlien && isBroom && isCaptain && isDetective && isDeity && isDinosaur && isDragon && isDreamBorn && isFairy && isFloodBorn
-            && isGargoyle && isGiant && isHero && isHunny && isHyena && isIllusion && isInventor && isKing && isKnight && isMadrigal && isMentor && isMonster
+            && isGargoyle && isGiant && isHero && isHunny && isHyena && isHyperiaCityClass && isIllusion && isInventor && isKing && isKnight && isMadrigal && isMentor && isMonster
             && isMusketeer && isPirate && isPrince && isPrincess && isPuppy && isQueen && isRacer && isRedPanda && isRobot && isSevenDwarf && isStoryBorn
             && isSorcerer && isSuper && isTeam && isTigger && isTitan && isToy && isVillain && isVineling)
         {

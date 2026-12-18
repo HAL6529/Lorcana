@@ -22,5 +22,6 @@ public class CardInfo_069_JA_07 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身４（４(インク)を支払うことであなたの《エルサ》の上にこのカードをプレイしてもよい。）\r\n 【冬の氷壁】このキャラクターがクエストするたび、キャラクター１体を選び、エグザートしてもよい。あなたの場に《アナ》という名前のキャラクターがいて、そうしたなら、そのキャラクターはそれのプレイヤーの次のターンの始めにレディしない。";
     }
 }

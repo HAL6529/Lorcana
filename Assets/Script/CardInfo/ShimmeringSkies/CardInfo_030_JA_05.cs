@@ -22,5 +22,6 @@ public class CardInfo_030_JA_05 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【新生のエッセンス】(エグザード)：キャラクター１体を選び、２ダメージまで取り除く。";
     }
 }

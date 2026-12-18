@@ -22,5 +22,6 @@ public class CardInfo_117_JA_01 : CardInfo
         this.title = EnumController.Title.Moana;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【本当のあなたになって】このキャラクターをプレイしたとき、《テ・カァ》という名前のキャラクター１体を選び、退場させてもよい。";
     }
 }

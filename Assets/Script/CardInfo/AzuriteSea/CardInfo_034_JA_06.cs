@@ -22,5 +22,6 @@ public class CardInfo_034_JA_06 : CardInfo
         this.title = EnumController.Title.WinnieThePooh;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【いつまでもともだち】対戦相手のターンの間、ここにいるキャラクター１体が退場するたび、ロアを１つ得る。";
     }
 }

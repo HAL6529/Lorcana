@@ -22,5 +22,6 @@ public class CardInfo_053_JA_02 : CardInfo
         this.title = EnumController.Title.TheSwordInTheStone;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【知恵の戦い】あなたの他のキャラクター１体が場からあなたの手札に戻るたび、このキャラクターはこのターン、+１(ロア値)される。";
     }
 }

@@ -22,10 +22,16 @@ public class CardInfo
     protected EnumController.Title title;
     protected EnumController.Type type;
     protected EnumController.Rare rare;
+    protected string cardText = "";
 
     public string GetCardNo()
     {
         return cardNo;
+    }
+
+    public string GetCardText()
+    {
+        return cardText;
     }
 
     public int GetInkCost()

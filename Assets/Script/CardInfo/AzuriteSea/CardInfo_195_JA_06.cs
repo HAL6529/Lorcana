@@ -22,5 +22,6 @@ public class CardInfo_195_JA_06 : CardInfo
         this.title = EnumController.Title.LiloAndStitch;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "以下から１つを選ぶ。\r\n ・キャラクター１体を選び、２ダメージを与える。\r\n ・アイテム１つを選び、退場させる。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_213_JA_04 : CardInfo
         this.title = EnumController.Title.Encanto;
         this.type = EnumController.Type.Song;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "（コスト５以上のキャラクターは(エグザード)することでこの歌をコストを支払わずに歌える。）\r\n キャラクター１体を選び、そのキャラクターのプレイヤーの手札に戻し、その後そのプレイヤーはカードを１枚ランダムに選んで捨てる。";
     }
 }

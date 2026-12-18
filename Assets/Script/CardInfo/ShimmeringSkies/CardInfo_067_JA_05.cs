@@ -22,5 +22,6 @@ public class CardInfo_067_JA_05 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【永遠の冬】このロケーションをプレイしたとき、エグザートしているキャラクター１体を選ぶ。このロケーションが場にある間、そのキャラクターはそれのプレイヤーのターンの始めにレディしない。";
     }
 }

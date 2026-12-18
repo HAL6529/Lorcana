@@ -22,5 +22,6 @@ public class CardInfo_046_JA_03 : CardInfo
         this.title = EnumController.Title.Fantasia;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【きれいにおそうじ】このキャラクターはロケーションにいる間、+２(攻撃力)される。";
     }
 }

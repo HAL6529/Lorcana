@@ -22,5 +22,6 @@ public class CardInfo_068_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Location;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【ぬるぬるの通路】ここにいるキャラクター１体がチャレンジ中に退場するたび、そのカードをあなたの手札に戻してもよい。\r\n 【力の座】ここにいる《アースラ》という名前のキャラクターは +１(ロア値)される。";
     }
 }

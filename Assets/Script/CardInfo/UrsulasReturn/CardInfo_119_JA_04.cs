@@ -22,5 +22,6 @@ public class CardInfo_119_JA_04 : CardInfo
         this.title = EnumController.Title.RayaAndTheLastDragon;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【ファンシーフットワーク】あなたがアクションをプレイするたび、このキャラクターはこのターン、チャレンジによってダメージを受けない。";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_053_JA_01 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【カモフラージュ】あなたの場に他のキャラクターがいる間、このキャラクターは回避を得る。（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_119_JA_07 : CardInfo
         this.title = EnumController.Title.Lorcana;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "各プレイヤーは自分のインクウェルにあるすべてのカードをエグザートする。その後自分のインクウェルにあるカードが３枚より多い各プレイヤーは、自分のインクウェルからそこにあるカードが３枚になるまでランダムなカードを手札に戻す。";
     }
 }

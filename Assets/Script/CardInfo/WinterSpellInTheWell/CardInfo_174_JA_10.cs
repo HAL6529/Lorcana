@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_174_JA_10 : CardInfo
         this.cardNo = "174_JA_10";
         this.inkCost = 8;
         this.availableInk = true;
-        this.cardName1 = "é¦–ãªã—é¨å£«";
-        this.cardName2 = "å‘ªã‚ã‚ŒãŸä¹—ã‚Šæ‰‹";
+        this.cardName1 = "ñ‚È‚µ‹Rm";
+        this.cardName2 = "ô‚í‚ê‚½æ‚èè";
         this.power = 5;
         this.toughness = 7;
         this.lore = 2;
@@ -22,5 +22,6 @@ public class CardInfo_174_JA_10 : CardInfo
         this.title = EnumController.Title.TheAdventuresOfIchabodAndMrToad;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "•Ïg‚Ti‚T(ƒCƒ“ƒN)‚ğx•¥‚¤‚±‚Æ‚Å‚ ‚È‚½‚Ìsñ‚È‚µ‹Rmt‚Ìã‚É‚±‚ÌƒJ[ƒh‚ğƒvƒŒƒC‚µ‚Ä‚à‚æ‚¢Bj\r\n y‚¢‚©‚É‚à‹°‚ë‚µ‚¢–éX‚¯z‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚ğƒvƒŒƒC‚µ‚½‚Æ‚«AŠeƒvƒŒƒCƒ„[‚ÍƒJ[ƒh‚ğ‚R–‡ˆø‚«A‚»‚ÌŒãƒJ[ƒh‚ğ‚R–‡ƒ‰ƒ“ƒ_ƒ€‚É‘I‚ñ‚ÅÌ‚Ä‚éB‚ ‚È‚½‚Í‘Îí‘Šè‚ÌƒLƒƒƒ‰ƒNƒ^[‚P‘Ì‚ğ‘I‚ÑA‚±‚Ì•û–@‚ÅÌ‚Ä‚ç‚ê‚½ƒAƒNƒVƒ‡ƒ“EƒJ[ƒh‚P–‡‚É‚Â‚«‚Qƒ_ƒ[ƒW‚ğ—^‚¦‚éB";
     }
 }

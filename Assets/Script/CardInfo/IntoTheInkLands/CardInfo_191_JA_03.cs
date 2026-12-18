@@ -22,5 +22,6 @@ public class CardInfo_191_JA_03 : CardInfo
         this.title = EnumController.Title.RobinHood;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "【痛くてこそ税】あなたがカードを１枚捨てるたび、対戦相手のキャラクター１体を選び、１ダメージを与えてもよい。";
     }
 }

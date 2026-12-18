@@ -22,5 +22,6 @@ public class CardInfo_074_JA_07 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Legendary;
+        this.cardText = "【ただのリンゴじゃあない】(エグザード)：対戦相手１人を選び、そのプレイヤーの捨て札からカード３枚を選び、好きな順番でそのプレイヤーのデッキの一番下に置くことでロアを３つ得る。この方法でプリンセス・カードが移動したなら、代わりにロアを４つ得る。";
     }
 }

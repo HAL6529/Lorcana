@@ -22,5 +22,6 @@ public class CardInfo_050_JA_05 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【道を空けて～】このキャラクターをプレイするコストの支払いは対戦相手全員の場のエグザートしているキャラクターと同じ数だけ１(インク)減る。\r\n 回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）";
     }
 }

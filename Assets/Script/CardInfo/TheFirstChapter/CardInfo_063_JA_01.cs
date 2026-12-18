@@ -22,5 +22,6 @@ public class CardInfo_063_JA_01 : CardInfo
         this.title = EnumController.Title.Frozen;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "対戦相手のキャラクター１体を選び、エグザートする。";
     }
 }

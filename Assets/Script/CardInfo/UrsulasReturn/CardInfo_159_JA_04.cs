@@ -22,5 +22,6 @@ public class CardInfo_159_JA_04 : CardInfo
         this.title = EnumController.Title.TheLittleMermaid;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【深淵への破棄】(エグザード)，あなたのアイテム１つを退場させる ： ロアを３つ得る。";
     }
 }

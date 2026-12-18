@@ -22,5 +22,6 @@ public class CardInfo_165_JA_06 : CardInfo
         this.title = EnumController.Title.BigHero6;
         this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "以下から１つを選ぶ。\r\n ・アイテム１つを選び、レディする。\r\n ・ロボット・キャラクター１体を選び、レディする。そのキャラクターはこのターン、クエストできない。";
     }
 }

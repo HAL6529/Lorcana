@@ -22,5 +22,6 @@ public class CardInfo_101_JA_01 : CardInfo
         this.title = EnumController.Title.ThePrincessAndTheFrog;
         this.type = EnumController.Type.Item;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【カードは語る】(エグザード)：このターン、あなたが次にアクションをプレイするコストの支払いは１(インク)減る。";
     }
 }

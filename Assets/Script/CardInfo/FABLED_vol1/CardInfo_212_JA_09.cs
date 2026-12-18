@@ -1,4 +1,4 @@
-ï»¿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,8 +9,8 @@ public class CardInfo_212_JA_09 : CardInfo
         this.cardNo = "212_JA_09";
         this.inkCost = 1;
         this.availableInk = true;
-        this.cardName1 = "ãƒšã‚¬ã‚µã‚¹";
-        this.cardName2 = "ãƒ˜ãƒ©ã‚¯ãƒ¬ã‚¹ã¸ã®è´ˆã‚Šç‰©";
+        this.cardName1 = "ƒyƒKƒTƒX";
+        this.cardName2 = "ƒwƒ‰ƒNƒŒƒX‚Ö‚Ì‘¡‚è•¨";
         this.power = 1;
         this.toughness = 1;
         this.lore = 1;
@@ -22,5 +22,6 @@ public class CardInfo_212_JA_09 : CardInfo
         this.title = EnumController.Title.Hercules;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Epic;
+        this.cardText = "‰ñ”ği‚±‚ÌƒLƒƒƒ‰ƒNƒ^[‚É‚Í‰ñ”ğ‚ğ‚ÂƒLƒƒƒ‰ƒNƒ^[‚¾‚¯‚ªƒ`ƒƒƒŒƒ“ƒW‚Å‚«‚éBj";
     }
 }

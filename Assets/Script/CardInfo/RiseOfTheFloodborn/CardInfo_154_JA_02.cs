@@ -22,5 +22,6 @@ public class CardInfo_154_JA_02 : CardInfo
         this.title = EnumController.Title.Zootopia;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【サギ師って呼んでくれる？】このキャラクターをプレイしたとき、あなたの捨て札から《アイスポー》という名前のアイテム・カード１枚を手札に戻してもよい。";
     }
 }

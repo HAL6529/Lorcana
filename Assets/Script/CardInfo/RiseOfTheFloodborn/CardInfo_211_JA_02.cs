@@ -22,5 +22,6 @@ public class CardInfo_211_JA_02 : CardInfo
         this.title = EnumController.Title.Cinderella;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Enchanted;
+        this.cardText = "変身４（４(インク)を支払うことでこのカードをあなたの《トレメイン夫人》の上にプレイしてもよい。）\r\n 【ついに権力の座に】このキャラクターをプレイしたとき、各対戦相手は自分のキャラクター１体を選び、退場させる。";
     }
 }

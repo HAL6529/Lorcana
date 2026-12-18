@@ -22,5 +22,6 @@ public class CardInfo_074_JA_01 : CardInfo
         this.title = EnumController.Title.Tangled;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【ここで俺のキメ顔】このキャラクターがチャレンジされるたび、チャレンジしたプレイヤーはカードを１枚選んで捨てる。";
     }
 }

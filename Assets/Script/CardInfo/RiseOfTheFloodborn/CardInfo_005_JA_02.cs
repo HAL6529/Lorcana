@@ -22,5 +22,6 @@ public class CardInfo_005_JA_02 : CardInfo
         this.title = EnumController.Title.SnowWhiteAndTheSevenDwarfs;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Uncommon;
+        this.cardText = "【平等に分け合うんだ】このキャラクターがクエストするたび、このターン、あなたが次にキャラクターをプレイするコストの支払いは１(インク)減る。";
     }
 }

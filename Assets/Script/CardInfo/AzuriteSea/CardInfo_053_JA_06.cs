@@ -22,5 +22,6 @@ public class CardInfo_053_JA_06 : CardInfo
         this.title = EnumController.Title.Aladdin;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "回避（このキャラクターには回避を持つキャラクターだけがチャレンジできる。）\r\n 【これから何しよう？】このキャラクターをプレイしたとき、カードを１枚引く。";
     }
 }

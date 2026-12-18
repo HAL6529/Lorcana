@@ -22,5 +22,6 @@ public class CardInfo_115_JA_03 : CardInfo
         this.title = EnumController.Title.AtlantisTheLostEmpire;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【もちろん行きます！】このキャラクターはロケーションにいる間、+２(攻撃力)される。";
     }
 }

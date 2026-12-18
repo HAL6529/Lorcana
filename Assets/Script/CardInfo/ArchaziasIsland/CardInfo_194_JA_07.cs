@@ -22,5 +22,6 @@ public class CardInfo_194_JA_07 : CardInfo
         this.title = EnumController.Title.TheRescuers;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【ご搭乗の皆さま、本日はようこそ】あなたのターンかつあなたの場に《ミス・ビアンカ》か《バーナード》という名前のキャラクターがいる間、このキャラクターは回避を得る。（回避を持つキャラクターは回避を持つキャラクターにチャレンジできる。）";
     }
 }

@@ -22,5 +22,6 @@ public class CardInfo_036_JA_04 : CardInfo
         this.title = EnumController.Title.BeautyAndTheBeast;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.SuperRare;
+        this.cardText = "変身３（３(インク)を支払うことであなたの《ベル》の上にこのカードをプレイしてもよい。）\r\n 【劇的な癒し】このキャラクターをプレイしたとき、キャラクター１体を選び、そのキャラクターからダメージ・カウンターを３つまで、選んだ対戦相手のキャラクター１体に移動する。";
     }
 }

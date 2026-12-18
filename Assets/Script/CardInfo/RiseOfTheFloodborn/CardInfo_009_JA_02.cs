@@ -22,5 +22,6 @@ public class CardInfo_009_JA_02 : CardInfo
         this.title = EnumController.Title.Cinderella;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Rare;
+        this.cardText = "【はい陛下、仰せの通りに】あなたのプリンス/プリンセス/王様/女王・キャラクターは+１(攻撃力)される。";
     }
 }

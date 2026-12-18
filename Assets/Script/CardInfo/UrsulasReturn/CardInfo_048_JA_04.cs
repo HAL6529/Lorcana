@@ -22,5 +22,6 @@ public class CardInfo_048_JA_04 : CardInfo
         this.title = EnumController.Title.Fantasia;
         this.type = EnumController.Type.Character;
         this.rare = EnumController.Rare.Common;
+        this.cardText = "【スッキリキレイに】あなたが他のキャラクターをプレイするたび、このキャラクターを退場させることでカードを１枚引いてもよい。";
     }
 }
