@@ -1845,8 +1845,8 @@
     <Compile Include="Assets\Script\CardInfo\ReignOfJafer\CardInfo_197_JA_08.cs" />
     <Compile Include="Assets\Script\CardInfo\UrsulasReturn\CardInfo_203_JA_04.cs" />
     <Compile Include="Assets\Script\CardInfo\RiseOfTheFloodborn\CardInfo_161_JA_02.cs" />
-    <Compile Include="Assets\Script\CardInfo\HyperiaCity\CardInfo_131_JA_14.cs" />
     <Compile Include="Assets\Script\CardInfo\HyperiaCity\CardInfo_147_JA_14.cs" />
+    <Compile Include="Assets\Script\CardInfo\HyperiaCity\CardInfo_131_JA_14.cs" />
     <Compile Include="Assets\Script\CardInfo\RiseOfTheFloodborn\CardInfo_144_JA_02.cs" />
     <Compile Include="Assets\Script\CardInfo\AzuriteSea\CardInfo_032_JA_06.cs" />
     <Compile Include="Assets\Script\CardInfo\TheFirstChapter\CardInfo_011_JA_01.cs" />
@@ -2049,8 +2049,8 @@
     <Compile Include="Assets\Script\CardInfo\RiseOfTheFloodborn\CardInfo_050_JA_02.cs" />
     <Compile Include="Assets\Script\CardInfo\UrsulasReturn\CardInfo_173_JA_04.cs" />
     <Compile Include="Assets\Script\CardInfo\AzuriteSea\CardInfo_209_JA_06.cs" />
-    <Compile Include="Assets\Script\CardInfo\HyperiaCity\CardInfo_002_JA_14.cs" />
     <Compile Include="Assets\Script\CardInfo\HyperiaCity\CardInfo_134_JA_14.cs" />
+    <Compile Include="Assets\Script\CardInfo\HyperiaCity\CardInfo_002_JA_14.cs" />
     <Compile Include="Assets\Script\CardInfo\AzuriteSea\CardInfo_014_JA_06.cs" />
     <Compile Include="Assets\Script\CardInfo\WildsUnknown\CardInfo_118_JA_12.cs" />
     <Compile Include="Assets\Script\CardInfo\ShimmeringSkies\CardInfo_176_JA_05.cs" />

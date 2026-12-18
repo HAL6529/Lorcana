@@ -217,7 +217,7 @@ public class EditCardPanel : MonoBehaviour
         inkCost.text = m_CardInfo.GetInkCost().ToString();
         cardName1.text = m_CardInfo.GetCardName1();
         cardName2.text = m_CardInfo.GetCardName2();
-        Class.text = EditClass(m_CardInfo.GetClassList());
+        Class.text = m_ExtendUtil.EditClass(m_CardInfo);
         expantion.text = m_ExtendUtil.ConvertToStringFromExpantion(m_CardInfo.GetExpantion());
         title.text = m_ExtendUtil.ConvertToStringFromTitle(m_CardInfo.GetTitle());
 
@@ -237,47 +237,6 @@ public class EditCardPanel : MonoBehaviour
         UpdateRare();
         UpdateColor();
         UpdateColor2();
-    }
-
-    private string EditClass(List<EnumController.Class> paramater)
-    {
-        string temp = "";
-
-        switch (m_CardInfo.GetType())
-        {
-            case EnumController.Type.Song:
-                temp = "アクション・歌";
-                return temp;
-            case EnumController.Type.Action:
-                temp = "アクション";
-                return temp;
-            case EnumController.Type.Item:
-                temp = "アイテム";
-                for (int i = 0; i < paramater.Count; i++)
-                {
-                    temp += ", ";
-                    temp += m_ExtendUtil.ConvertToStringFromClass(paramater[i]);
-                }
-                return temp;
-            case EnumController.Type.Location:
-                temp = "ロケーション";
-                for (int i = 0; i < paramater.Count; i++)
-                {
-                    temp += ", ";
-                    temp += m_ExtendUtil.ConvertToStringFromClass(paramater[i]);
-                }
-                return temp;
-            default:
-                for (int i = 0; i < paramater.Count; i++)
-                {
-                    if(i > 0)
-                    {
-                        temp += ", ";
-                    }
-                    temp += m_ExtendUtil.ConvertToStringFromClass(paramater[i]);
-                }
-                return temp;
-        }
     }
 
     public void onViewBtn()
@@ -608,8 +567,16 @@ public class EditCardPanel : MonoBehaviour
         image.pivot = left_position;
         image.anchoredPosition = new Vector2((image_parent.sizeDelta.x - image.sizeDelta.x) / 2, (image_parent.sizeDelta.y - image.sizeDelta.y) / 2);
 
-        int FontSize = (int)(45 * magnification);
-        count.fontSize = FontSize;
+        inkCost.fontSize = (int)(inkCost.fontSize * magnification);
+        cardName1.fontSize = (int)(cardName1.fontSize * magnification);
+        cardName2.fontSize = (int)(cardName2.fontSize * magnification);
+        Class.fontSize = (int)(Class.fontSize * magnification);
+        expantion.fontSize = (int)(expantion.fontSize * magnification);
+        title.fontSize = (int)(title.fontSize * magnification);
+        power.fontSize = (int)(power.fontSize * magnification);
+        toughness.fontSize = (int)(toughness.fontSize * magnification);
+        count.fontSize = (int)(count.fontSize * magnification);
+        t_lore.fontSize = (int)(t_lore.fontSize * magnification);
         //==============================================================================================
         //真ん中 --ここから--
         //==============================================================================================

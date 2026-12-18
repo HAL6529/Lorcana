@@ -56,6 +56,7 @@ public class SearchFilterClass
     public bool isHero;
     public bool isHunny;
     public bool isHyena;
+    public bool isHyperiaCityClass;
     public bool isIllusion;
     public bool isInventor;
     public bool isKing;
@@ -170,6 +171,7 @@ public class SearchFilterClass
         isHero = true;
         isHunny = true;
         isHyena = true;
+        isHyperiaCityClass = true;
         isIllusion = true;
         isInventor = true;
         isKing = true;
@@ -532,6 +534,11 @@ public class SearchFilterClass
             classJudge = true;
         }
 
+        if (isHyperiaCityClass && classList.Contains(EnumController.Class.HyperiaCity))
+        {
+            classJudge = true;
+        }
+
         if (isIllusion && classList.Contains(EnumController.Class.Illusion))
         {
             classJudge = true;
@@ -663,7 +670,7 @@ public class SearchFilterClass
         }
 
         if (isAlly && isAlien && isBroom && isCaptain && isDetective && isDeity && isDinosaur && isDragon && isDreamBorn && isFairy && isFloodBorn
-            && isGargoyle && isGiant && isHero && isHunny && isHyena && isIllusion && isInventor && isKing && isKnight && isMadrigal && isMentor && isMonster
+            && isGargoyle && isGiant && isHero && isHunny && isHyena && isHyperiaCityClass && isIllusion && isInventor && isKing && isKnight && isMadrigal && isMentor && isMonster
             && isMusketeer && isPirate && isPrince && isPrincess && isPuppy && isQueen && isRacer && isRedPanda && isRobot && isSevenDwarf && isStoryBorn
             && isSorcerer && isSuper && isTeam && isTigger && isTitan && isToy && isVillain && isVineling)
         {

@@ -75,6 +75,7 @@ public class SearchClass : MonoBehaviour
     public Image b_Musketeer;
     public Image b_Knight;
     public Image b_Sorcerer;
+    public Image b_HyperiaCityClass;
 
     public Image b_TheFirstChapter;
     public Image b_RiseOfTheFloodBorn;
@@ -174,6 +175,7 @@ public class SearchClass : MonoBehaviour
     public bool isToy;
     public bool isVillain;
     public bool isVineling;
+    public bool isHyperiaCityClass;
 
     public bool isTheFirstChapter;
     public bool isRiseOfTheFloodBorn;
@@ -351,6 +353,9 @@ public class SearchClass : MonoBehaviour
     public RectTransform class_Header_line14_button1;
     public RectTransform class_Header_line14_button2;
     public RectTransform class_Header_line14_button3;
+    public RectTransform class_Header_space15;
+    public RectTransform class_Header_line15;
+    public RectTransform class_Header_line15_button1;
     public RectTransform space3_2;
     public RectTransform expantionExplanation_Header;
     public RectTransform expantionExplanation_Header_text1;
@@ -641,6 +646,7 @@ public class SearchClass : MonoBehaviour
         isHero = true;
         isHunny = true;
         isHyena = true;
+        isHyperiaCityClass = true;
         isIllusion = true;
         isInventor = true;
         isKing = true;
@@ -740,6 +746,7 @@ public class SearchClass : MonoBehaviour
             isHero = false;
             isHunny = false;
             isHyena = false;
+            isHyperiaCityClass = false;
             isIllusion = false;
             isInventor = false;
             isKing = false;
@@ -809,6 +816,7 @@ public class SearchClass : MonoBehaviour
             b_Musketeer.color = new(1, 1, 1, 50f / 255f);
             b_Knight.color = new(1, 1, 1, 50f / 255f);
             b_Sorcerer.color = new(1, 1, 1, 50f / 255f);
+            b_HyperiaCityClass.color = new(1, 1, 1, 50f / 255f);
         }
 
         switch (paramater)
@@ -1003,6 +1011,18 @@ public class SearchClass : MonoBehaviour
                 {
                     isHyena = true;
                     b_Hyena.color = new(1, 1, 1, 1);
+                }
+                break;
+            case "HyperiaCity":
+                if (isHyperiaCityClass)
+                {
+                    isHyperiaCityClass = false;
+                    b_HyperiaCityClass.color = new(1, 1, 1, 50f / 255f);
+                }
+                else
+                {
+                    isHyperiaCityClass = true;
+                    b_HyperiaCityClass.color = new(1, 1, 1, 1);
                 }
                 break;
             case "Illusion":
@@ -2057,6 +2077,7 @@ public class SearchClass : MonoBehaviour
         m_SearchFilterClass.isHero = isHero;
         m_SearchFilterClass.isHunny = isHunny;
         m_SearchFilterClass.isHyena = isHyena;
+        m_SearchFilterClass.isHyperiaCityClass = isHyperiaCityClass;
         m_SearchFilterClass.isIllusion = isIllusion;
         m_SearchFilterClass.isInventor = isInventor;
         m_SearchFilterClass.isKing = isKing;
@@ -2332,6 +2353,7 @@ public class SearchClass : MonoBehaviour
         isHero = true;
         isHunny = true;
         isHyena = true;
+        isHyperiaCityClass = true;
         isIllusion = true;
         isInventor = true;
         isKing = true;
@@ -2401,6 +2423,7 @@ public class SearchClass : MonoBehaviour
         b_Musketeer.color = new(1, 1, 1, 1);
         b_Knight.color = new(1, 1, 1, 1);
         b_Sorcerer.color = new(1, 1, 1, 1);
+        b_HyperiaCityClass.color = new(1, 1, 1, 1);
 
         isTheFirstChapter = true;
         isRiseOfTheFloodBorn = true;
@@ -2624,6 +2647,9 @@ public class SearchClass : MonoBehaviour
         class_Header_line14_button1.sizeDelta = new Vector2(class_Header_line14_button1.sizeDelta.x * magnification_x, class_Header_line14_button1.sizeDelta.y * magnification_y);
         class_Header_line14_button2.sizeDelta = new Vector2(class_Header_line14_button2.sizeDelta.x * magnification_x, class_Header_line14_button2.sizeDelta.y * magnification_y);
         class_Header_line14_button3.sizeDelta = new Vector2(class_Header_line14_button3.sizeDelta.x * magnification_x, class_Header_line14_button3.sizeDelta.y * magnification_y);
+        class_Header_space15.sizeDelta = new Vector2(class_Header_space15.sizeDelta.x * magnification_x, class_Header_space15.sizeDelta.y * magnification_y);
+        class_Header_line15.sizeDelta = new Vector2(class_Header_line15.sizeDelta.x * magnification_x, class_Header_line15.sizeDelta.y * magnification_y);
+        class_Header_line15_button1.sizeDelta = new Vector2(class_Header_line15_button1.sizeDelta.x * magnification_x, class_Header_line15_button1.sizeDelta.y * magnification_y);
         space3_2.sizeDelta = new Vector2(space3_2.sizeDelta.x * magnification_x, space3_2.sizeDelta.y * magnification_y);
 
         expantionExplanation_Header.sizeDelta = new Vector2(expantionExplanation_Header.sizeDelta.x * magnification_x, expantionExplanation_Header.sizeDelta.y * magnification_y);
