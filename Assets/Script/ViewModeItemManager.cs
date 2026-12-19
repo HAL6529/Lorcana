@@ -85,5 +85,31 @@ public class ViewModeItemManager : MonoBehaviour
         Image_5.sizeDelta = new Vector2(Image_5.sizeDelta.x * magnification, Image_5.sizeDelta.y * magnification);
         countImage_5.sizeDelta = new Vector2(countImage_5.sizeDelta.x * magnification, countImage_5.sizeDelta.y * magnification);
         t_count_5.fontSize = (int)(t_count_5.fontSize * magnification);
+
+        Vector2 right_position = new Vector2(1, 1);
+        countImage_1.anchorMin = right_position;
+        countImage_1.anchorMax = right_position;
+        countImage_1.pivot = right_position;
+        countImage_1.anchoredPosition = Vector2.zero;
+
+        countImage_2.anchorMin = right_position;
+        countImage_2.anchorMax = right_position;
+        countImage_2.pivot = right_position;
+        countImage_2.anchoredPosition = Vector2.zero;
+
+        countImage_3.anchorMin = right_position;
+        countImage_3.anchorMax = right_position;
+        countImage_3.pivot = right_position;
+        countImage_3.anchoredPosition = Vector2.zero;
+
+        countImage_4.anchorMin = right_position;
+        countImage_4.anchorMax = right_position;
+        countImage_4.pivot = right_position;
+        countImage_4.anchoredPosition = Vector2.zero;
+
+        countImage_5.anchorMin = right_position;
+        countImage_5.anchorMax = right_position;
+        countImage_5.pivot = right_position;
+        countImage_5.anchoredPosition = Vector2.zero;
     }
 }

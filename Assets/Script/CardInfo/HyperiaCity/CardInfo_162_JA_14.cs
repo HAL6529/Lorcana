@@ -20,7 +20,7 @@ public class CardInfo_162_JA_14 : CardInfo
         this.keywordAvility = new List<EnumController.KeywordAvility>();
         this.expansion = EnumController.Expansion.HyperiaCity;
         this.title = EnumController.Title.TheSwordInTheStone;
-        this.type = EnumController.Type.Character;
+        this.type = EnumController.Type.Action;
         this.rare = EnumController.Rare.Rare;
         this.cardText = "あなたのデッキの一番上のカードをインクウェルにエグザートかつ裏向きで置く。インク・ドロップを１つ得る。（インク・ドロップを１つ取り除いて１(インク)を支払える。）";
     }
